@@ -1,0 +1,161 @@
+{
+  "id": "quiz-2026-11-29-en-v2",
+  "game": "quiz",
+  "editionDate": "2026-11-29",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "payload": {
+    "questions": [
+      {
+        "lead": "The Copa Libertadores final was played on 28 November at the Estadio Centenario in Montevideo, Uruguay. It was the 67th edition of South America's premier club football tournament.",
+        "prompt": "Which club won the trophy?",
+        "options": [
+          "Estudiantes",
+          "Flamengo",
+          "Palmeiras",
+          "River Plate"
+        ],
+        "level": "easy",
+        "storyId": "2026-11-29-1"
+      },
+      {
+        "lead": "Palmeiras of Brazil beat the Argentine team Estudiantes 1–0 to win the Copa Libertadores for the fourth time. The two clubs met in a single match on 28 November.",
+        "prompt": "In which city was the final played?",
+        "options": [
+          "Buenos Aires",
+          "La Plata",
+          "Montevideo",
+          "São Paulo"
+        ],
+        "level": "easy",
+        "storyId": "2026-11-29-1"
+      },
+      {
+        "lead": "Voters in the Australian state of Victoria have elected a new Legislative Assembly. The Liberal/National Coalition won a majority of seats, ending 12 years of Labor government led by Premier Ben Carroll.",
+        "prompt": "Who is set to lead the state next?",
+        "options": [
+          "Ben Carroll",
+          "Daniel Andrews",
+          "Jacinta Allan",
+          "Jess Wilson"
+        ],
+        "level": "easy",
+        "storyId": "2026-11-29-2"
+      },
+      {
+        "lead": "United Fidelity Bank of Indiana, established in 1914, was shut down by the Office of the Comptroller of the Currency after regulators found it likely to default on its debts. It held around $5.9 billion in assets.",
+        "prompt": "How much does the Federal Deposit Insurance Corporation expect the closure to cost its Deposit Insurance Fund?",
+        "options": [
+          "$183 million",
+          "$1.83 billion",
+          "$18.3 billion",
+          "$183 billion"
+        ],
+        "level": "medium",
+        "storyId": "2026-11-29-3"
+      },
+      {
+        "lead": "Researchers have documented an unprecedented number of eastern Pacific leatherback turtle nests on several Ecuadorian beaches. The turtles' traditional nesting grounds are in Mexico and Costa Rica.",
+        "prompt": "How far from those traditional grounds are the Ecuadorian beaches?",
+        "options": [
+          "More than 100 miles",
+          "More than 1,000 miles",
+          "More than 3,000 miles",
+          "More than 10,000 miles"
+        ],
+        "level": "hard",
+        "storyId": "2026-11-29-4"
+      }
+    ],
+    "wagerQuestion": 4
+  },
+  "reveal": {
+    "answers": [
+      2,
+      2,
+      3,
+      1,
+      1
+    ],
+    "explanations": [
+      "Palmeiras of Brazil beat the Argentine team Estudiantes 1–0. It was the Brazilian club's fourth Copa Libertadores title.",
+      "The match was played at the Estadio Centenario in Montevideo, Uruguay. Palmeiras and Estudiantes met there on 28 November, in the 67th edition of the tournament.",
+      "Jess Wilson led the Liberal/National Coalition to a majority in the Legislative Assembly. She is set to become the first millennial to lead Victoria, and the first woman to do so by winning a general election.",
+      "The Federal Deposit Insurance Corporation estimated the closure would cost the Deposit Insurance Fund $1.83 billion. With around $5.9 billion in assets, United Fidelity Bank is the largest bank failure in the United States since 2024.",
+      "The Ecuadorian sites are more than 1,000 miles from the grounds in Mexico and Costa Rica. Researchers suggest the leatherbacks may be responding to rising ocean temperatures by seeking out coastal environments with cooler conditions."
+    ]
+  },
+  "sources": [
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2026_Copa_Libertadores_final",
+      "excerpt": "The 2026 Copa Libertadores final was the decisive match of the 2026 Copa Libertadores, the 67th edition of South America's premier club association football tournament organized by CONMEBOL."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2026_Copa_Libertadores_final",
+      "excerpt": "The match was played by Brazilian club Palmeiras and Argentine team Estudiantes on 28 November 2026 at Estadio Centenario in Montevideo, Uruguay."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2026_Copa_Libertadores_final",
+      "excerpt": "Palmeiras defeated Estudiantes 1–0 in the match to win their fourth Copa Libertadores title."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2026_Victorian_state_election",
+      "excerpt": "The incumbent Labor government, led by Premier Ben Carroll, sought re-election for a fourth consecutive four-year term against the opposition, the Liberal/National Coalition, led by Opposition Leader Jess Wilson."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2026_Victorian_state_election",
+      "excerpt": "Media outlets projected the Liberal/National Coalition had won a majority of seats in the Legislative Assembly early in the evening after polls closed, ending 12 years of Labor government in a landslide victory."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2026_Victorian_state_election",
+      "excerpt": "The seats of the two former Labor Premiers during their 12 years in office, Daniel Andrews' seat of Mulgrave, and Jacinta Allan's seat of Bendigo East, were also lost."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_28",
+      "excerpt": "Premier and Labor leader Ben Carroll concedes defeat to Liberal leader Jess Wilson, with preliminary results suggesting a significant decline in the Labor vote. Wilson is set to become the first millennial to lead Victoria, and the first woman to do so by winning a general election."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_28",
+      "excerpt": "United Fidelity Bank of Indiana, United States, is shut down by the Office of the Comptroller of the Currency, after regulators found the bank likely to default on its debts."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_28",
+      "excerpt": "With around USD$5.9 billion in assets, it is the largest bank failure in the United States since Republic First Bancorp's in 2024."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/United_Fidelity_Bank",
+      "excerpt": "United Fidelity Bank was an American bank. It was established in 1914 and closed by the Office of the Comptroller of the Currency on November 27, 2026."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/United_Fidelity_Bank",
+      "excerpt": "The Federal Deposit Insurance Corporation (FDIC) estimated that the closure would cost the Deposit Insurance Fund $1.83 billion."
+    },
+    {
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
+      "excerpt": "Researchers documented an unprecedented number of eastern Pacific leatherback turtle nests across several Ecuadorian beaches during the 2025-2026 nesting season."
+    },
+    {
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
+      "excerpt": "These sites are located more than 1,000 miles from the turtles' traditional nesting grounds in Mexico and Costa Rica."
+    },
+    {
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
+      "excerpt": "According to a leading marine ecotoxicologist at Simon Fraser University, the shift in nesting activity suggests that leatherbacks may be responding to rising ocean temperatures by seeking out coastal environments with cooler conditions."
+    }
+  ]
+}

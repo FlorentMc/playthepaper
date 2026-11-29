@@ -1,57 +1,69 @@
 {
   "date": "2026-11-29",
-  "kind": "evergreen",
-  "label": "Evergreen · History",
-  "version": 1,
+  "kind": "news",
+  "label": "Today",
+  "version": 2,
   "puzzles": [
-    "word-2026-11-29-en-v1",
+    "word-2026-11-29-en-v2",
     "sudoku-2026-11-29-en-easy-v1",
     "sudoku-2026-11-29-en-medium-v1",
     "sudoku-2026-11-29-en-hard-v1",
-    "letters-2026-11-29-en-v1",
-    "crossword-2026-11-29-en-v1",
-    "quiz-2026-11-29-en-v1"
+    "letters-2026-11-29-en-v2",
+    "crossword-2026-11-29-en-v2",
+    "quiz-2026-11-29-en-v2"
   ],
   "stories": [
     {
-      "id": "history-1-gutenberg",
-      "headline": "Forty-two lines to a page: the book that started the press",
-      "summary": "The Gutenberg Bible, printed in the 1450s by Johannes Gutenberg in Mainz, was the earliest major book printed in Europe using mass-produced metal movable type. Most of its pages carry 42 lines, giving it the name 42-line Bible, and a complete copy has 1,288 pages, usually bound in two volumes. Of the 158 or 180 copies originally printed, 49 survive in at least substantial portion.",
+      "id": "2026-11-29-1",
+      "headline": "Palmeiras win a fourth Copa Libertadores in Montevideo",
+      "summary": "Palmeiras of Brazil have won the Copa Libertadores for the fourth time. They beat the Argentine team Estudiantes 1–0 at the Estadio Centenario in Montevideo, Uruguay, on 28 November. It was the 67th edition of South America's premier club football tournament, which is organised by CONMEBOL.",
       "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Gutenberg_Bible",
-      "publishedAt": "evergreen"
+      "url": "https://en.wikipedia.org/wiki/2026_Copa_Libertadores_final",
+      "publishedAt": "2026-11-28"
     },
     {
-      "id": "history-1-pyramid",
-      "headline": "The tallest thing on Earth for 3,700 years",
-      "summary": "The Great Pyramid of Giza was built around 2600 BC, over about 26 years, as the tomb of the pharaoh Khufu. Initially standing at 146.6 metres, it was the world's tallest human-made structure for more than 3,700 years. Over time most of its smooth white limestone casing was removed, lowering it to the current 138.5 metres.",
+      "id": "2026-11-29-2",
+      "headline": "Labor loses Victoria after twelve years in office",
+      "summary": "Voters in the Australian state of Victoria have elected a new Legislative Assembly. The Liberal/National Coalition won a majority of its seats, ending 12 years of Labor government in what was described as a landslide. Premier Ben Carroll, who had sought a fourth consecutive Labor term, conceded defeat to the Coalition's leader, Jess Wilson.",
       "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
-      "publishedAt": "evergreen"
+      "url": "https://en.wikipedia.org/wiki/2026_Victorian_state_election",
+      "publishedAt": "2026-11-28"
     },
     {
-      "id": "history-1-machu",
-      "headline": "A citadel on a ridge above the Urubamba",
-      "summary": "Machu Picchu is a 15th-century Inca citadel on a mountain ridge at 2,430 metres in southern Peru, about 80 km north-west of Cusco, above the Urubamba River. Estimated to have been built around 1450, it is believed to have served as an estate for the Inca emperor Pachacuti, and it was abandoned roughly a century later.",
+      "id": "2026-11-29-3",
+      "headline": "A bank founded in 1914 becomes America's biggest failure since 2024",
+      "summary": "United Fidelity Bank of Indiana has been shut down by the Office of the Comptroller of the Currency, after regulators found it likely to default on its debts. The bank was established in 1914 and held around $5.9 billion in assets, making this the largest bank failure in the United States since 2024. The Federal Deposit Insurance Corporation expects the closure to cost its Deposit Insurance Fund $1.83 billion.",
       "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Machu_Picchu",
-      "publishedAt": "evergreen"
+      "url": "https://en.wikipedia.org/wiki/United_Fidelity_Bank",
+      "publishedAt": "2026-11-28"
+    },
+    {
+      "id": "2026-11-29-4",
+      "headline": "Leatherback turtles are nesting a thousand miles from home",
+      "summary": "Researchers have documented an unprecedented number of eastern Pacific leatherback turtle nests on several Ecuadorian beaches during the 2025-2026 nesting season. The sites lie more than 1,000 miles from the turtles' traditional nesting grounds in Mexico and Costa Rica. Scientists suggest the animals may be responding to rising ocean temperatures by seeking out coastal environments with cooler conditions.",
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
+      "publishedAt": "2026-11-27"
     }
   ],
   "seeds": {
-    "history-1-gutenberg": [
+    "2026-11-29-1": [
       "quiz:1",
-      "quiz:4",
-      "letters",
-      "crossword:1 Down"
+      "quiz:2"
     ],
-    "history-1-pyramid": [
-      "quiz:2",
+    "2026-11-29-2": [
       "quiz:3",
-      "word"
+      "letters",
+      "crossword:2 Down"
     ],
-    "history-1-machu": [
-      "quiz:5"
+    "2026-11-29-3": [
+      "quiz:4"
+    ],
+    "2026-11-29-4": [
+      "quiz:5",
+      "word",
+      "crossword:1 Down"
     ]
-  }
+  },
+  "publishedAt": "2026-11-29T02:27:44.908296Z"
 }

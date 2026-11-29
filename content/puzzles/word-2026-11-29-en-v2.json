@@ -1,0 +1,21 @@
+{
+  "id": "word-2026-11-29-en-v2",
+  "game": "word",
+  "editionDate": "2026-11-29",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "dictionaryVersion": "enable1-2026-09",
+  "payload": {
+    "length": 6,
+    "firstLetter": "T",
+    "maxGuesses": 6,
+    "teaser": "Today's word comes from a story about an unexpected nesting season on Ecuador's beaches."
+  },
+  "reveal": {
+    "answer": "TURTLE",
+    "storyId": "2026-11-29-4",
+    "excerpt": "Researchers documented an unprecedented number of eastern Pacific leatherback turtle nests across several Ecuadorian beaches during the 2025-2026 nesting season."
+  },
+  "storyId": "2026-11-29-4"
+}

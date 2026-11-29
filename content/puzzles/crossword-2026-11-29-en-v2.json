@@ -1,0 +1,120 @@
+{
+  "id": "crossword-2026-11-29-en-v2",
+  "game": "crossword",
+  "editionDate": "2026-11-29",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "dictionaryVersion": "enable1-2026-09",
+  "payload": {
+    "size": 5,
+    "grid": [
+      "##...",
+      "##...",
+      ".....",
+      "...##",
+      "...##"
+    ],
+    "clues": {
+      "across": [
+        {
+          "number": 1,
+          "row": 0,
+          "col": 2,
+          "length": 3,
+          "clue": "Be in debt"
+        },
+        {
+          "number": 4,
+          "row": 1,
+          "col": 2,
+          "length": 3,
+          "clue": "Argument against"
+        },
+        {
+          "number": 5,
+          "row": 2,
+          "col": 0,
+          "length": 5,
+          "clue": "Pay out"
+        },
+        {
+          "number": 7,
+          "row": 3,
+          "col": 0,
+          "length": 3,
+          "clue": "Age or epoch"
+        },
+        {
+          "number": 8,
+          "row": 4,
+          "col": 0,
+          "length": 3,
+          "clue": "Very heavy weight"
+        }
+      ],
+      "down": [
+        {
+          "number": 1,
+          "row": 0,
+          "col": 2,
+          "length": 5,
+          "clue": "Its rising temperatures may explain the move to Ecuador",
+          "storyId": "2026-11-29-4"
+        },
+        {
+          "number": 2,
+          "row": 0,
+          "col": 3,
+          "length": 3,
+          "clue": "What the Coalition did to a majority of Victoria's seats",
+          "storyId": "2026-11-29-2"
+        },
+        {
+          "number": 3,
+          "row": 0,
+          "col": 4,
+          "length": 3,
+          "clue": "Conclusion"
+        },
+        {
+          "number": 5,
+          "row": 2,
+          "col": 0,
+          "length": 3,
+          "clue": "Group of matching items"
+        },
+        {
+          "number": 6,
+          "row": 2,
+          "col": 1,
+          "length": 3,
+          "clue": "Argument in favour"
+        }
+      ]
+    },
+    "teaser": "Two of today's clues come from the news."
+  },
+  "reveal": {
+    "solution": [
+      "##OWE",
+      "##CON",
+      "SPEND",
+      "ERA##",
+      "TON##"
+    ],
+    "seeded": [
+      {
+        "label": "1 Down",
+        "storyId": "2026-11-29-4",
+        "excerpt": "According to a leading marine ecotoxicologist at Simon Fraser University, the shift in nesting activity suggests that leatherbacks may be responding to rising ocean temperatures by seeking out coastal environments with cooler conditions."
+      },
+      {
+        "label": "2 Down",
+        "storyId": "2026-11-29-2",
+        "excerpt": "Media outlets projected the Liberal/National Coalition had won a majority of seats in the Legislative Assembly early in the evening after polls closed, ending 12 years of Labor government in a landslide victory."
+      }
+    ]
+  },
+  "storyId": "2026-11-29-2"
+}
