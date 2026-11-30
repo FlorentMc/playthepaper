@@ -1,0 +1,146 @@
+{
+  "id": "quiz-2026-11-30-en-v2",
+  "game": "quiz",
+  "editionDate": "2026-11-30",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "payload": {
+    "questions": [
+      {
+        "lead": "Spain held a general election on 29 November. All 350 seats in the Congress of Deputies were up for election, along with 209 of the 267 seats in the Senate.",
+        "prompt": "Which party won the most seats in the Congress of Deputies?",
+        "options": [
+          "PSOE",
+          "The Broad Front",
+          "The People's Party",
+          "Vox"
+        ],
+        "level": "easy",
+        "storyId": "2026-11-30-1"
+      },
+      {
+        "lead": "Switzerland puts national questions to its voters several times a year. In 2026 there were votes on 8 March, 14 June, 27 September and 29 November.",
+        "prompt": "How many federal proposals did Swiss citizens decide on 29 November?",
+        "options": [
+          "Two",
+          "Three",
+          "Four",
+          "Five"
+        ],
+        "level": "easy",
+        "storyId": "2026-11-30-2"
+      },
+      {
+        "lead": "On 29 November Swiss citizens decided four federal proposals, one of them a popular initiative aimed at lowering noise pollution.",
+        "prompt": "What did that initiative seek to restrict?",
+        "options": [
+          "Church bells",
+          "Cowbells",
+          "Fireworks",
+          "Motorcycles"
+        ],
+        "level": "easy",
+        "storyId": "2026-11-30-2"
+      },
+      {
+        "lead": "Researchers at Tel Aviv University have asked why early humans gathered small colourful pebbles and other objects of no practical use. They suggest such things were kept as souvenirs.",
+        "prompt": "How far back does the study suggest that habit goes?",
+        "options": [
+          "5,000 years",
+          "50,000 years",
+          "500,000 years",
+          "5 million years"
+        ],
+        "level": "medium",
+        "storyId": "2026-11-30-3"
+      },
+      {
+        "lead": "At Qesem Cave, archaeologists found colourful pebbles carried in from other places. Early humans also made handaxes from flint, sometimes shaping a tool so that an unusual feature stayed visible at its centre.",
+        "prompt": "What did that flint often contain?",
+        "options": [
+          "Fossils",
+          "Gold flecks",
+          "Salt crystals",
+          "Seashells"
+        ],
+        "level": "hard",
+        "storyId": "2026-11-30-3"
+      }
+    ],
+    "wagerQuestion": 4
+  },
+  "reveal": {
+    "answers": [
+      2,
+      2,
+      2,
+      2,
+      0
+    ],
+    "explanations": [
+      "The People's Party won 132 seats in the Congress of Deputies, ahead of PSOE on 116. Vox took 52 seats, the Republican Left of Catalonia 11 and the Broad Front 10.",
+      "Citizens decided four federal proposals that day. Two of them were accepted and two were rejected.",
+      "The initiative to ban noisy fireworks passed with 59.8% of the vote. An amendment easing export restrictions on weapons also passed, with 54.3%.",
+      "The researchers suggest humans were collecting souvenirs as early as 500,000 years ago. The team at Tel Aviv University thinks the habit may have mattered for how our minds evolved.",
+      "The handaxes were made from flint containing fossils or distinctive geological features. Some tools were shaped so that these features stayed intact at their centre, where they could still be touched."
+    ]
+  },
+  "sources": [
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2026_Spanish_general_election",
+      "excerpt": "A general election was held in Spain on 29 November 2026 to elect the members of the 16th Cortes Generales under the Spanish Constitution of 1978. All 350 seats in the Congress of Deputies were up for election, as well as 209 of 267 seats in the Senate."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2026_Spanish_general_election",
+      "excerpt": "For the Congress of Deputies, the People's Party won 132 seats, followed by PSOE with 116 seats, with both of the two main parties losing five seats relative to the last election."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2026_Spanish_general_election",
+      "excerpt": "Vox took 52 seats, a gain of 19 seats. The Republican Left of Catalonia won 11 seats, while the Broad Front won 10 seats."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_29",
+      "excerpt": "Amid an historic turnout, the conservative People's Party, led by opposition leader Alberto Núñez Feijóo, wins a plurality of seats in the Cortes Generales amid a major defeat of the ruling coalition by socialist Prime Minister Pedro Sánchez."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_29",
+      "excerpt": "Swiss citizens vote on four ballot measures, deciding upon increases to the value-added tax for funding pensions, proposals to restrict fireworks to lower noise pollution, changes to taxes for married couples, and the potential easement of export restrictions on weapons."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2026_Swiss_referendums",
+      "excerpt": "Several referendums were held in Switzerland during 2026, with national votes on 8 March, 14 June, 27 September and one planned for 29 November."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2026_Swiss_referendums",
+      "excerpt": "The government has decided to put four proposals to a public vote on 29 November 2026"
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2026_Swiss_referendums",
+      "excerpt": "Proposals to increase VAT to fund AVS and to create a joint taxation model for married couples were rejected by 55.2% and 58.9% of voters respectively, while the initiative to ban noisy fireworks and the amendment to ease export restrictions on weaponry passed by 59.8% and 54.3% respectively."
+    },
+    {
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
+      "excerpt": "New research from Tel Aviv University suggests that humans may have been collecting souvenirs as early as 500,000 years ago, and that this habit could have played an important role in the evolution of memory."
+    },
+    {
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
+      "excerpt": "At Qesem Cave, archaeologists uncovered small, colorful pebbles that had been brought there from different locations, despite having no identifiable practical use."
+    },
+    {
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
+      "excerpt": "Early humans crafted handaxes from flint containing fossils or distinctive geological features. In some instances, the tools were shaped in ways that left these unusual features intact at their center, allowing them to remain visible and accessible to touch."
+    }
+  ]
+}

@@ -1,57 +1,59 @@
 {
   "date": "2026-11-30",
-  "kind": "evergreen",
-  "label": "Evergreen · Nature",
-  "version": 1,
+  "kind": "news",
+  "label": "Today",
+  "version": 2,
   "puzzles": [
-    "word-2026-11-30-en-v1",
+    "word-2026-11-30-en-v2",
     "sudoku-2026-11-30-en-easy-v1",
     "sudoku-2026-11-30-en-medium-v1",
     "sudoku-2026-11-30-en-hard-v1",
-    "letters-2026-11-30-en-v1",
-    "crossword-2026-11-30-en-v1",
-    "quiz-2026-11-30-en-v1"
+    "letters-2026-11-30-en-v2",
+    "crossword-2026-11-30-en-v2",
+    "quiz-2026-11-30-en-v2"
   ],
   "stories": [
     {
-      "id": "nature-1-whale",
-      "headline": "The largest animal that has ever lived",
-      "summary": "The blue whale is the largest animal known ever to have existed. The longest one scientifically measured was 29.9 metres from snout to tail, and the heart of one stranded animal weighed 180 kg, the largest known in any animal. Whalers hunted the species almost to extinction until the International Whaling Commission banned all blue whale hunting in 1966.",
+      "id": "2026-11-30-1",
+      "headline": "Spain's People's Party wins the most seats in Congress",
+      "summary": "Spain held a general election on 29 November, with all 350 seats in the Congress of Deputies up for election. The People's Party, led by Alberto Núñez Feijóo, won 132 seats, ahead of PSOE on 116 and Vox on 52. Prime Minister Pedro Sánchez and his ruling coalition were defeated on an historic turnout.",
       "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Blue_whale",
-      "publishedAt": "evergreen"
+      "url": "https://en.wikipedia.org/wiki/2026_Spanish_general_election",
+      "publishedAt": "2026-11-29"
     },
     {
-      "id": "nature-1-falls",
-      "headline": "A kilometre of falling water in the Venezuelan highlands",
-      "summary": "Angel Falls in Venezuela is the world's tallest uninterrupted waterfall, with a height of 979 metres and a single plunge of 807 metres. The water drops over the edge of the Auyán-tepui mountain in Canaima National Park, a UNESCO World Heritage Site.",
+      "id": "2026-11-30-2",
+      "headline": "Swiss voters approve a ban on noisy fireworks",
+      "summary": "Swiss citizens voted on four federal proposals on 29 November. A popular initiative to restrict noisy fireworks passed with 59.8% of the vote, and an amendment easing export restrictions on weapons passed with 54.3%. Proposals to raise value-added tax to fund pensions and to tax married couples jointly were both rejected.",
       "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Angel_Falls",
-      "publishedAt": "evergreen"
+      "url": "https://en.wikipedia.org/wiki/2026_Swiss_referendums",
+      "publishedAt": "2026-11-29"
     },
     {
-      "id": "nature-1-galapagos",
-      "headline": "The islands that straddle the equator",
-      "summary": "The Galápagos Islands are an archipelago of volcanic islands in the eastern Pacific, located around the equator about 900 km west of the South American mainland. HMS Beagle reached them on 15 September 1835, and the young naturalist Charles Darwin, aboard on the ship's second voyage, was so struck by the volcanic landscape that he later called the archipelago \"that land of craters\".",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Gal%C3%A1pagos_Islands",
-      "publishedAt": "evergreen"
+      "id": "2026-11-30-3",
+      "headline": "A taste for keepsakes may be half a million years old",
+      "summary": "Researchers at Tel Aviv University have asked why early humans gathered objects of no practical use. At Qesem Cave archaeologists found small colourful pebbles brought in from other places, and elsewhere early people made handaxes from flint containing fossils, sometimes shaping the tool to leave the feature visible. The team suggests these were souvenirs, a habit that may have mattered for how our minds evolved.",
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
+      "publishedAt": "2026-11-29"
     }
   ],
   "seeds": {
-    "nature-1-whale": [
+    "2026-11-30-1": [
       "quiz:1",
-      "quiz:5",
-      "crossword:1 Down"
-    ],
-    "nature-1-falls": [
-      "quiz:2",
-      "quiz:4",
       "letters"
     ],
-    "nature-1-galapagos": [
+    "2026-11-30-2": [
+      "quiz:2",
       "quiz:3",
-      "word"
+      "crossword:1 Across"
+    ],
+    "2026-11-30-3": [
+      "quiz:4",
+      "quiz:5",
+      "word",
+      "crossword:5 Across"
     ]
-  }
+  },
+  "publishedAt": "2026-11-30T02:27:11.199406Z"
 }

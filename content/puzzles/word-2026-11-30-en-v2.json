@@ -1,0 +1,21 @@
+{
+  "id": "word-2026-11-30-en-v2",
+  "game": "word",
+  "editionDate": "2026-11-30",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "dictionaryVersion": "enable1-2026-09",
+  "payload": {
+    "length": 6,
+    "firstLetter": "M",
+    "maxGuesses": 6,
+    "teaser": "Today's word comes from a story about the objects early humans carried home."
+  },
+  "reveal": {
+    "answer": "MEMORY",
+    "storyId": "2026-11-30-3",
+    "excerpt": "New research from Tel Aviv University suggests that humans may have been collecting souvenirs as early as 500,000 years ago, and that this habit could have played an important role in the evolution of memory."
+  },
+  "storyId": "2026-11-30-3"
+}
