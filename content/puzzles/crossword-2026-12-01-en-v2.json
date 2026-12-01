@@ -1,0 +1,114 @@
+{
+  "id": "crossword-2026-12-01-en-v2",
+  "game": "crossword",
+  "editionDate": "2026-12-01",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "dictionaryVersion": "enable1-2026-09",
+  "payload": {
+    "size": 5,
+    "grid": [
+      "##...",
+      "#....",
+      ".....",
+      "....#",
+      "...##"
+    ],
+    "clues": {
+      "across": [
+        {
+          "number": 1,
+          "row": 0,
+          "col": 2,
+          "length": 3,
+          "clue": "Buzzing pest"
+        },
+        {
+          "number": 4,
+          "row": 1,
+          "col": 1,
+          "length": 4,
+          "clue": "Song for one voice"
+        },
+        {
+          "number": 5,
+          "row": 2,
+          "col": 0,
+          "length": 5,
+          "clue": "Stamp"
+        },
+        {
+          "number": 6,
+          "row": 3,
+          "col": 0,
+          "length": 4,
+          "clue": "Present, as a question"
+        },
+        {
+          "number": 7,
+          "row": 4,
+          "col": 0,
+          "length": 3,
+          "clue": "Fitting or suitable"
+        }
+      ],
+      "down": [
+        {
+          "number": 1,
+          "row": 0,
+          "col": 2,
+          "length": 5,
+          "clue": "Dusty winter coating that the Martian summer removes",
+          "storyId": "2026-12-01-3"
+        },
+        {
+          "number": 2,
+          "row": 0,
+          "col": 3,
+          "length": 4,
+          "clue": "Green citrus fruit"
+        },
+        {
+          "number": 3,
+          "row": 0,
+          "col": 4,
+          "length": 3,
+          "clue": "Bark shrilly"
+        },
+        {
+          "number": 4,
+          "row": 1,
+          "col": 1,
+          "length": 4,
+          "clue": "On the summit of"
+        },
+        {
+          "number": 5,
+          "row": 2,
+          "col": 0,
+          "length": 3,
+          "clue": "Resort with hot springs"
+        }
+      ]
+    },
+    "teaser": "One of today's clues comes from the news."
+  },
+  "reveal": {
+    "solution": [
+      "##FLY",
+      "#ARIA",
+      "STOMP",
+      "POSE#",
+      "APT##"
+    ],
+    "seeded": [
+      {
+        "label": "1 Down",
+        "storyId": "2026-12-01-3",
+        "excerpt": "During each Martian winter, dusty frost accumulates on the surface. As summer arrives, this frost disappears, exposing older ice with considerably lower dust concentrations."
+      }
+    ]
+  },
+  "storyId": "2026-12-01-3"
+}

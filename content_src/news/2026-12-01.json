@@ -1,0 +1,158 @@
+{
+  "slug": "2026-12-01",
+  "label": "Today",
+  "stories": [
+    {
+      "id": "2026-12-01-1",
+      "headline": "Two hurdlers are named athletes of the year",
+      "summary": "World Athletics has named its athletes of the year. The awards went to the Brazilian hurdler Alison dos Santos and the American hurdler Masai Russell, both unbeaten through the season. Each of them broke a world record on the same day in August.",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/World_Athletics_Awards",
+      "publishedAt": "2026-11-29"
+    },
+    {
+      "id": "2026-12-01-2",
+      "headline": "Sweden's parliament elects a prime minister at the third attempt",
+      "summary": "Sweden has a prime minister again. On 30 November, at its third vote, parliament re-elected Ulf Kristersson for a second consecutive term. His government is a minority coalition with the support of four parties.",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2026_Swedish_government_formation",
+      "publishedAt": "2026-11-30"
+    },
+    {
+      "id": "2026-12-01-3",
+      "headline": "The ice at Mars' north pole is cleaner than thought",
+      "summary": "Researchers at the University of Washington have taken a fresh look at the water ice around Mars' north pole. Earlier work put dust at as much as 25% of the uppermost ice by mass; the new estimate for the older ice is closer to 3%. The ice appears to be layered, with dusty winter frost sitting on much cleaner ice beneath.",
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm",
+      "publishedAt": "2026-11-29"
+    }
+  ],
+  "quiz": {
+    "payload": {
+      "questions": [
+        {
+          "lead": "World Athletics named Masai Russell and Alison dos Santos its athletes of the year, after undefeated seasons in which each of them broke a world record. Russell's record run of 12.09 seconds came in August.",
+          "prompt": "In which event did Masai Russell set that record?",
+          "options": ["100 metres hurdles", "400 metres hurdles", "100 metres", "400 metres"],
+          "level": "easy",
+          "storyId": "2026-12-01-1"
+        },
+        {
+          "lead": "Russell broke the women's 100 metres hurdles world record on 27 August 2026, at a Diamond League meeting where a second world record also fell.",
+          "prompt": "In which city did she run it?",
+          "options": ["Zürich", "Oslo", "Stockholm", "Monaco"],
+          "level": "easy",
+          "storyId": "2026-12-01-1"
+        },
+        {
+          "lead": "Sweden's parliament voted on 30 November and elected Ulf Kristersson prime minister for a second consecutive term.",
+          "prompt": "What is Sweden's parliament called?",
+          "options": ["Folketing", "Riksdag", "Storting", "Eduskunta"],
+          "level": "easy",
+          "storyId": "2026-12-01-2"
+        },
+        {
+          "lead": "A University of Washington team has re-examined the water ice around Mars' north pole, using data from orbiting spacecraft together with measurements from a lander that reached the ice in 2008.",
+          "prompt": "Which NASA mission collected those ice samples near the north pole?",
+          "options": ["Viking 1", "Curiosity", "Phoenix", "InSight"],
+          "level": "medium",
+          "storyId": "2026-12-01-3"
+        },
+        {
+          "lead": "Earlier calculations put dust at as much as 25% of the uppermost ice at Mars' north pole by mass. The new analysis looked instead at the older ice that the Martian summer exposes.",
+          "prompt": "How much of that older ice does the new work suggest is dust?",
+          "options": ["About 3%", "About 8%", "About 15%", "About 20%"],
+          "level": "hard",
+          "storyId": "2026-12-01-3"
+        }
+      ],
+      "wagerQuestion": 4
+    },
+    "reveal": {
+      "answers": [0, 0, 1, 2, 0],
+      "explanations": [
+        "She runs the 100 metres hurdles, where her 12.09 seconds is the world record. The mark took the record from Tobi Amusan, who ran 12.12 seconds in 2022.",
+        "The meeting was the Zürich Diamond League. Alison dos Santos broke the men's world record with a time of 45.80 seconds on the same day.",
+        "Sweden's parliament is the Riksdag. Kristersson was re-elected at its third vote, leading a minority coalition with the support of four parties.",
+        "The Mars Phoenix mission collected the samples in 2008. It followed the loss of the Polar Lander near the south pole in 1999.",
+        "The revised figure for the older, exposed ice is closer to just 3%. A dusty frost gathers each Martian winter and then disappears, uncovering the cleaner ice below."
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_29",
+        "excerpt": "In athletics, Brazilian 400-metre hurdler Alison dos Santos and American 100-metre hurdler Masai Russell are named Athletes of the Year by World Athletics, following their undefeated seasons and world-record performances."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Masai_Russell",
+        "excerpt": "On August 27, 2026, Russell won the 100 m hurdles in the 2026 Zürich Diamond League with a world record time of 12.09 seconds, one of two world records set at that meet."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Masai_Russell",
+        "excerpt": "This broke the previous record time of 12.12s by Tobi Amusan back in 2022."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alison_dos_Santos",
+        "excerpt": "On 27 August 2026, dos Santos broke the world record in the event with a time of 45.80 seconds."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2026_Swedish_government_formation",
+        "excerpt": "On the third vote of the Riksdag, held on 30 November 2026, Ulf Kristersson was re-elected Prime Minister with a minority coalition consisting of support from four parties M, C, KD, and L."
+      },
+      {
+        "publisher": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm",
+        "excerpt": "Now, a University of Washington (UW) study published in npj Space Exploration has revealed that ice at Mars' north pole contains considerably less dust than previously estimated."
+      },
+      {
+        "publisher": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm",
+        "excerpt": "In 2008, its Mars Phoenix mission successfully collected ice samples near the planet's north pole. The achievement was particularly significant following the loss of the Polar Lander near the south pole in 1999."
+      },
+      {
+        "publisher": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm",
+        "excerpt": "Earlier calculations estimated that dust could account for as much as 25% of the uppermost polar ice by mass. The revised analysis suggests that the figure for the exposed older ice is closer to just 3%."
+      }
+    ]
+  },
+  "seeds": {
+    "word": {
+      "answer": "RECORD",
+      "storyId": "2026-12-01-1",
+      "teaser": "Today's word comes from a story about two hurdlers named athletes of the year.",
+      "excerpt": "On 27 August 2026, dos Santos broke the world record in the event with a time of 45.80 seconds."
+    },
+    "letters": {
+      "pangram": "HURDLES",
+      "storyId": "2026-12-01-1",
+      "teaser": "Today's letters come from a story about the athletes of the year named by World Athletics.",
+      "excerpt": "On August 27, 2026, Russell won the 100 m hurdles in the 2026 Zürich Diamond League with a world record time of 12.09 seconds, one of two world records set at that meet."
+    },
+    "crossword": [
+      {
+        "answer": "FROST",
+        "clue": "Dusty winter coating that the Martian summer removes",
+        "storyId": "2026-12-01-3",
+        "excerpt": "During each Martian winter, dusty frost accumulates on the surface. As summer arrives, this frost disappears, exposing older ice with considerably lower dust concentrations."
+      },
+      {
+        "answer": "POLAR",
+        "clue": "Of the regions where Martian ice lies exposed",
+        "storyId": "2026-12-01-3",
+        "excerpt": "Most Martian ice lies beneath a blanket of surface dust, although some is exposed in the polar regions."
+      },
+      {
+        "answer": "VOTE",
+        "clue": "What Sweden's parliament held for a third time on 30 November",
+        "storyId": "2026-12-01-2",
+        "excerpt": "On the third vote of the Riksdag, held on 30 November 2026, Ulf Kristersson was re-elected Prime Minister with a minority coalition consisting of support from four parties M, C, KD, and L."
+      }
+    ]
+  }
+}
