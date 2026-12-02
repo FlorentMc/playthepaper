@@ -1,57 +1,69 @@
 {
   "date": "2026-12-02",
-  "kind": "evergreen",
-  "label": "Evergreen · Technology",
-  "version": 1,
+  "kind": "news",
+  "label": "Today",
+  "version": 2,
   "puzzles": [
-    "word-2026-12-02-en-v1",
+    "word-2026-12-02-en-v2",
     "sudoku-2026-12-02-en-easy-v1",
     "sudoku-2026-12-02-en-medium-v1",
     "sudoku-2026-12-02-en-hard-v1",
-    "letters-2026-12-02-en-v1",
-    "crossword-2026-12-02-en-v1",
-    "quiz-2026-12-02-en-v1"
+    "letters-2026-12-02-en-v2",
+    "crossword-2026-12-02-en-v2",
+    "quiz-2026-12-02-en-v2"
   ],
   "stories": [
     {
-      "id": "technology-1-flyer",
-      "headline": "Twelve seconds that began the age of flight",
-      "summary": "On 17 December 1903 the Wright Flyer made the first sustained flight by a piloted, powered and controlled heavier-than-air aircraft, near Kitty Hawk, North Carolina. The brothers flew it four times that day: Orville's first flight lasted 12 seconds and covered 37 metres, shorter than the wingspan of a Boeing 747, and the fourth, by Wilbur, stayed up for 59 seconds and covered 260 metres. Unoccupied, the machine weighed 274 kg.",
+      "id": "2026-12-02-1",
+      "headline": "India's lower house votes to enlarge itself",
+      "summary": "The Lok Sabha, the lower house of India's parliament, has passed a bill to expand its chamber from 550 to 850 seats. The bill was tabled on 30 November by Arjun Ram Meghwal, the Minister of Law and Justice, and now heads to the Rajya Sabha for approval. Of the enlarged chamber, 815 members would be elected from the States and 35 from Union territories.",
       "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Wright_Flyer",
-      "publishedAt": "evergreen"
+      "url": "https://en.wikipedia.org/wiki/Constitution_(132nd_Amendment)_Bill,_2026",
+      "publishedAt": "2026-12-01"
     },
     {
-      "id": "technology-1-chip",
-      "headline": "The first microprocessor you could buy",
-      "summary": "The Intel 4004, released on 15 November 1971, was the first in a long line of Intel central processing units. Priced at 60 US dollars, the chip packed 2,300 transistors and ran at a maximum clock rate of 740 kHz.",
+      "id": "2026-12-02-2",
+      "headline": "North Korea's leader takes his armoured train to Beijing",
+      "summary": "Kim Jong Un has arrived in Beijing on his first state visit to China. He travelled there on his Taeyangho armoured train. Reports say the visit will focus on promoting economic and trade ties between the two countries.",
       "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Intel_4004",
-      "publishedAt": "evergreen"
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_1",
+      "publishedAt": "2026-12-01"
     },
     {
-      "id": "technology-1-canal",
-      "headline": "A staircase of water across an isthmus",
-      "summary": "The Panama Canal is an artificial 82-kilometre waterway that cuts across the narrowest point of the Isthmus of Panama to connect the Caribbean Sea with the Pacific Ocean. It was formally opened on 15 August 1914, with the passage of the cargo ship SS Ancon. Locks at each end lift ships up to Gatun Lake, 26 metres above sea level, and lower them again on the other side.",
+      "id": "2026-12-02-3",
+      "headline": "An independent wins the governorship of Gagauzia",
+      "summary": "Alexandr Stoianoglo, who stood as an independent candidate, has been elected governor of Gagauzia, an autonomous territorial unit of Moldova. He won in the second round, defeating the PSRM candidate Fiodor Gagauz. The region's autonomy is intended for the local Gagauz people.",
       "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Panama_Canal",
-      "publishedAt": "evergreen"
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_29",
+      "publishedAt": "2026-11-29"
+    },
+    {
+      "id": "2026-12-02-4",
+      "headline": "Reinforced ice as strong as concrete",
+      "summary": "Researchers have developed a reinforced material called BioPykrete. It is approximately 10 times stronger than conventional ice and can absorb about 70 times more energy before failing. Instead of shattering abruptly under stress, it can gradually deform before breaking.",
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm",
+      "publishedAt": "2026-12-01"
     }
   ],
   "seeds": {
-    "technology-1-flyer": [
+    "2026-12-02-1": [
       "quiz:1",
-      "quiz:2",
-      "word"
+      "quiz:4",
+      "word",
+      "crossword:5 Across"
     ],
-    "technology-1-canal": [
+    "2026-12-02-2": [
+      "quiz:2",
+      "letters",
+      "crossword:1 Down"
+    ],
+    "2026-12-02-3": [
       "quiz:3"
     ],
-    "technology-1-chip": [
-      "quiz:4",
-      "quiz:5",
-      "letters",
-      "crossword:4 Across"
+    "2026-12-02-4": [
+      "quiz:5"
     ]
-  }
+  },
+  "publishedAt": "2026-12-02T02:27:07.283454Z"
 }

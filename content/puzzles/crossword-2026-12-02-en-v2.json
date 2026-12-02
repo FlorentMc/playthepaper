@@ -1,0 +1,120 @@
+{
+  "id": "crossword-2026-12-02-en-v2",
+  "game": "crossword",
+  "editionDate": "2026-12-02",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "dictionaryVersion": "enable1-2026-09",
+  "payload": {
+    "size": 5,
+    "grid": [
+      "##...",
+      "##...",
+      ".....",
+      "...##",
+      "...##"
+    ],
+    "clues": {
+      "across": [
+        {
+          "number": 1,
+          "row": 0,
+          "col": 2,
+          "length": 3,
+          "clue": "Cry loudly"
+        },
+        {
+          "number": 4,
+          "row": 1,
+          "col": 2,
+          "length": 3,
+          "clue": "Greek letter"
+        },
+        {
+          "number": 5,
+          "row": 2,
+          "col": 0,
+          "length": 5,
+          "clue": "What India's lower house wants 850 of",
+          "storyId": "2026-12-02-1"
+        },
+        {
+          "number": 7,
+          "row": 3,
+          "col": 0,
+          "length": 3,
+          "clue": "Have a meal"
+        },
+        {
+          "number": 8,
+          "row": 4,
+          "col": 0,
+          "length": 3,
+          "clue": "Exist, in the present tense"
+        }
+      ],
+      "down": [
+        {
+          "number": 1,
+          "row": 0,
+          "col": 2,
+          "length": 5,
+          "clue": "Kind of visit Kim Jong Un is paying in Beijing",
+          "storyId": "2026-12-02-2"
+        },
+        {
+          "number": 2,
+          "row": 0,
+          "col": 3,
+          "length": 3,
+          "clue": "Grain in muesli"
+        },
+        {
+          "number": 3,
+          "row": 0,
+          "col": 4,
+          "length": 3,
+          "clue": "Public transport vehicle"
+        },
+        {
+          "number": 5,
+          "row": 2,
+          "col": 0,
+          "length": 3,
+          "clue": "Ocean"
+        },
+        {
+          "number": 6,
+          "row": 2,
+          "col": 1,
+          "length": 3,
+          "clue": "Corn unit"
+        }
+      ]
+    },
+    "teaser": "Two of today's clues come from the news."
+  },
+  "reveal": {
+    "solution": [
+      "##SOB",
+      "##TAU",
+      "SEATS",
+      "EAT##",
+      "ARE##"
+    ],
+    "seeded": [
+      {
+        "label": "1 Down",
+        "storyId": "2026-12-02-2",
+        "excerpt": "North Korean leader Kim Jong Un arrives in Beijing by his Taeyangho armoured train in his first state visit to China."
+      },
+      {
+        "label": "5 Across",
+        "storyId": "2026-12-02-1",
+        "excerpt": "The Lok Sabha of India passes a bill to expand its chamber from 550 to 850 seats."
+      }
+    ]
+  },
+  "storyId": "2026-12-02-2"
+}

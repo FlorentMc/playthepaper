@@ -1,0 +1,172 @@
+{
+  "slug": "2026-12-02",
+  "label": "Today",
+  "stories": [
+    {
+      "id": "2026-12-02-1",
+      "headline": "India's lower house votes to enlarge itself",
+      "summary": "The Lok Sabha, the lower house of India's parliament, has passed a bill to expand its chamber from 550 to 850 seats. The bill was tabled on 30 November by Arjun Ram Meghwal, the Minister of Law and Justice, and now heads to the Rajya Sabha for approval. Of the enlarged chamber, 815 members would be elected from the States and 35 from Union territories.",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Constitution_(132nd_Amendment)_Bill,_2026",
+      "publishedAt": "2026-12-01"
+    },
+    {
+      "id": "2026-12-02-2",
+      "headline": "North Korea's leader takes his armoured train to Beijing",
+      "summary": "Kim Jong Un has arrived in Beijing on his first state visit to China. He travelled there on his Taeyangho armoured train. Reports say the visit will focus on promoting economic and trade ties between the two countries.",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_1",
+      "publishedAt": "2026-12-01"
+    },
+    {
+      "id": "2026-12-02-3",
+      "headline": "An independent wins the governorship of Gagauzia",
+      "summary": "Alexandr Stoianoglo, who stood as an independent candidate, has been elected governor of Gagauzia, an autonomous territorial unit of Moldova. He won in the second round, defeating the PSRM candidate Fiodor Gagauz. The region's autonomy is intended for the local Gagauz people.",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_29",
+      "publishedAt": "2026-11-29"
+    },
+    {
+      "id": "2026-12-02-4",
+      "headline": "Reinforced ice as strong as concrete",
+      "summary": "Researchers have developed a reinforced material called BioPykrete. It is approximately 10 times stronger than conventional ice and can absorb about 70 times more energy before failing. Instead of shattering abruptly under stress, it can gradually deform before breaking.",
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm",
+      "publishedAt": "2026-12-01"
+    }
+  ],
+  "quiz": {
+    "payload": {
+      "questions": [
+        {
+          "lead": "India's lower house of parliament, the Lok Sabha, has passed a bill to expand the number of seats in its chamber. At present it may hold up to 550.",
+          "prompt": "How many seats would the bill allow?",
+          "options": ["650", "750", "850", "950"],
+          "level": "easy",
+          "storyId": "2026-12-02-1"
+        },
+        {
+          "lead": "Kim Jong Un has arrived in Beijing on his first state visit to China, where the talks are reported to be about economic and trade ties.",
+          "prompt": "How did the North Korean leader travel to Beijing?",
+          "options": ["By ship", "By road convoy", "By armoured train", "By private aircraft"],
+          "level": "easy",
+          "storyId": "2026-12-02-2"
+        },
+        {
+          "lead": "Gagauzia, an autonomous territorial unit with a governor of its own, has elected the independent candidate Alexandr Stoianoglo in a second round of voting.",
+          "prompt": "Gagauzia is a region of which country?",
+          "options": ["Bulgaria", "Moldova", "Romania", "Ukraine"],
+          "level": "easy",
+          "storyId": "2026-12-02-3"
+        },
+        {
+          "lead": "The Indian bill also sets out where the members of the enlarged 850-seat chamber would come from. Most would be elected from the States, and the rest from Union territories.",
+          "prompt": "How many of the 850 seats would be elected from Union territories?",
+          "options": ["15", "35", "75", "115"],
+          "level": "medium",
+          "storyId": "2026-12-02-1"
+        },
+        {
+          "lead": "BioPykrete does not shatter abruptly under stress. It can gradually deform before breaking, and it takes in far more energy than conventional ice before it finally fails.",
+          "prompt": "How much more energy can BioPykrete absorb than conventional ice?",
+          "options": ["About 7 times more", "About 20 times more", "About 70 times more", "About 200 times more"],
+          "level": "hard",
+          "storyId": "2026-12-02-4"
+        }
+      ],
+      "wagerQuestion": 4
+    },
+    "reveal": {
+      "answers": [2, 2, 1, 1, 2],
+      "explanations": [
+        "The bill would expand the chamber from 550 to 850 seats. It now heads to the Rajya Sabha, the upper house, for approval.",
+        "He arrived in Beijing on his Taeyangho armoured train. It was his first state visit to China.",
+        "Gagauzia is an autonomous territorial unit of Moldova. Stoianoglo was elected in the second round, defeating the PSRM candidate Fiodor Gagauz.",
+        "35 of the 850 members would be elected from Union territories, and 815 from the States. The bill was tabled in the Lok Sabha on 30 November by Arjun Ram Meghwal, the Minister of Law and Justice.",
+        "It can absorb about 70 times more energy before failing. It is also approximately 10 times stronger than conventional ice, a compressive strength comparable to that of concrete."
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_1",
+        "excerpt": "The Lok Sabha of India passes a bill to expand its chamber from 550 to 850 seats. The bill now heads to the Rajya Sabha for approval."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Constitution_(132nd_Amendment)_Bill,_2026",
+        "excerpt": "It was tabled in the Lok Sabha on 30 November 2026 by Arjun Ram Meghwal, the Minister of Law and Justice. 815 of the 850 members will be elected from the States and 35 members will be elected from Union territories."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_1",
+        "excerpt": "North Korean leader Kim Jong Un arrives in Beijing by his Taeyangho armoured train in his first state visit to China. The high-level visit will reportedly focus on promoting economic and trade ties between both countries."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_29",
+        "excerpt": "In Moldova, independent candidate Alexandr Stoianoglo is elected in the second round as the governor of Gagauzia, defeating PSRM candidate Fiodor Gagauz."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gagauzia",
+        "excerpt": "Gagauzia or Gagauz-Yeri, officially the Autonomous Territorial Unit of Gagauzia (ATUG), is an autonomous territorial unit of Moldova. Its autonomy is intended for the local Gagauz people, a Turkic primarily Orthodox Christian ethnic group."
+      },
+      {
+        "publisher": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm",
+        "excerpt": "Researchers have now developed a reinforced material called BioPykrete that could help overcome this weakness. It is approximately 10 times stronger than conventional ice and can absorb about 70 times more energy before failing."
+      },
+      {
+        "publisher": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm",
+        "excerpt": "Instead of abruptly shattering under stress, BioPykrete can gradually deform before breaking."
+      },
+      {
+        "publisher": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm",
+        "excerpt": "Laboratory experiments revealed that BioPykrete could withstand approximately 10 times more compressive stress than pure ice, achieving compressive strength comparable to that of conventional concrete."
+      }
+    ]
+  },
+  "seeds": {
+    "word": {
+      "answer": "EXPAND",
+      "storyId": "2026-12-02-1",
+      "teaser": "Today's word comes from a story about India's plan to enlarge its parliament.",
+      "excerpt": "The Lok Sabha of India passes a bill to expand its chamber from 550 to 850 seats. The bill now heads to the Rajya Sabha for approval."
+    },
+    "letters": {
+      "pangram": "ARMOURED",
+      "storyId": "2026-12-02-2",
+      "teaser": "Today's letters come from a story about a train journey to Beijing.",
+      "excerpt": "North Korean leader Kim Jong Un arrives in Beijing by his Taeyangho armoured train in his first state visit to China."
+    },
+    "crossword": [
+      {
+        "answer": "PURE",
+        "clue": "Unmixed, like the plain ice in the comparison",
+        "storyId": "2026-12-02-4",
+        "excerpt": "Laboratory experiments revealed that BioPykrete could withstand approximately 10 times more compressive stress than pure ice, achieving compressive strength comparable to that of conventional concrete."
+      },
+      {
+        "answer": "ROUND",
+        "clue": "Stage of voting, the second of which settled Gagauzia",
+        "storyId": "2026-12-02-3",
+        "excerpt": "In Moldova, independent candidate Alexandr Stoianoglo is elected in the second round as the governor of Gagauzia, defeating PSRM candidate Fiodor Gagauz."
+      },
+      {
+        "answer": "STATE",
+        "clue": "Kind of visit Kim Jong Un is paying in Beijing",
+        "storyId": "2026-12-02-2",
+        "excerpt": "North Korean leader Kim Jong Un arrives in Beijing by his Taeyangho armoured train in his first state visit to China."
+      },
+      {
+        "answer": "SEATS",
+        "clue": "What India's lower house wants 850 of",
+        "storyId": "2026-12-02-1",
+        "excerpt": "The Lok Sabha of India passes a bill to expand its chamber from 550 to 850 seats."
+      }
+    ]
+  }
+}
