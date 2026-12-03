@@ -1,0 +1,131 @@
+{
+  "id": "quiz-2026-12-03-en-v2",
+  "game": "quiz",
+  "editionDate": "2026-12-03",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "payload": {
+    "questions": [
+      {
+        "lead": "Kenya's president has launched the country's first commercial oil project. It makes Kenya an oil-producing country.",
+        "prompt": "In which Kenyan county did commercial crude oil production begin?",
+        "options": [
+          "Kisumu",
+          "Nakuru",
+          "Turkana",
+          "Mombasa"
+        ],
+        "level": "easy",
+        "storyId": "2026-12-03-1"
+      },
+      {
+        "lead": "Major League Baseball's owners and the players' association could not agree new terms before their labour contract ran out, and the owners have shut the players out.",
+        "prompt": "Which measure are the owners proposing that the players' association opposes?",
+        "options": [
+          "A salary cap",
+          "A shorter season",
+          "A ban on trades",
+          "A smaller draft"
+        ],
+        "level": "easy",
+        "storyId": "2026-12-03-2"
+      },
+      {
+        "lead": "Germany's cabinet has agreed to limit what drivers pay at the pump. The measure replaces a tax cut that is about to expire.",
+        "prompt": "How long is Germany's cap on petrol and diesel prices due to last?",
+        "options": [
+          "One month",
+          "Three months",
+          "Six months",
+          "One year"
+        ],
+        "level": "easy",
+        "storyId": "2026-12-03-3"
+      },
+      {
+        "lead": "Researchers at Oregon State University grew potatoes in soil made to imitate the Moon's surface. They mixed in vermicompost, the material earthworms make from organic waste.",
+        "prompt": "What share of vermicompost let the plants match potatoes grown in Earth soil?",
+        "options": [
+          "5%",
+          "15%",
+          "30%",
+          "60%"
+        ],
+        "level": "medium",
+        "storyId": "2026-12-03-4"
+      },
+      {
+        "lead": "The Kenyan project is operated by Gulf Energy, and a target has been set for its output in the first phase.",
+        "prompt": "How many barrels a day is the Kenyan project initially targeting?",
+        "options": [
+          "2,000 barrels",
+          "20,000 barrels",
+          "200,000 barrels",
+          "2 million barrels"
+        ],
+        "level": "hard",
+        "storyId": "2026-12-03-1"
+      }
+    ],
+    "wagerQuestion": 4
+  },
+  "reveal": {
+    "answers": [
+      2,
+      0,
+      1,
+      2,
+      1
+    ],
+    "explanations": [
+      "Production began in Turkana County. The launch makes Kenya an oil-producing country.",
+      "The owners are proposing to implement a salary cap, which the players' association opposes. The lockout began on 2 December 2026, when the collective bargaining agreement expired.",
+      "The cap is to run for three months. It is scheduled to begin on 1 January 2027 and replaces an expiring reduction in fuel tax.",
+      "Plants grown in mixtures containing 30% vermicompost did as well as those cultivated in Earth soil. Without the organic supplement, the plants showed stunted growth and poorly developed root systems.",
+      "The Gulf Energy-operated project is initially targeting 20,000 barrels daily. President William Ruto launched the commercial crude oil production in Turkana County."
+    ]
+  },
+  "sources": [
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_2",
+      "excerpt": "Kenya becomes an oil-producing country as President William Ruto launches commercial crude oil production in Turkana County, with the Gulf Energy-operated project initially targeting 20,000 barrels daily."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2026_Major_League_Baseball_lockout",
+      "excerpt": "The 2026 Major League Baseball lockout is an ongoing work stoppage, the tenth such in Major League Baseball (MLB) history."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2026_Major_League_Baseball_lockout",
+      "excerpt": "It began at 12:01 a.m. EST on December 2, 2026, after MLB owners voted unanimously to enact a lockout upon the expiration of the 2021–22 collective bargaining agreement between the league and the Major League Baseball Players Association (MLBPA)."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2026_Major_League_Baseball_lockout",
+      "excerpt": "The major issue under dispute is MLB owners proposing to implement a salary cap, which the MLBPA opposes."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_2",
+      "excerpt": "Germany's cabinet approves a three-month cap on petrol and diesel prices, scheduled to begin on January 1, 2027, replacing an expiring fuel tax reduction."
+    },
+    {
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
+      "excerpt": "Researchers at Oregon State University have demonstrated that potatoes grown in simulated lunar soil enriched with organic matter are safe to eat and can match the growth and yields of potatoes cultivated in Earth soil."
+    },
+    {
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
+      "excerpt": "Potato plants grown in mixtures containing 30% vermicompost developed and grew as well as those cultivated in Earth soil. Without the organic supplement, the plants struggled severely, displaying stunted growth and poorly developed root systems."
+    },
+    {
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
+      "excerpt": "Vermicompost is a nutrient-rich material created when earthworms break down organic waste."
+    }
+  ]
+}

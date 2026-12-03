@@ -1,0 +1,21 @@
+{
+  "id": "word-2026-12-03-en-v2",
+  "game": "word",
+  "editionDate": "2026-12-03",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "dictionaryVersion": "enable1-2026-09",
+  "payload": {
+    "length": 6,
+    "firstLetter": "P",
+    "maxGuesses": 6,
+    "teaser": "Today's word comes from a story about crops grown in imitation Moon soil."
+  },
+  "reveal": {
+    "answer": "POTATO",
+    "storyId": "2026-12-03-4",
+    "excerpt": "Potato plants grown in mixtures containing 30% vermicompost developed and grew as well as those cultivated in Earth soil."
+  },
+  "storyId": "2026-12-03-4"
+}
