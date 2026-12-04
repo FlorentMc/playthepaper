@@ -1,0 +1,227 @@
+{
+  "slug": "2026-12-04",
+  "label": "Today",
+  "stories": [
+    {
+      "id": "2026-12-04-1",
+      "headline": "A bridge for wild animals opens over a freeway",
+      "summary": "A vegetated bridge built for animals has opened above the ten-lane Ventura Freeway in Los Angeles. It links the Simi Hills with the isolated Santa Monica Mountains, whose mountain lion population had been cut off by the road. The official opening ceremony was held on December 2, 2026, and it is the world's largest wildlife crossing.",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Wallis_Annenberg_Wildlife_Crossing",
+      "publishedAt": "2026-12-02"
+    },
+    {
+      "id": "2026-12-04-2",
+      "headline": "Twitch names a new chief executive",
+      "summary": "The live-streaming platform Twitch has named Stephen Gillett as its new chief executive. He succeeds Dan Clancy, who said on December 2 that he was stepping down, and will take up the position in January 2027. Gillett stepped down as chief executive of Verily as part of the announcement.",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Stephen_Gillett",
+      "publishedAt": "2026-12-03"
+    },
+    {
+      "id": "2026-12-04-3",
+      "headline": "France votes to examine the indemnity it imposed in 1825",
+      "summary": "France's National Assembly has approved a bill to create a joint committee with Haiti. The committee would assess the indemnity France imposed in 1825 in return for recognising Haitian independence, and examine possible restitution. The vote was 134 to 0, with 49 abstentions, and the bill now goes to the Senate.",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_3",
+      "publishedAt": "2026-12-03"
+    },
+    {
+      "id": "2026-12-04-4",
+      "headline": "A three-star system sits 28 light-years away",
+      "summary": "Astronomers have found an unusual system of three stars just 28 light-years from Earth. It holds two white dwarfs, the extremely dense remnants of Sun-like stars that have exhausted their fuel, and a red dwarf much dimmer than the Sun. The find challenges ideas about how stars live, die and interact.",
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm",
+      "publishedAt": "2026-12-03"
+    }
+  ],
+  "quiz": {
+    "payload": {
+      "questions": [
+        {
+          "lead": "A vegetated bridge for animals has opened above the ten-lane Ventura Freeway in Los Angeles, the largest wildlife crossing in the world. It links the Simi Hills with the isolated Santa Monica Mountains.",
+          "prompt": "Which animal's cut-off population drove the project?",
+          "options": [
+            "Mountain lion",
+            "Grizzly bear",
+            "Pronghorn antelope",
+            "Bighorn sheep"
+          ],
+          "level": "easy",
+          "storyId": "2026-12-04-1"
+        },
+        {
+          "lead": "Stephen Gillett, an American technology executive, was named on December 3 as the next chief executive of a well-known live-streaming service. He succeeds Dan Clancy.",
+          "prompt": "Which service will Gillett lead?",
+          "options": [
+            "Twitch",
+            "Kick",
+            "Rumble",
+            "DLive"
+          ],
+          "level": "easy",
+          "storyId": "2026-12-04-2"
+        },
+        {
+          "lead": "France's National Assembly voted on December 3 to set up a joint committee with another country. The committee would assess an indemnity France imposed in 1825 in return for recognising that country's independence.",
+          "prompt": "Which country is the committee to be formed with?",
+          "options": [
+            "Senegal",
+            "Algeria",
+            "Haiti",
+            "Madagascar"
+          ],
+          "level": "easy",
+          "storyId": "2026-12-04-3"
+        },
+        {
+          "lead": "Astronomers looking for planets around a red dwarf instead found two white dwarfs keeping it company, in a stellar system unlike anything else known in the Sun's neighbourhood.",
+          "prompt": "How far from Earth does the system lie?",
+          "options": [
+            "28 light-years",
+            "280 light-years",
+            "2,800 light-years",
+            "28,000 light-years"
+          ],
+          "level": "medium",
+          "storyId": "2026-12-04-4"
+        },
+        {
+          "lead": "In 1825 France agreed to recognise Haitian independence in return for an indemnity, in claims over property lost through the Haitian Revolution. France later agreed to reduce the remaining debt to 60 million, to be paid over 30 years.",
+          "prompt": "What indemnity did France demand in 1825?",
+          "options": [
+            "15 million francs",
+            "50 million francs",
+            "150 million francs",
+            "500 million francs"
+          ],
+          "level": "hard",
+          "storyId": "2026-12-04-3"
+        }
+      ],
+      "wagerQuestion": 4
+    },
+    "reveal": {
+      "answers": [
+        0,
+        0,
+        2,
+        0,
+        2
+      ],
+      "explanations": [
+        "The crossing was driven by the mountain lion population of the Santa Monica Mountains, which had become genetically isolated. The Ventura Freeway had stopped the animals moving north to the Simi Hills.",
+        "Gillett will lead Twitch. He was named on December 3, 2026 and will take up the position in January 2027.",
+        "The committee is to be formed with Haiti. The vote was 134 to 0, with 49 abstentions, and the bill now goes to the Senate.",
+        "The system lies just 28 light-years from Earth. It holds two white dwarfs, the dense remnants of Sun-like stars, and a red dwarf much dimmer than the Sun.",
+        "France demanded an indemnity of 150 million francs. It was to be paid in five annual payments of 30 million."
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Wallis_Annenberg_Wildlife_Crossing",
+        "excerpt": "Originally called the Liberty Canyon Wildlife Crossing, the overpass is a critical wildlife crossing that spans the ten-lane Ventura Freeway to connect the Simi Hills with the isolated Santa Monica Mountains."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Wallis_Annenberg_Wildlife_Crossing",
+        "excerpt": "Beginning in the late 20th century, the Santa Monica Mountains's mountain lion population declined and became genetically isolated, primarily because the Ventura Freeway prevented them from moving between the mountains and the Simi Hills to the north."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Wallis_Annenberg_Wildlife_Crossing",
+        "excerpt": "An official opening ceremony was held on December 2, 2026."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_2",
+        "excerpt": "The Wallis Annenberg Wildlife Crossing opens on the Ventura Freeway in Los Angeles, California, U.S., making it the world's largest wildlife crossing."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Stephen_Gillett",
+        "excerpt": "On December 3, 2026, Gillett was named as the new CEO of the live-streaming platform Twitch."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Stephen_Gillett",
+        "excerpt": "He will assume the position beginning January 2027."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Stephen_Gillett",
+        "excerpt": "As part of the announcement, Gillett stepped down as CEO of Verily, being succeeded by Scott Burke."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_3",
+        "excerpt": "Twitch names Stephen Gillett as the successor to CEO Dan Clancy, who announced on December 2 he is stepping down."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_3",
+        "excerpt": "France's National Assembly votes 134–0, with 49 abstentions, to approve a bill to create a joint committee with Haiti to assess the indemnity imposed by France in 1825 for the country's independence, and to examine possible restitution."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_3",
+        "excerpt": "The bill will be submitted to the Senate."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Haitian_independence_debt",
+        "excerpt": "France demanding an indemnity of 150 million francs in five annual payments of 30 million to be paid by Haiti in claims over property, including Haitian slaves, that was lost through the Haitian Revolution in return for diplomatic recognition."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Haitian_independence_debt",
+        "excerpt": "in 1838 France agreed to reduce the remaining debt to 60 million to be paid over 30 years, with the final payment paid in 1883."
+      },
+      {
+        "publisher": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm",
+        "excerpt": "Astronomers have discovered an extraordinary stellar system just 28 light-years from Earth that challenges our understanding of how stars live, die and interact as they evolve."
+      },
+      {
+        "publisher": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm",
+        "excerpt": "The system contains two white dwarfs, the extremely dense remnants of Sun-like stars that have exhausted their fuel, and a red dwarf, a star much dimmer than the Sun."
+      }
+    ]
+  },
+  "seeds": {
+    "word": {
+      "answer": "CANYON",
+      "storyId": "2026-12-04-1",
+      "teaser": "Today's word comes from a story about a new bridge built for wild animals.",
+      "excerpt": "Originally called the Liberty Canyon Wildlife Crossing, the overpass is a critical wildlife crossing that spans the ten-lane Ventura Freeway to connect the Simi Hills with the isolated Santa Monica Mountains."
+    },
+    "letters": {
+      "pangram": "TELESCOPE",
+      "storyId": "2026-12-04-4",
+      "teaser": "Today's letters come from a story about a star system close to the Sun.",
+      "excerpt": "The team turned to the Gemini North telescope, also on Maunakea."
+    },
+    "crossword": [
+      {
+        "answer": "NAMED",
+        "clue": "Appointed to a post, as Twitch's next boss was",
+        "storyId": "2026-12-04-2",
+        "excerpt": "On December 3, 2026, Gillett was named as the new CEO of the live-streaming platform Twitch."
+      },
+      {
+        "answer": "DEBT",
+        "clue": "What France agreed in 1838 to reduce to 60 million",
+        "storyId": "2026-12-04-3",
+        "excerpt": "in 1838 France agreed to reduce the remaining debt to 60 million to be paid over 30 years, with the final payment paid in 1883."
+      },
+      {
+        "answer": "DWARF",
+        "clue": "Small star, white or red in this new system",
+        "storyId": "2026-12-04-4",
+        "excerpt": "The system contains two white dwarfs, the extremely dense remnants of Sun-like stars that have exhausted their fuel, and a red dwarf, a star much dimmer than the Sun."
+      }
+    ]
+  }
+}

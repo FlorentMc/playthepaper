@@ -1,57 +1,68 @@
 {
   "date": "2026-12-04",
-  "kind": "evergreen",
-  "label": "Evergreen · Discovery",
-  "version": 1,
+  "kind": "news",
+  "label": "Today",
+  "version": 2,
   "puzzles": [
-    "word-2026-12-04-en-v1",
+    "word-2026-12-04-en-v2",
     "sudoku-2026-12-04-en-easy-v1",
     "sudoku-2026-12-04-en-medium-v1",
     "sudoku-2026-12-04-en-hard-v1",
-    "letters-2026-12-04-en-v1",
-    "crossword-2026-12-04-en-v1",
-    "quiz-2026-12-04-en-v1"
+    "letters-2026-12-04-en-v2",
+    "crossword-2026-12-04-en-v2",
+    "quiz-2026-12-04-en-v2"
   ],
   "stories": [
     {
-      "id": "discovery-1-penicillin",
-      "headline": "A contaminated plate, a holiday, and the first antibiotic",
-      "summary": "On 3 September 1928, Alexander Fleming returned to his laboratory from a holiday with his family in Suffolk and noticed that one of the culture plates he had left on a bench was contaminated with a fungus, and that the staphylococci around it had been destroyed. He shared the 1945 Nobel Prize in Physiology or Medicine with Howard Florey and Ernst Chain for the discovery of penicillin.",
+      "id": "2026-12-04-1",
+      "headline": "A bridge for wild animals opens over a freeway",
+      "summary": "A vegetated bridge built for animals has opened above the ten-lane Ventura Freeway in Los Angeles. It links the Simi Hills with the isolated Santa Monica Mountains, whose mountain lion population had been cut off by the road. The official opening ceremony was held on December 2, 2026, and it is the world's largest wildlife crossing.",
       "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Alexander_Fleming",
-      "publishedAt": "evergreen"
+      "url": "https://en.wikipedia.org/wiki/Wallis_Annenberg_Wildlife_Crossing",
+      "publishedAt": "2026-12-02"
     },
     {
-      "id": "discovery-1-deep",
-      "headline": "The deepest point in the ocean, measured to the metre",
-      "summary": "The Challenger Deep is the deepest known point of the seabed, lying in the western Pacific at the southern end of the Mariana Trench. A 2021 study put its depth at 10,935 metres, give or take about six metres. The first descent by any vehicle was made by the United States Navy's bathyscaphe Trieste in January 1960.",
+      "id": "2026-12-04-2",
+      "headline": "Twitch names a new chief executive",
+      "summary": "The live-streaming platform Twitch has named Stephen Gillett as its new chief executive. He succeeds Dan Clancy, who said on December 2 that he was stepping down, and will take up the position in January 2027. Gillett stepped down as chief executive of Verily as part of the announcement.",
       "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Challenger_Deep",
-      "publishedAt": "evergreen"
+      "url": "https://en.wikipedia.org/wiki/Stephen_Gillett",
+      "publishedAt": "2026-12-03"
     },
     {
-      "id": "discovery-1-valley",
-      "headline": "The valley where the pharaohs were laid to rest",
-      "summary": "The Valley of the Kings is a wadi on the west bank of the Nile, opposite Thebes, the modern-day Luxor. For nearly 500 years rock-cut tombs were excavated there for the pharaohs and powerful nobles of Egypt's New Kingdom, and it is now known to contain 65 tombs and chambers. Howard Carter discovered the tomb of Tutankhamun there on 4 November 1922.",
+      "id": "2026-12-04-3",
+      "headline": "France votes to examine the indemnity it imposed in 1825",
+      "summary": "France's National Assembly has approved a bill to create a joint committee with Haiti. The committee would assess the indemnity France imposed in 1825 in return for recognising Haitian independence, and examine possible restitution. The vote was 134 to 0, with 49 abstentions, and the bill now goes to the Senate.",
       "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Valley_of_the_Kings",
-      "publishedAt": "evergreen"
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_3",
+      "publishedAt": "2026-12-03"
+    },
+    {
+      "id": "2026-12-04-4",
+      "headline": "A three-star system sits 28 light-years away",
+      "summary": "Astronomers have found an unusual system of three stars just 28 light-years from Earth. It holds two white dwarfs, the extremely dense remnants of Sun-like stars that have exhausted their fuel, and a red dwarf much dimmer than the Sun. The find challenges ideas about how stars live, die and interact.",
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm",
+      "publishedAt": "2026-12-03"
     }
   ],
   "seeds": {
-    "discovery-1-penicillin": [
+    "2026-12-04-1": [
       "quiz:1",
-      "quiz:2",
-      "letters",
-      "crossword:3 Down"
-    ],
-    "discovery-1-deep": [
-      "quiz:3",
-      "quiz:4",
       "word"
     ],
-    "discovery-1-valley": [
+    "2026-12-04-2": [
+      "quiz:2",
+      "crossword:7 Across"
+    ],
+    "2026-12-04-3": [
+      "quiz:3",
       "quiz:5"
+    ],
+    "2026-12-04-4": [
+      "quiz:4",
+      "letters"
     ]
-  }
+  },
+  "publishedAt": "2026-12-04T02:25:22.348904Z"
 }

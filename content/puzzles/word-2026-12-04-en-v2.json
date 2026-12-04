@@ -1,0 +1,21 @@
+{
+  "id": "word-2026-12-04-en-v2",
+  "game": "word",
+  "editionDate": "2026-12-04",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "dictionaryVersion": "enable1-2026-09",
+  "payload": {
+    "length": 6,
+    "firstLetter": "C",
+    "maxGuesses": 6,
+    "teaser": "Today's word comes from a story about a new bridge built for wild animals."
+  },
+  "reveal": {
+    "answer": "CANYON",
+    "storyId": "2026-12-04-1",
+    "excerpt": "Originally called the Liberty Canyon Wildlife Crossing, the overpass is a critical wildlife crossing that spans the ten-lane Ventura Freeway to connect the Simi Hills with the isolated Santa Monica Mountains."
+  },
+  "storyId": "2026-12-04-1"
+}
