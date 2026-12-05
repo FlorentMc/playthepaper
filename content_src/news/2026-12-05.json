@@ -1,0 +1,133 @@
+{
+  "slug": "2026-12-05",
+  "label": "Today",
+  "stories": [
+    {
+      "id": "2026-12-05-1",
+      "headline": "A cricketer of 20 completes the set of centuries",
+      "summary": "Lhuan-dre Pretorius has become the youngest male cricketer to record centuries in all three international formats. The South African batsman reached the mark at 20 years and 252 days, scoring 124 runs in a One Day International against Bangladesh.",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_4",
+      "publishedAt": "2026-12-04"
+    },
+    {
+      "id": "2026-12-05-2",
+      "headline": "Uzbekistan's ruling party elects a new leader and a new name",
+      "summary": "Uzbekistan's ruling party has elected Saida Mirziyoyeva as its leader at a congress in December 2026. She replaces Aktam Haitov, who had served in the role since 2018. The congress also changed the party's name to the New Uzbekistan Party, echoing a slogan used by President Mirziyoyev.",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/New_Uzbekistan_Party",
+      "publishedAt": "2026-12-04"
+    },
+    {
+      "id": "2026-12-05-3",
+      "headline": "New Zealand's heaviest insect returns to the wild",
+      "summary": "One of the world's heaviest insects is coming back in New Zealand after an ambitious 15-year conservation effort. Butterfly Creek and Auckland Zoo have bred tens of thousands of wētāpunga, and 45 relocation efforts have taken 11,000 giant wētā to 10 new locations in the wild.",
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm",
+      "publishedAt": "2026-12-04"
+    }
+  ],
+  "quiz": {
+    "payload": {
+      "questions": [
+        {
+          "lead": "A batsman of 20 became the youngest man to record centuries in all three forms of international cricket on 4 December.",
+          "prompt": "Which country was he playing against when he completed the set?",
+          "options": ["Bangladesh", "Sri Lanka", "Pakistan", "Zimbabwe"],
+          "level": "easy",
+          "storyId": "2026-12-05-1"
+        },
+        {
+          "lead": "Lhuan-dre Pretorius completed the set in a One Day International against Bangladesh, batting for South Africa.",
+          "prompt": "How many runs did he score in that innings?",
+          "options": ["24", "74", "124", "204"],
+          "level": "easy",
+          "storyId": "2026-12-05-1"
+        },
+        {
+          "lead": "The ruling party of a Central Asian country elected Saida Mirziyoyeva as its leader at a congress in December 2026, replacing Aktam Haitov.",
+          "prompt": "Which country's ruling party chose her?",
+          "options": ["Uzbekistan", "Kazakhstan", "Tajikistan", "Kyrgyzstan"],
+          "level": "easy",
+          "storyId": "2026-12-05-2"
+        },
+        {
+          "lead": "At the same congress the party also took a new name, echoing a slogan used by President Mirziyoyev.",
+          "prompt": "What is the party now called?",
+          "options": ["New Uzbekistan Party", "United Uzbekistan Party", "Uzbekistan Renewal Party", "People's Democratic Party"],
+          "level": "medium",
+          "storyId": "2026-12-05-2"
+        },
+        {
+          "lead": "A 15-year programme in New Zealand has bred the giant wētā in captivity and returned it to predator-free islands and fenced mainland reserves.",
+          "prompt": "How many giant wētā has the programme released into the wild?",
+          "options": ["110", "1,100", "11,000", "110,000"],
+          "level": "hard",
+          "storyId": "2026-12-05-3"
+        }
+      ],
+      "wagerQuestion": 4
+    },
+    "reveal": {
+      "answers": [0, 2, 0, 0, 2],
+      "explanations": [
+        "He was playing against Bangladesh in a One Day International. The innings made him the youngest male cricketer to record centuries in all three international formats, at 20 years and 252 days.",
+        "He scored 124 runs. That innings completed the set, and no man had reached it younger than 20 years and 252 days.",
+        "It was Uzbekistan's ruling party. Saida Mirziyoyeva takes over from Aktam Haitov, who had served in the role since 2018.",
+        "The party is now the New Uzbekistan Party. The name echoes a slogan used by President Mirziyoyev.",
+        "The programme has released 11,000 giant wētā. They went out in 45 relocation efforts across 10 new locations in the wild."
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_4",
+        "excerpt": "In cricket, South African batsman Lhuan-dre Pretorius becomes the youngest male cricketer to record centuries in all three international formats at 20 years and 252 days, scoring 124 runs in a One Day International against Bangladesh."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/New_Uzbekistan_Party",
+        "excerpt": "During the party congress in December 2026, the party name was changed to New Uzbekistan Party, echoing the slogan used by President Mirziyoyev. During the congress, Saida Mirziyoyeva was elected as the new party leader, replacing Aktam Haitov who served at the role since 2018."
+      },
+      {
+        "publisher": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm",
+        "excerpt": "Butterfly Creek and Auckland Zoo have bred tens of thousands of wētāpunga, allowing conservationists to carry out 45 relocation efforts involving 11,000 giant wētā across 10 new locations in the wild."
+      }
+    ]
+  },
+  "seeds": {
+    "word": {
+      "answer": "INSECT",
+      "storyId": "2026-12-05-3",
+      "teaser": "Today's word comes from a story about New Zealand's giant wētā.",
+      "excerpt": "Wētāpunga (Deinacrida heteracantha) is the largest of New Zealand's giant wētā species and the heaviest insect in the order Orthoptera, which also includes grasshoppers and crickets."
+    },
+    "letters": {
+      "pangram": "COMEBACK",
+      "storyId": "2026-12-05-3",
+      "teaser": "Today's letters come from a story about the return of a giant insect.",
+      "excerpt": "One of the world's heaviest insects is making a remarkable comeback thanks to an ambitious 15-year conservation effort in New Zealand."
+    },
+    "crossword": [
+      {
+        "answer": "RUNS",
+        "clue": "Scores a batsman piles up; this record-breaker made 124 of them",
+        "storyId": "2026-12-05-1",
+        "excerpt": "In cricket, South African batsman Lhuan-dre Pretorius becomes the youngest male cricketer to record centuries in all three international formats at 20 years and 252 days, scoring 124 runs in a One Day International against Bangladesh."
+      },
+      {
+        "answer": "PARTY",
+        "clue": "Political body that changed its name at a December congress",
+        "storyId": "2026-12-05-2",
+        "excerpt": "During the party congress in December 2026, the party name was changed to New Uzbekistan Party, echoing the slogan used by President Mirziyoyev."
+      },
+      {
+        "answer": "ORDER",
+        "clue": "Rank of classification that groups the wētā with grasshoppers and crickets",
+        "storyId": "2026-12-05-3",
+        "excerpt": "Wētāpunga (Deinacrida heteracantha) is the largest of New Zealand's giant wētā species and the heaviest insect in the order Orthoptera, which also includes grasshoppers and crickets."
+      }
+    ]
+  }
+}

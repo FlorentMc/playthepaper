@@ -1,57 +1,58 @@
 {
   "date": "2026-12-05",
-  "kind": "evergreen",
-  "label": "Evergreen · Everyday",
-  "version": 1,
+  "kind": "news",
+  "label": "Today",
+  "version": 2,
   "puzzles": [
-    "word-2026-12-05-en-v1",
+    "word-2026-12-05-en-v2",
     "sudoku-2026-12-05-en-easy-v1",
     "sudoku-2026-12-05-en-medium-v1",
     "sudoku-2026-12-05-en-hard-v1",
-    "letters-2026-12-05-en-v1",
-    "crossword-2026-12-05-en-v1",
-    "quiz-2026-12-05-en-v1"
+    "letters-2026-12-05-en-v2",
+    "crossword-2026-12-05-en-v2",
+    "quiz-2026-12-05-en-v2"
   ],
   "stories": [
     {
-      "id": "everyday-1-pencil",
-      "headline": "Why there has never been any lead in a pencil",
-      "summary": "The black core of a pencil is graphite and has never contained the element lead. In 1565 a large deposit of graphite was discovered at Borrowdale in Cumbria; in 1795 Nicolas-Jacques Conté found a way to mix powdered graphite with clay and fire the rods in a kiln, and on 30 March 1858 Hymen Lipman received the first patent for attaching an eraser to the end of a pencil.",
+      "id": "2026-12-05-1",
+      "headline": "A cricketer of 20 completes the set of centuries",
+      "summary": "Lhuan-dre Pretorius has become the youngest male cricketer to record centuries in all three international formats. The South African batsman reached the mark at 20 years and 252 days, scoring 124 runs in a One Day International against Bangladesh.",
       "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Pencil",
-      "publishedAt": "evergreen"
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_4",
+      "publishedAt": "2026-12-04"
     },
     {
-      "id": "everyday-1-dominoes",
-      "headline": "Every tile in the box: the arithmetic of a domino set",
-      "summary": "The traditional European domino set consists of 28 tiles, also known as bones, stones or simply dominoes, featuring every combination of spot counts from zero to six. Larger sets extend the idea: a double-nine set has 55 tiles and a double-twelve set 91.",
+      "id": "2026-12-05-2",
+      "headline": "Uzbekistan's ruling party elects a new leader and a new name",
+      "summary": "Uzbekistan's ruling party has elected Saida Mirziyoyeva as its leader at a congress in December 2026. She replaces Aktam Haitov, who had served in the role since 2018. The congress also changed the party's name to the New Uzbekistan Party, echoing a slogan used by President Mirziyoyev.",
       "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Dominoes",
-      "publishedAt": "evergreen"
+      "url": "https://en.wikipedia.org/wiki/New_Uzbekistan_Party",
+      "publishedAt": "2026-12-04"
     },
     {
-      "id": "everyday-1-greenwich",
-      "headline": "The hill where the world's clocks are set",
-      "summary": "The Royal Observatory, Greenwich, stands on a hill in Greenwich Park in south-east London, overlooking the River Thames. It was commissioned by King Charles II in 1675, and because the Prime Meridian passed through it, it gave its name to Greenwich Mean Time. The meridian was adopted as the world's Prime Meridian at the International Meridian Conference in Washington on 22 October 1884.",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Royal_Observatory,_Greenwich",
-      "publishedAt": "evergreen"
+      "id": "2026-12-05-3",
+      "headline": "New Zealand's heaviest insect returns to the wild",
+      "summary": "One of the world's heaviest insects is coming back in New Zealand after an ambitious 15-year conservation effort. Butterfly Creek and Auckland Zoo have bred tens of thousands of wētāpunga, and 45 relocation efforts have taken 11,000 giant wētā to 10 new locations in the wild.",
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm",
+      "publishedAt": "2026-12-04"
     }
   ],
   "seeds": {
-    "everyday-1-pencil": [
+    "2026-12-05-1": [
       "quiz:1",
-      "quiz:5",
-      "word"
-    ],
-    "everyday-1-dominoes": [
       "quiz:2",
-      "quiz:3",
-      "letters"
+      "crossword:2 Down"
     ],
-    "everyday-1-greenwich": [
-      "quiz:4",
-      "crossword:1 Down"
+    "2026-12-05-2": [
+      "quiz:3",
+      "quiz:4"
+    ],
+    "2026-12-05-3": [
+      "quiz:5",
+      "word",
+      "letters"
     ]
-  }
+  },
+  "publishedAt": "2026-12-05T02:23:44.024404Z"
 }

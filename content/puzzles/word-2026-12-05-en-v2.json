@@ -1,0 +1,21 @@
+{
+  "id": "word-2026-12-05-en-v2",
+  "game": "word",
+  "editionDate": "2026-12-05",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "dictionaryVersion": "enable1-2026-09",
+  "payload": {
+    "length": 6,
+    "firstLetter": "I",
+    "maxGuesses": 6,
+    "teaser": "Today's word comes from a story about New Zealand's giant wētā."
+  },
+  "reveal": {
+    "answer": "INSECT",
+    "storyId": "2026-12-05-3",
+    "excerpt": "Wētāpunga (Deinacrida heteracantha) is the largest of New Zealand's giant wētā species and the heaviest insect in the order Orthoptera, which also includes grasshoppers and crickets."
+  },
+  "storyId": "2026-12-05-3"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "letters-2026-12-05-en-v2",
+  "game": "letters",
+  "editionDate": "2026-12-05",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "dictionaryVersion": "enable1-en50k-2026-09",
+  "payload": {
+    "center": "O",
+    "outer": "ABCEKM",
+    "minLength": 4,
+    "teaser": "Today's letters come from a story about the return of a giant insect."
+  },
+  "reveal": {
+    "answers": [
+      "AMBO",
+      "AMMO",
+      "AMOEBA",
+      "AMOK",
+      "BAMBOO",
+      "BECOME",
+      "BOCK",
+      "BOMB",
+      "BOOB",
+      "BOOK",
+      "BOOM",
+      "CAMEO",
+      "COBB",
+      "COCA",
+      "COCO",
+      "COCOA",
+      "COKE",
+      "COMA",
+      "COMB",
+      "COMBO",
+      "COME",
+      "COMEBACK",
+      "COMMA",
+      "COOK",
+      "COOKBOOK",
+      "KOOK",
+      "MAKO",
+      "MAMBO",
+      "MEMO",
+      "MOCK",
+      "MOMMA",
+      "OBOE"
+    ],
+    "pangrams": [
+      "COMEBACK"
+    ],
+    "maxScore": 92,
+    "storyId": "2026-12-05-3",
+    "excerpt": "One of the world's heaviest insects is making a remarkable comeback thanks to an ambitious 15-year conservation effort in New Zealand."
+  },
+  "storyId": "2026-12-05-3"
+}

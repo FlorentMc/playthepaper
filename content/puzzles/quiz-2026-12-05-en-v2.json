@@ -1,0 +1,106 @@
+{
+  "id": "quiz-2026-12-05-en-v2",
+  "game": "quiz",
+  "editionDate": "2026-12-05",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "payload": {
+    "questions": [
+      {
+        "lead": "A batsman of 20 became the youngest man to record centuries in all three forms of international cricket on 4 December.",
+        "prompt": "Which country was he playing against when he completed the set?",
+        "options": [
+          "Bangladesh",
+          "Sri Lanka",
+          "Pakistan",
+          "Zimbabwe"
+        ],
+        "level": "easy",
+        "storyId": "2026-12-05-1"
+      },
+      {
+        "lead": "Lhuan-dre Pretorius completed the set in a One Day International against Bangladesh, batting for South Africa.",
+        "prompt": "How many runs did he score in that innings?",
+        "options": [
+          "24",
+          "74",
+          "124",
+          "204"
+        ],
+        "level": "easy",
+        "storyId": "2026-12-05-1"
+      },
+      {
+        "lead": "The ruling party of a Central Asian country elected Saida Mirziyoyeva as its leader at a congress in December 2026, replacing Aktam Haitov.",
+        "prompt": "Which country's ruling party chose her?",
+        "options": [
+          "Uzbekistan",
+          "Kazakhstan",
+          "Tajikistan",
+          "Kyrgyzstan"
+        ],
+        "level": "easy",
+        "storyId": "2026-12-05-2"
+      },
+      {
+        "lead": "At the same congress the party also took a new name, echoing a slogan used by President Mirziyoyev.",
+        "prompt": "What is the party now called?",
+        "options": [
+          "New Uzbekistan Party",
+          "United Uzbekistan Party",
+          "Uzbekistan Renewal Party",
+          "People's Democratic Party"
+        ],
+        "level": "medium",
+        "storyId": "2026-12-05-2"
+      },
+      {
+        "lead": "A 15-year programme in New Zealand has bred the giant wētā in captivity and returned it to predator-free islands and fenced mainland reserves.",
+        "prompt": "How many giant wētā has the programme released into the wild?",
+        "options": [
+          "110",
+          "1,100",
+          "11,000",
+          "110,000"
+        ],
+        "level": "hard",
+        "storyId": "2026-12-05-3"
+      }
+    ],
+    "wagerQuestion": 4
+  },
+  "reveal": {
+    "answers": [
+      0,
+      2,
+      0,
+      0,
+      2
+    ],
+    "explanations": [
+      "He was playing against Bangladesh in a One Day International. The innings made him the youngest male cricketer to record centuries in all three international formats, at 20 years and 252 days.",
+      "He scored 124 runs. That innings completed the set, and no man had reached it younger than 20 years and 252 days.",
+      "It was Uzbekistan's ruling party. Saida Mirziyoyeva takes over from Aktam Haitov, who had served in the role since 2018.",
+      "The party is now the New Uzbekistan Party. The name echoes a slogan used by President Mirziyoyev.",
+      "The programme has released 11,000 giant wētā. They went out in 45 relocation efforts across 10 new locations in the wild."
+    ]
+  },
+  "sources": [
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_4",
+      "excerpt": "In cricket, South African batsman Lhuan-dre Pretorius becomes the youngest male cricketer to record centuries in all three international formats at 20 years and 252 days, scoring 124 runs in a One Day International against Bangladesh."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/New_Uzbekistan_Party",
+      "excerpt": "During the party congress in December 2026, the party name was changed to New Uzbekistan Party, echoing the slogan used by President Mirziyoyev. During the congress, Saida Mirziyoyeva was elected as the new party leader, replacing Aktam Haitov who served at the role since 2018."
+    },
+    {
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm",
+      "excerpt": "Butterfly Creek and Auckland Zoo have bred tens of thousands of wētāpunga, allowing conservationists to carry out 45 relocation efforts involving 11,000 giant wētā across 10 new locations in the wild."
+    }
+  ]
+}
