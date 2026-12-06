@@ -1,0 +1,131 @@
+{
+  "id": "quiz-2026-12-06-en-v2",
+  "game": "quiz",
+  "editionDate": "2026-12-06",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "payload": {
+    "questions": [
+      {
+        "lead": "Qualifying for the 2026 Abu Dhabi Grand Prix decided the starting order for the final race of the Formula One season.",
+        "prompt": "Which Red Bull driver took the first pole position of his career?",
+        "options": [
+          "Isack Hadjar",
+          "Max Verstappen",
+          "Sergio Pérez",
+          "Kimi Antonelli"
+        ],
+        "level": "easy",
+        "storyId": "2026-12-06-1"
+      },
+      {
+        "lead": "In one West African country, voters mark no paper ballot. Each receives a marble and places it in a tube on top of a sealed drum that stands for one candidate.",
+        "prompt": "Which country elected its president that way on 5 December?",
+        "options": [
+          "The Gambia",
+          "Ghana",
+          "Senegal",
+          "Sierra Leone"
+        ],
+        "level": "easy",
+        "storyId": "2026-12-06-2"
+      },
+      {
+        "lead": "Isack Hadjar took pole for Red Bull in Abu Dhabi, the first of his career. The second-fastest driver in qualifying lined up beside him on the front row.",
+        "prompt": "Which driver was that?",
+        "options": [
+          "Kimi Antonelli",
+          "George Russell",
+          "Max Verstappen",
+          "Sergio Pérez"
+        ],
+        "level": "easy",
+        "storyId": "2026-12-06-1"
+      },
+      {
+        "lead": "In the Gambia the marbles from each candidate's drum are tipped out in batches and counted on boards full of holes.",
+        "prompt": "How many marbles does each of those boards hold?",
+        "options": [
+          "20 to 50",
+          "200 to 500",
+          "2,000 to 5,000",
+          "20,000 to 50,000"
+        ],
+        "level": "medium",
+        "storyId": "2026-12-06-2"
+      },
+      {
+        "lead": "Blue suckers are a freshwater fish of the Upper Missouri River in Montana, long thought to live for about 40 years. Researchers have now read their ages from the growth layers in their earstones.",
+        "prompt": "How long can a blue sucker live?",
+        "options": [
+          "About 65 years",
+          "About 90 years",
+          "About 130 years",
+          "About 200 years"
+        ],
+        "level": "hard",
+        "storyId": "2026-12-06-3"
+      }
+    ],
+    "wagerQuestion": 4
+  },
+  "reveal": {
+    "answers": [
+      0,
+      0,
+      0,
+      1,
+      2
+    ],
+    "explanations": [
+      "The pole went to Isack Hadjar, and it was the first of his career. He is the first Red Bull driver other than Max Verstappen to start from pole since Sergio Pérez at the 2023 Miami Grand Prix.",
+      "The country is the Gambia, which votes with marbles instead of paper ballots. Each voter places a marble in a tube on top of a sealed drum that stands for one candidate.",
+      "Kimi Antonelli, the world champion, qualified second and shared the front row. George Russell and Max Verstappen completed the second row behind them.",
+      "Each board holds 200 to 500 marbles. The drums are unsealed and emptied in batches, and the marbles are counted board by board.",
+      "A blue sucker can live for around 130 years. That is more than three times the 40 years once thought to be its maximum lifespan."
+    ]
+  },
+  "sources": [
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_5",
+      "excerpt": "In Formula One racing, Red Bull Racing driver Isack Hadjar wins pole position at the 2026 Abu Dhabi Grand Prix, the first of his career."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2026_Abu_Dhabi_Grand_Prix",
+      "excerpt": "Isack Hadjar (Red Bull) secured his maiden Formula One pole position, becoming the team's first polesitter other than Max Verstappen since Sergio Pérez at the 2023 Miami Grand Prix."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2026_Abu_Dhabi_Grand_Prix",
+      "excerpt": "World champion Kimi Antonelli (Mercedes) joined him on the front row, while teammate George Russell and championship runner-up Verstappen completed the second row."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2026_Gambian_presidential_election",
+      "excerpt": "Presidential elections were held in the Gambia on 5 December 2026. Instead of using paper ballots, elections in the Gambia are conducted using marbles."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2026_Gambian_presidential_election",
+      "excerpt": "Each voter receives a marble and places it in a tube on top of a sealed drum that corresponds to that voter's favoured candidate. During the tallying process, a candidate's drum is unsealed and its contents emptied in batches on hole boards with a capacity of 200 to 500 marbles each."
+    },
+    {
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
+      "excerpt": "Researchers have discovered that the blue sucker, a native North American freshwater fish, can live for around 130 years, more than three times its previously estimated maximum lifespan of about 40 years."
+    },
+    {
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
+      "excerpt": "Scientists confirmed the extraordinary ages of these fish using microscopic otoliths (earstones) and a dating technique that relies on radioactive signatures left behind by nuclear weapons testing."
+    },
+    {
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
+      "excerpt": "Some fish swimming in Montana's Upper Missouri River today were alive when the first automobiles appeared, and Montana had only recently become a state."
+    }
+  ]
+}

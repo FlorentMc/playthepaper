@@ -1,0 +1,114 @@
+{
+  "id": "crossword-2026-12-06-en-v2",
+  "game": "crossword",
+  "editionDate": "2026-12-06",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "dictionaryVersion": "enable1-2026-09",
+  "payload": {
+    "size": 5,
+    "grid": [
+      "##...",
+      ".....",
+      ".....",
+      ".....",
+      "...##"
+    ],
+    "clues": {
+      "across": [
+        {
+          "number": 1,
+          "row": 0,
+          "col": 2,
+          "length": 3,
+          "clue": "Bacon source"
+        },
+        {
+          "number": 4,
+          "row": 1,
+          "col": 0,
+          "length": 5,
+          "clue": "Pepper or cinnamon"
+        },
+        {
+          "number": 6,
+          "row": 2,
+          "col": 0,
+          "length": 5,
+          "clue": "Part of the large intestine"
+        },
+        {
+          "number": 7,
+          "row": 3,
+          "col": 0,
+          "length": 5,
+          "clue": "By oneself"
+        },
+        {
+          "number": 8,
+          "row": 4,
+          "col": 0,
+          "length": 3,
+          "clue": "Wager"
+        }
+      ],
+      "down": [
+        {
+          "number": 1,
+          "row": 0,
+          "col": 2,
+          "length": 5,
+          "clue": "Plane flyer"
+        },
+        {
+          "number": 2,
+          "row": 0,
+          "col": 3,
+          "length": 4,
+          "clue": "Widely admired figure"
+        },
+        {
+          "number": 3,
+          "row": 0,
+          "col": 4,
+          "length": 4,
+          "clue": "Bit of DNA"
+        },
+        {
+          "number": 4,
+          "row": 1,
+          "col": 0,
+          "length": 4,
+          "clue": "Healing cover"
+        },
+        {
+          "number": 5,
+          "row": 1,
+          "col": 1,
+          "length": 4,
+          "clue": "Grid position Hadjar claimed for the first time in Abu Dhabi",
+          "storyId": "2026-12-06-1"
+        }
+      ]
+    },
+    "teaser": "One of today's clues comes from the news."
+  },
+  "reveal": {
+    "solution": [
+      "##PIG",
+      "SPICE",
+      "COLON",
+      "ALONE",
+      "BET##"
+    ],
+    "seeded": [
+      {
+        "label": "5 Down",
+        "storyId": "2026-12-06-1",
+        "excerpt": "In Formula One racing, Red Bull Racing driver Isack Hadjar wins pole position at the 2026 Abu Dhabi Grand Prix, the first of his career."
+      }
+    ]
+  },
+  "storyId": "2026-12-06-1"
+}

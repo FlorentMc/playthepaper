@@ -1,0 +1,21 @@
+{
+  "id": "word-2026-12-06-en-v2",
+  "game": "word",
+  "editionDate": "2026-12-06",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "dictionaryVersion": "enable1-2026-09",
+  "payload": {
+    "length": 6,
+    "firstLetter": "M",
+    "maxGuesses": 6,
+    "teaser": "Today's word comes from a story about an unusual way of voting."
+  },
+  "reveal": {
+    "answer": "MARBLE",
+    "storyId": "2026-12-06-2",
+    "excerpt": "Each voter receives a marble and places it in a tube on top of a sealed drum that corresponds to that voter's favoured candidate."
+  },
+  "storyId": "2026-12-06-2"
+}

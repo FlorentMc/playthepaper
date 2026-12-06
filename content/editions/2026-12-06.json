@@ -1,57 +1,58 @@
 {
   "date": "2026-12-06",
-  "kind": "evergreen",
-  "label": "Evergreen · History",
-  "version": 1,
+  "kind": "news",
+  "label": "Today",
+  "version": 2,
   "puzzles": [
-    "word-2026-12-06-en-v1",
+    "word-2026-12-06-en-v2",
     "sudoku-2026-12-06-en-easy-v1",
     "sudoku-2026-12-06-en-medium-v1",
     "sudoku-2026-12-06-en-hard-v1",
-    "letters-2026-12-06-en-v1",
-    "crossword-2026-12-06-en-v1",
-    "quiz-2026-12-06-en-v1"
+    "letters-2026-12-06-en-v2",
+    "crossword-2026-12-06-en-v2",
+    "quiz-2026-12-06-en-v2"
   ],
   "stories": [
     {
-      "id": "history-1-gutenberg",
-      "headline": "Forty-two lines to a page: the book that started the press",
-      "summary": "The Gutenberg Bible, printed in the 1450s by Johannes Gutenberg in Mainz, was the earliest major book printed in Europe using mass-produced metal movable type. Most of its pages carry 42 lines, giving it the name 42-line Bible, and a complete copy has 1,288 pages, usually bound in two volumes. Of the 158 or 180 copies originally printed, 49 survive in at least substantial portion.",
+      "id": "2026-12-06-1",
+      "headline": "Hadjar takes the first pole of his career",
+      "summary": "Isack Hadjar has won pole position at the 2026 Abu Dhabi Grand Prix, the first of his career. The Red Bull driver was quickest in qualifying, with world champion Kimi Antonelli joining him on the front row. He is the team's first polesitter other than Max Verstappen since Sergio Pérez at the 2023 Miami Grand Prix.",
       "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Gutenberg_Bible",
-      "publishedAt": "evergreen"
+      "url": "https://en.wikipedia.org/wiki/2026_Abu_Dhabi_Grand_Prix",
+      "publishedAt": "2026-12-05"
     },
     {
-      "id": "history-1-pyramid",
-      "headline": "The tallest thing on Earth for 3,700 years",
-      "summary": "The Great Pyramid of Giza was built around 2600 BC, over about 26 years, as the tomb of the pharaoh Khufu. Initially standing at 146.6 metres, it was the world's tallest human-made structure for more than 3,700 years. Over time most of its smooth white limestone casing was removed, lowering it to the current 138.5 metres.",
+      "id": "2026-12-06-2",
+      "headline": "The Gambia votes for a president with marbles",
+      "summary": "Presidential elections were held in the Gambia on 5 December. Voters there use no paper ballots: each receives a marble and places it in a tube on top of a sealed drum that stands for one candidate. At the count the drums are unsealed and emptied in batches onto boards of holes that take 200 to 500 marbles each.",
       "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
-      "publishedAt": "evergreen"
+      "url": "https://en.wikipedia.org/wiki/2026_Gambian_presidential_election",
+      "publishedAt": "2026-12-05"
     },
     {
-      "id": "history-1-machu",
-      "headline": "A citadel on a ridge above the Urubamba",
-      "summary": "Machu Picchu is a 15th-century Inca citadel on a mountain ridge at 2,430 metres in southern Peru, about 80 km north-west of Cusco, above the Urubamba River. Estimated to have been built around 1450, it is believed to have served as an estate for the Inca emperor Pachacuti, and it was abandoned roughly a century later.",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Machu_Picchu",
-      "publishedAt": "evergreen"
+      "id": "2026-12-06-3",
+      "headline": "A river fish turns out to live for 130 years",
+      "summary": "Blue suckers in Montana's Upper Missouri River can live for around 130 years, researchers have found. That is more than three times the 40 years once thought to be the limit for the species. The ages were read from microscopic earstones and checked against the radioactive signatures left by nuclear weapons testing.",
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
+      "publishedAt": "2026-12-04"
     }
   ],
   "seeds": {
-    "history-1-gutenberg": [
+    "2026-12-06-1": [
       "quiz:1",
-      "quiz:4",
-      "letters",
-      "crossword:1 Down"
-    ],
-    "history-1-pyramid": [
-      "quiz:2",
       "quiz:3",
+      "letters",
+      "crossword:5 Down"
+    ],
+    "2026-12-06-2": [
+      "quiz:2",
+      "quiz:4",
       "word"
     ],
-    "history-1-machu": [
+    "2026-12-06-3": [
       "quiz:5"
     ]
-  }
+  },
+  "publishedAt": "2026-12-06T02:24:00.847004Z"
 }
