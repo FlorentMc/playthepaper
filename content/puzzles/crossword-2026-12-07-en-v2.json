@@ -1,0 +1,114 @@
+{
+  "id": "crossword-2026-12-07-en-v2",
+  "game": "crossword",
+  "editionDate": "2026-12-07",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "dictionaryVersion": "enable1-2026-09",
+  "payload": {
+    "size": 5,
+    "grid": [
+      "##...",
+      ".....",
+      ".....",
+      ".....",
+      "...##"
+    ],
+    "clues": {
+      "across": [
+        {
+          "number": 1,
+          "row": 0,
+          "col": 2,
+          "length": 3,
+          "clue": "Quick intelligence"
+        },
+        {
+          "number": 4,
+          "row": 1,
+          "col": 0,
+          "length": 5,
+          "clue": "Glide"
+        },
+        {
+          "number": 6,
+          "row": 2,
+          "col": 0,
+          "length": 5,
+          "clue": "Championship honour Antonelli took in his second year",
+          "storyId": "2026-12-07-1"
+        },
+        {
+          "number": 7,
+          "row": 3,
+          "col": 0,
+          "length": 5,
+          "clue": "Consumed"
+        },
+        {
+          "number": 8,
+          "row": 4,
+          "col": 0,
+          "length": 3,
+          "clue": "Twisted, as a smile"
+        }
+      ],
+      "down": [
+        {
+          "number": 1,
+          "row": 0,
+          "col": 2,
+          "length": 5,
+          "clue": "Quick with a joke"
+        },
+        {
+          "number": 2,
+          "row": 0,
+          "col": 3,
+          "length": 4,
+          "clue": "Lazy"
+        },
+        {
+          "number": 3,
+          "row": 0,
+          "col": 4,
+          "length": 4,
+          "clue": "Adolescent"
+        },
+        {
+          "number": 4,
+          "row": 1,
+          "col": 0,
+          "length": 4,
+          "clue": "Slow-cooked dish"
+        },
+        {
+          "number": 5,
+          "row": 1,
+          "col": 1,
+          "length": 4,
+          "clue": "Teller of untruths"
+        }
+      ]
+    },
+    "teaser": "One of today's clues comes from the news."
+  },
+  "reveal": {
+    "solution": [
+      "##WIT",
+      "SLIDE",
+      "TITLE",
+      "EATEN",
+      "WRY##"
+    ],
+    "seeded": [
+      {
+        "label": "6 Across",
+        "storyId": "2026-12-07-1",
+        "excerpt": "It was his maiden title in his second year competing in Formula One, becoming the youngest ever champion in Formula One history and the first Italian to win the championship since Alberto Ascari in 1953."
+      }
+    ]
+  },
+  "storyId": "2026-12-07-1"
+}

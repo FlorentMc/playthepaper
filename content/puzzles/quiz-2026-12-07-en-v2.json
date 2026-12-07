@@ -1,0 +1,146 @@
+{
+  "id": "quiz-2026-12-07-en-v2",
+  "game": "quiz",
+  "editionDate": "2026-12-07",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "payload": {
+    "questions": [
+      {
+        "lead": "The 2026 Formula One season has ended. Its drivers' title went to a Mercedes driver in only his second year in the sport, the first Italian champion since Alberto Ascari in 1953.",
+        "prompt": "Which driver won the 2026 World Drivers' Championship?",
+        "options": [
+          "Kimi Antonelli",
+          "Max Verstappen",
+          "George Russell",
+          "Lando Norris"
+        ],
+        "level": "easy",
+        "storyId": "2026-12-07-1"
+      },
+      {
+        "lead": "Formula One awards a second title each year, the constructors' championship, which goes to a team rather than to a driver.",
+        "prompt": "Which team won the constructors' championship in 2026?",
+        "options": [
+          "Mercedes",
+          "Ferrari",
+          "Red Bull Racing",
+          "McLaren"
+        ],
+        "level": "easy",
+        "storyId": "2026-12-07-1"
+      },
+      {
+        "lead": "The short-course world swimming championships ended in Beijing, where American and Hungarian swimmers rewrote the record books on the closing day.",
+        "prompt": "How many world records were broken on that final day?",
+        "options": [
+          "Two",
+          "Three",
+          "Five",
+          "Eight"
+        ],
+        "level": "easy",
+        "storyId": "2026-12-07-2"
+      },
+      {
+        "lead": "Two bird figurines about 40,000 years old have been found in Hohle Fels Cave in southwestern Germany.",
+        "prompt": "What were the two figurines carved from?",
+        "options": [
+          "Mammoth ivory",
+          "Reindeer antler",
+          "Limestone",
+          "Oak wood"
+        ],
+        "level": "medium",
+        "storyId": "2026-12-07-3"
+      },
+      {
+        "lead": "The two bird carvings from Hohle Fels Cave are smaller than most figurines of their period, which typically measure between 3 and 9 centimetres.",
+        "prompt": "How long is each of the two birds?",
+        "options": [
+          "About two centimetres",
+          "About five centimetres",
+          "About twelve centimetres",
+          "About thirty centimetres"
+        ],
+        "level": "hard",
+        "storyId": "2026-12-07-3"
+      }
+    ],
+    "wagerQuestion": 4
+  },
+  "reveal": {
+    "answers": [
+      0,
+      0,
+      2,
+      0,
+      0
+    ],
+    "explanations": [
+      "The champion is Kimi Antonelli, who drives for Mercedes. He is the youngest champion in the sport's history and the first Italian to win the title since Alberto Ascari in 1953.",
+      "Mercedes won the constructors' championship, the ninth in their history. Ferrari placed second and Red Bull Racing third.",
+      "Five world records fell on the closing day. They came in the women's 50-metre freestyle, the men's and women's 200-metre backstroke and both 4×100-metre medley relays.",
+      "The two birds were carved from mammoth ivory. They came from Hohle Fels Cave in the Swabian Jura, a UNESCO World Heritage area in southwestern Germany.",
+      "Each bird measures about two centimetres. Most other figurines from the same period are between 3 and 9 centimetres long."
+    ]
+  },
+  "sources": [
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_6",
+      "excerpt": "The 2026 Formula One World Championship concludes, with Mercedes driver Kimi Antonelli winning the World Drivers' Championship in his second season, the first Italian to do so since Alberto Ascari in 1953."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_6",
+      "excerpt": "Mercedes also wins the World Constructors' Championship, with Ferrari placing second, and Red Bull Racing in third."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship",
+      "excerpt": "The World Drivers' Championship was clinched by Mercedes driver Kimi Antonelli at the Mexico City Grand Prix, with four races to spare."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship",
+      "excerpt": "It was his maiden title in his second year competing in Formula One, becoming the youngest ever champion in Formula One history and the first Italian to win the championship since Alberto Ascari in 1953."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship",
+      "excerpt": "Mercedes secured their ninth World Constructors' Championship at the São Paulo Grand Prix."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_6",
+      "excerpt": "In competitive swimming, American and Hungarian swimmers break five world records in women's 50-metre freestyle, men's and women's 200-metre backstroke, and men's and women's 4×100-metre medley relays at the World Aquatics Swimming Championships (25m) in Beijing, China."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2026_World_Aquatics_Swimming_Championships_(25_m)",
+      "excerpt": "The 2026 World Aquatics Swimming Championships (25 m) was the 18th edition of the World Aquatics Swimming Championships (25m), a short course (25-metre pool) swimming competition organized by World Aquatics."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2026_World_Aquatics_Swimming_Championships_(25_m)",
+      "excerpt": "The championships took place in Beijing, China from 1 to 6 December 2026."
+    },
+    {
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm",
+      "excerpt": "Archaeologists excavating Hohle Fels Cave in southwestern Germany's Swabian Jura, a UNESCO World Heritage area, have uncovered two extraordinary bird figurines carved from mammoth ivory approximately 40,000 years ago."
+    },
+    {
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm",
+      "excerpt": "Each of the newly discovered birds measures approximately 2 x 1 x 0.5 cm, making them considerably smaller than most other figurines from the same period, which typically measure between 3 and 9 cm."
+    },
+    {
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm",
+      "excerpt": "One of the figurines is intact and appears to represent a bird tending to its eggs, while the other is incomplete and depicts a bird with extended wings, possibly in flight or preparing to land."
+    }
+  ]
+}

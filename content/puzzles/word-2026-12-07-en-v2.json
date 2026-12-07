@@ -1,0 +1,21 @@
+{
+  "id": "word-2026-12-07-en-v2",
+  "game": "word",
+  "editionDate": "2026-12-07",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "dictionaryVersion": "enable1-2026-09",
+  "payload": {
+    "length": 6,
+    "firstLetter": "F",
+    "maxGuesses": 6,
+    "teaser": "Today's word comes from a story about two tiny carvings of birds."
+  },
+  "reveal": {
+    "answer": "FLIGHT",
+    "storyId": "2026-12-07-3",
+    "excerpt": "One of the figurines is intact and appears to represent a bird tending to its eggs, while the other is incomplete and depicts a bird with extended wings, possibly in flight or preparing to land."
+  },
+  "storyId": "2026-12-07-3"
+}
