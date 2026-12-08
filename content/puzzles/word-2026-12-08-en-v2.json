@@ -1,0 +1,21 @@
+{
+  "id": "word-2026-12-08-en-v2",
+  "game": "word",
+  "editionDate": "2026-12-08",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "dictionaryVersion": "enable1-2026-09",
+  "payload": {
+    "length": 6,
+    "firstLetter": "A",
+    "maxGuesses": 6,
+    "teaser": "Today's word comes from a story about a ski race in Colorado."
+  },
+  "reveal": {
+    "answer": "ALPINE",
+    "storyId": "2026-12-08-2",
+    "excerpt": "In alpine skiing, Switzerland's Marco Odermatt wins the men's giant slalom in Beaver Creek, Colorado, U.S., defeating Brazil's Lucas Pinheiro Braathen and setting a Swiss record with his 56th career World Cup victory."
+  },
+  "storyId": "2026-12-08-2"
+}

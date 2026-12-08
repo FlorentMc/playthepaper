@@ -1,0 +1,174 @@
+{
+  "slug": "2026-12-08",
+  "label": "Today",
+  "stories": [
+    {
+      "id": "2026-12-08-1",
+      "headline": "A pro-federation party wins the most seats in Northern Cyprus",
+      "summary": "Voters in Northern Cyprus elected a 50-member assembly on 6 December 2026. The centre-left, pro-federation Republican Turkish Party came first with 40.18% of the vote and 25 seats, one seat short of an outright majority, while the National Unity Party took 18. Turnout rose to 71.03%, up from 57.41% in 2022.",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2026_Northern_Cypriot_parliamentary_election",
+      "publishedAt": "2026-12-07"
+    },
+    {
+      "id": "2026-12-08-2",
+      "headline": "Odermatt sets a Swiss record with his 56th World Cup win",
+      "summary": "Marco Odermatt won the men's giant slalom at Beaver Creek in Colorado, ahead of Brazil's Lucas Pinheiro Braathen. It was the 56th World Cup victory of his career, a Swiss record, and it broke Braathen's giant slalom winning streak. No Swiss skier, male or female, has won more.",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_6",
+      "publishedAt": "2026-12-06"
+    },
+    {
+      "id": "2026-12-08-3",
+      "headline": "The Roman telescope's first seven images are released",
+      "summary": "NASA has released seven new views from the Nancy Grace Roman Space Telescope, which launched on Aug. 30. They were unveiled at the American Geophysical Union Annual Meeting in San Francisco. One is a mosaic of the centre of the Milky Way that stitches together 28 fields of view and contains 300 million stars.",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+      "publishedAt": "2026-12-07"
+    }
+  ],
+  "quiz": {
+    "payload": {
+      "questions": [
+        {
+          "lead": "Voters in Northern Cyprus elected a 50-member assembly on 6 December, and the count put a new party in first place. The outgoing coalition led by the National Unity Party lost its majority.",
+          "prompt": "Which party won the most seats?",
+          "options": ["Republican Turkish Party", "National Unity Party", "Communal Democracy Party", "Democratic Party"],
+          "level": "easy",
+          "storyId": "2026-12-08-1"
+        },
+        {
+          "lead": "The Republican Turkish Party finished first in Northern Cyprus with 40.18% of the vote, one seat short of an outright majority in the 50-member assembly.",
+          "prompt": "How many of the 50 seats did it win?",
+          "options": ["18", "22", "25", "30"],
+          "level": "easy",
+          "storyId": "2026-12-08-1"
+        },
+        {
+          "lead": "Marco Odermatt of Switzerland won the men's giant slalom World Cup race at Beaver Creek, beating Brazil's Lucas Pinheiro Braathen into second place.",
+          "prompt": "In which American state is Beaver Creek?",
+          "options": ["Colorado", "Utah", "Vermont", "Montana"],
+          "level": "easy",
+          "storyId": "2026-12-08-2"
+        },
+        {
+          "lead": "Odermatt's win at Beaver Creek set a Swiss record for World Cup victories, male or female. He has been racing on the circuit for a decade.",
+          "prompt": "Which career World Cup win was it for him?",
+          "options": ["His 36th", "His 46th", "His 56th", "His 66th"],
+          "level": "medium",
+          "storyId": "2026-12-08-2"
+        },
+        {
+          "lead": "NASA has released the first images from the Nancy Grace Roman Space Telescope. One is a mosaic of the crowded centre of the Milky Way, stitched together from 28 of the telescope's fields of view.",
+          "prompt": "How many stars does that mosaic contain?",
+          "options": ["3 million", "30 million", "300 million", "3 billion"],
+          "level": "hard",
+          "storyId": "2026-12-08-3"
+        }
+      ],
+      "wagerQuestion": 4
+    },
+    "reveal": {
+      "answers": [0, 2, 0, 2, 2],
+      "explanations": [
+        "The Republican Turkish Party came first with 25 seats. The National Unity Party was second with 18 seats and the Communal Democracy Party third with three.",
+        "It won 25 of the 50 seats, one short of an outright majority. Turnout rose sharply to 71.03%, up from 57.41% in 2022.",
+        "Beaver Creek is in Colorado. The win broke Braathen's giant slalom winning streak and moved Odermatt into second place in the discipline for the season.",
+        "It was the 56th World Cup victory of his career. No Swiss skier, male or female, has won more.",
+        "The mosaic contains 300 million stars. Roman launched on Aug. 30, and its first seven views were unveiled at the American Geophysical Union Annual Meeting in San Francisco."
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_7",
+        "excerpt": "Results from yesterday's election in Northern Cyprus indicate that the Republican Turkish Party won 25 out of 50 seats, falling one seat short of a majority. The National Unity Party goes into opposition with 18 seats."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2026_Northern_Cypriot_parliamentary_election",
+        "excerpt": "The election resulted in a decisive victory for the centre-left, pro-federation Republican Turkish Party (CTP), which won 40.18% of the vote and 25 seats in the 50-member Assembly of the Republic, finishing just one seat short of an outright majority."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2026_Northern_Cypriot_parliamentary_election",
+        "excerpt": "Marked by a sharp rise in voter turnout to 71.03%, up from 57.41% in 2022, the outcome was widely interpreted by observers as a continuation of the political realignment."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2026_Northern_Cypriot_parliamentary_election",
+        "excerpt": "Elections for members of the Assembly were held in Northern Cyprus on 6 December 2026."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_6",
+        "excerpt": "In alpine skiing, Switzerland's Marco Odermatt wins the men's giant slalom in Beaver Creek, Colorado, U.S., defeating Brazil's Lucas Pinheiro Braathen and setting a Swiss record with his 56th career World Cup victory."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2027_Alpine_Skiing_World_Cup_%E2%80%93_Men%27s_giant_slalom",
+        "excerpt": "Braathen recorded the fastest time in the second run but gained less than 0.1 seconds on first-run leader Odermatt, who not only broke Braathen's giant slalom winning streak but became the winningest Swiss skier of all time, male or female"
+      },
+      {
+        "publisher": "NASA",
+        "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+        "excerpt": "Seven new views from NASA's Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our solar system."
+      },
+      {
+        "publisher": "NASA",
+        "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+        "excerpt": "These first images were unveiled Monday at the American Geophysical Union Annual Meeting in San Francisco."
+      },
+      {
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+        "excerpt": "This Roman mosaic contains a staggering 300 million stars. It stitches together 28 Roman fields of view to showcase a broad chunk of the centermost portion of the Milky Way."
+      },
+      {
+        "publisher": "NASA",
+        "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+        "excerpt": "Imaging the galactic center wasn't originally on the agenda for Roman's commissioning activities after the telescope launched Aug. 30."
+      }
+    ]
+  },
+  "seeds": {
+    "word": {
+      "answer": "ALPINE",
+      "storyId": "2026-12-08-2",
+      "teaser": "Today's word comes from a story about a ski race in Colorado.",
+      "excerpt": "In alpine skiing, Switzerland's Marco Odermatt wins the men's giant slalom in Beaver Creek, Colorado, U.S., defeating Brazil's Lucas Pinheiro Braathen and setting a Swiss record with his 56th career World Cup victory."
+    },
+    "letters": {
+      "pangram": "TELESCOPE",
+      "storyId": "2026-12-08-3",
+      "teaser": "Today's letters come from a story about the first pictures sent back by a new observatory in space.",
+      "excerpt": "Imaging the galactic center wasn't originally on the agenda for Roman's commissioning activities after the telescope launched Aug. 30."
+    },
+    "crossword": [
+      {
+        "answer": "GIANT",
+        "clue": "The slalom discipline Odermatt won at Beaver Creek",
+        "storyId": "2026-12-08-2",
+        "excerpt": "In alpine skiing, Switzerland's Marco Odermatt wins the men's giant slalom in Beaver Creek, Colorado, U.S., defeating Brazil's Lucas Pinheiro Braathen and setting a Swiss record with his 56th career World Cup victory."
+      },
+      {
+        "answer": "SEATS",
+        "clue": "Places in an assembly, 25 of them won by the leading party",
+        "storyId": "2026-12-08-1",
+        "excerpt": "Results from yesterday's election in Northern Cyprus indicate that the Republican Turkish Party won 25 out of 50 seats, falling one seat short of a majority. The National Unity Party goes into opposition with 18 seats."
+      },
+      {
+        "answer": "STARS",
+        "clue": "Three hundred million of them in one Roman mosaic",
+        "storyId": "2026-12-08-3",
+        "excerpt": "This Roman mosaic contains a staggering 300 million stars. It stitches together 28 Roman fields of view to showcase a broad chunk of the centermost portion of the Milky Way."
+      },
+      {
+        "answer": "MILKY",
+        "clue": "___ Way, the galaxy whose crowded centre Roman mapped",
+        "storyId": "2026-12-08-3",
+        "excerpt": "This Roman mosaic contains a staggering 300 million stars. It stitches together 28 Roman fields of view to showcase a broad chunk of the centermost portion of the Milky Way."
+      }
+    ]
+  }
+}
