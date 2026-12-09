@@ -1,0 +1,21 @@
+{
+  "id": "word-2026-12-09-en-v2",
+  "game": "word",
+  "editionDate": "2026-12-09",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "dictionaryVersion": "enable1-2026-09",
+  "payload": {
+    "length": 6,
+    "firstLetter": "F",
+    "maxGuesses": 6,
+    "teaser": "Today's word comes from a story about an underwater forest off the coast of Brazil."
+  },
+  "reveal": {
+    "answer": "FOREST",
+    "storyId": "2026-12-09-3",
+    "excerpt": "Brazilian researchers publish a study in Current Biology identifying what they describe as the world's largest tropical marine forest, an underwater ecosystem covering at least 14,500 square kilometres (5,600 sq mi) off the coasts of Bahia and Espírito Santo, Brazil."
+  },
+  "storyId": "2026-12-09-3"
+}

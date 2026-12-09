@@ -1,0 +1,120 @@
+{
+  "id": "crossword-2026-12-09-en-v2",
+  "game": "crossword",
+  "editionDate": "2026-12-09",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "dictionaryVersion": "enable1-2026-09",
+  "payload": {
+    "size": 5,
+    "grid": [
+      "##...",
+      "#....",
+      ".....",
+      "....#",
+      "...##"
+    ],
+    "clues": {
+      "across": [
+        {
+          "number": 1,
+          "row": 0,
+          "col": 2,
+          "length": 3,
+          "clue": "Total up"
+        },
+        {
+          "number": 4,
+          "row": 1,
+          "col": 1,
+          "length": 4,
+          "clue": "Leg joint"
+        },
+        {
+          "number": 5,
+          "row": 2,
+          "col": 0,
+          "length": 5,
+          "clue": "Started, as Tokyo's rainfall measurements did in 1875",
+          "storyId": "2026-12-09-2"
+        },
+        {
+          "number": 6,
+          "row": 3,
+          "col": 0,
+          "length": 4,
+          "clue": "Scottish dance"
+        },
+        {
+          "number": 7,
+          "row": 4,
+          "col": 0,
+          "length": 3,
+          "clue": "The whole lot"
+        }
+      ],
+      "down": [
+        {
+          "number": 1,
+          "row": 0,
+          "col": 2,
+          "length": 5,
+          "clue": "Guardian ___"
+        },
+        {
+          "number": 2,
+          "row": 0,
+          "col": 3,
+          "length": 4,
+          "clue": "Agreement, the one for Letterboxd finalised on 7 December",
+          "storyId": "2026-12-09-1"
+        },
+        {
+          "number": 3,
+          "row": 0,
+          "col": 4,
+          "length": 3,
+          "clue": "Lion's home"
+        },
+        {
+          "number": 4,
+          "row": 1,
+          "col": 1,
+          "length": 4,
+          "clue": "___ over: collapse"
+        },
+        {
+          "number": 5,
+          "row": 2,
+          "col": 0,
+          "length": 3,
+          "clue": "Undergarment with cups"
+        }
+      ]
+    },
+    "teaser": "Two of today's clues come from the news."
+  },
+  "reveal": {
+    "solution": [
+      "##ADD",
+      "#KNEE",
+      "BEGAN",
+      "REEL#",
+      "ALL##"
+    ],
+    "seeded": [
+      {
+        "label": "2 Down",
+        "storyId": "2026-12-09-1",
+        "excerpt": "On 7 December 2026, The New York Times Company announced it had finalised the deal to acquire Letterboxd for US$330 million. Both The New York Times Company and Letterboxd founder Matthew Buchanan have affirmed the site would remain free for its unpaid users."
+      },
+      {
+        "label": "5 Across",
+        "storyId": "2026-12-09-2",
+        "excerpt": "The Japan Meteorological Agency reports central Tokyo's highest annual rainfall since measurements began in 1875, reaching 2,230 mm (88 in) in 2026 and exceeding the previous record set in 1938."
+      }
+    ]
+  },
+  "storyId": "2026-12-09-1"
+}

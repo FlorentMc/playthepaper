@@ -1,0 +1,154 @@
+{
+  "slug": "2026-12-09",
+  "label": "Today",
+  "stories": [
+    {
+      "id": "2026-12-09-1",
+      "headline": "The New York Times buys the film-logging site Letterboxd",
+      "summary": "The New York Times Company has agreed to buy Letterboxd, the online social cataloguing platform for film that was founded in Auckland in 2011. The price is US$330 million, or NZ$610 million, and the transaction is expected to conclude in early 2027. The site has over 30 million members and will remain free for its unpaid users.",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Letterboxd",
+      "publishedAt": "2026-12-07"
+    },
+    {
+      "id": "2026-12-09-2",
+      "headline": "Tokyo has its wettest year since records began in 1875",
+      "summary": "The Japan Meteorological Agency reports that central Tokyo had its highest annual rainfall in 2026, since measurements there began in 1875. The total reached 2,230 mm, or 88 inches. That exceeds the previous record, which was set in 1938.",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_8",
+      "publishedAt": "2026-12-08"
+    },
+    {
+      "id": "2026-12-09-3",
+      "headline": "The largest tropical marine forest yet described lies off Brazil",
+      "summary": "Brazilian researchers have identified what they describe as the world's largest tropical marine forest. The underwater ecosystem covers at least 14,500 square kilometres off the coasts of Bahia and Espírito Santo. Their study appears in the journal Current Biology.",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_7",
+      "publishedAt": "2026-12-07"
+    }
+  ],
+  "quiz": {
+    "payload": {
+      "questions": [
+        {
+          "lead": "Letterboxd is an online social cataloguing platform for film, where registered members log, rate and review what they watch. It was founded in Auckland in 2011 and has over 30 million members.",
+          "prompt": "Which company has agreed to buy it?",
+          "options": ["The New York Times Company", "Sony Pictures", "A24", "Netflix"],
+          "level": "easy",
+          "storyId": "2026-12-09-1"
+        },
+        {
+          "lead": "The deal for Letterboxd was announced on 7 December 2026. The site had been majority owned since 2023 by the Canadian investment company Tiny, and both sides said it would remain free for its unpaid users.",
+          "prompt": "How much is the buyer paying for the site?",
+          "options": ["US$33 million", "US$330 million", "US$1.3 billion", "US$3.3 billion"],
+          "level": "easy",
+          "storyId": "2026-12-09-1"
+        },
+        {
+          "lead": "The Japan Meteorological Agency has been taking measurements in central Tokyo since 1875. It has now reported that a record standing since 1938 has been broken.",
+          "prompt": "Which record did central Tokyo set in 2026?",
+          "options": ["Its highest annual rainfall", "Its highest temperature", "Its heaviest snowfall", "Its strongest wind gust"],
+          "level": "easy",
+          "storyId": "2026-12-09-2"
+        },
+        {
+          "lead": "The Japan Meteorological Agency has kept rainfall measurements in central Tokyo since 1875. The 2026 total exceeded the previous record, which was set in 1938.",
+          "prompt": "How much rain fell in central Tokyo in 2026?",
+          "options": ["223 mm", "1,230 mm", "2,230 mm", "22,300 mm"],
+          "level": "medium",
+          "storyId": "2026-12-09-2"
+        },
+        {
+          "lead": "Brazilian researchers have described what they call the world's largest tropical marine forest, an underwater ecosystem off the coasts of Bahia and Espírito Santo. Their study appears in the journal Current Biology.",
+          "prompt": "What area does that forest cover, at least?",
+          "options": ["145 square kilometres", "1,450 square kilometres", "14,500 square kilometres", "145,000 square kilometres"],
+          "level": "hard",
+          "storyId": "2026-12-09-3"
+        }
+      ],
+      "wagerQuestion": 4
+    },
+    "reveal": {
+      "answers": [0, 1, 0, 2, 2],
+      "explanations": [
+        "The buyer is The New York Times Company, an American mass media corporation. Letterboxd was founded in Auckland, New Zealand, in 2011 and has over 30 million members.",
+        "The price is US$330 million, or NZ$610 million. The transaction is expected to conclude in early 2027.",
+        "Central Tokyo recorded its highest annual rainfall. The Japan Meteorological Agency has been taking measurements there since 1875.",
+        "The 2026 total reached 2,230 mm, or 88 inches. That exceeded the previous record, which was set in 1938.",
+        "The forest covers at least 14,500 square kilometres. It is an underwater ecosystem off the coasts of Bahia and Espírito Santo in Brazil."
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Letterboxd",
+        "excerpt": "It was founded in Auckland, New Zealand, by Matthew Buchanan and Karl von Randow in 2011. Registered members can log, rate, review and create watchlists for films."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Letterboxd",
+        "excerpt": "On 7 December 2026, The New York Times Company announced it had finalised the deal to acquire Letterboxd for US$330 million. Both The New York Times Company and Letterboxd founder Matthew Buchanan have affirmed the site would remain free for its unpaid users."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Letterboxd",
+        "excerpt": "The platform had been majority owned by the Canadian investment company Tiny from 2023 up until 2026, with co-founders Matthew Buchanan and Karl von Randow continuing to lead the business independently. It has over 30 million members as of July 2026."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_7",
+        "excerpt": "American mass media corporation The New York Times agrees to acquire the New Zealand-based online social cataloguing platform Letterboxd for US$330 million (NZ$610 million). The transaction is expected to conclude in early 2027."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_8",
+        "excerpt": "The Japan Meteorological Agency reports central Tokyo's highest annual rainfall since measurements began in 1875, reaching 2,230 mm (88 in) in 2026 and exceeding the previous record set in 1938."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_7",
+        "excerpt": "Brazilian researchers publish a study in Current Biology identifying what they describe as the world's largest tropical marine forest, an underwater ecosystem covering at least 14,500 square kilometres (5,600 sq mi) off the coasts of Bahia and Espírito Santo, Brazil."
+      }
+    ]
+  },
+  "seeds": {
+    "word": {
+      "answer": "FOREST",
+      "storyId": "2026-12-09-3",
+      "teaser": "Today's word comes from a story about an underwater forest off the coast of Brazil.",
+      "excerpt": "Brazilian researchers publish a study in Current Biology identifying what they describe as the world's largest tropical marine forest, an underwater ecosystem covering at least 14,500 square kilometres (5,600 sq mi) off the coasts of Bahia and Espírito Santo, Brazil."
+    },
+    "letters": {
+      "pangram": "CENTRAL",
+      "storyId": "2026-12-09-2",
+      "teaser": "Today's letters come from a story about a rainfall record in Japan.",
+      "excerpt": "The Japan Meteorological Agency reports central Tokyo's highest annual rainfall since measurements began in 1875, reaching 2,230 mm (88 in) in 2026 and exceeding the previous record set in 1938."
+    },
+    "crossword": [
+      {
+        "answer": "FILMS",
+        "clue": "What Letterboxd members log, rate and review",
+        "storyId": "2026-12-09-1",
+        "excerpt": "It was founded in Auckland, New Zealand, by Matthew Buchanan and Karl von Randow in 2011. Registered members can log, rate, review and create watchlists for films."
+      },
+      {
+        "answer": "DEAL",
+        "clue": "Agreement, the one for Letterboxd finalised on 7 December",
+        "storyId": "2026-12-09-1",
+        "excerpt": "On 7 December 2026, The New York Times Company announced it had finalised the deal to acquire Letterboxd for US$330 million. Both The New York Times Company and Letterboxd founder Matthew Buchanan have affirmed the site would remain free for its unpaid users."
+      },
+      {
+        "answer": "BEGAN",
+        "clue": "Started, as Tokyo's rainfall measurements did in 1875",
+        "storyId": "2026-12-09-2",
+        "excerpt": "The Japan Meteorological Agency reports central Tokyo's highest annual rainfall since measurements began in 1875, reaching 2,230 mm (88 in) in 2026 and exceeding the previous record set in 1938."
+      },
+      {
+        "answer": "STUDY",
+        "clue": "Piece of research, this one published in Current Biology",
+        "storyId": "2026-12-09-3",
+        "excerpt": "Brazilian researchers publish a study in Current Biology identifying what they describe as the world's largest tropical marine forest, an underwater ecosystem covering at least 14,500 square kilometres (5,600 sq mi) off the coasts of Bahia and Espírito Santo, Brazil."
+      }
+    ]
+  }
+}

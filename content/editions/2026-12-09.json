@@ -1,57 +1,59 @@
 {
   "date": "2026-12-09",
-  "kind": "evergreen",
-  "label": "Evergreen · Technology",
-  "version": 1,
+  "kind": "news",
+  "label": "Today",
+  "version": 2,
   "puzzles": [
-    "word-2026-12-09-en-v1",
+    "word-2026-12-09-en-v2",
     "sudoku-2026-12-09-en-easy-v1",
     "sudoku-2026-12-09-en-medium-v1",
     "sudoku-2026-12-09-en-hard-v1",
-    "letters-2026-12-09-en-v1",
-    "crossword-2026-12-09-en-v1",
-    "quiz-2026-12-09-en-v1"
+    "letters-2026-12-09-en-v2",
+    "crossword-2026-12-09-en-v2",
+    "quiz-2026-12-09-en-v2"
   ],
   "stories": [
     {
-      "id": "technology-1-flyer",
-      "headline": "Twelve seconds that began the age of flight",
-      "summary": "On 17 December 1903 the Wright Flyer made the first sustained flight by a piloted, powered and controlled heavier-than-air aircraft, near Kitty Hawk, North Carolina. The brothers flew it four times that day: Orville's first flight lasted 12 seconds and covered 37 metres, shorter than the wingspan of a Boeing 747, and the fourth, by Wilbur, stayed up for 59 seconds and covered 260 metres. Unoccupied, the machine weighed 274 kg.",
+      "id": "2026-12-09-1",
+      "headline": "The New York Times buys the film-logging site Letterboxd",
+      "summary": "The New York Times Company has agreed to buy Letterboxd, the online social cataloguing platform for film that was founded in Auckland in 2011. The price is US$330 million, or NZ$610 million, and the transaction is expected to conclude in early 2027. The site has over 30 million members and will remain free for its unpaid users.",
       "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Wright_Flyer",
-      "publishedAt": "evergreen"
+      "url": "https://en.wikipedia.org/wiki/Letterboxd",
+      "publishedAt": "2026-12-07"
     },
     {
-      "id": "technology-1-chip",
-      "headline": "The first microprocessor you could buy",
-      "summary": "The Intel 4004, released on 15 November 1971, was the first in a long line of Intel central processing units. Priced at 60 US dollars, the chip packed 2,300 transistors and ran at a maximum clock rate of 740 kHz.",
+      "id": "2026-12-09-2",
+      "headline": "Tokyo has its wettest year since records began in 1875",
+      "summary": "The Japan Meteorological Agency reports that central Tokyo had its highest annual rainfall in 2026, since measurements there began in 1875. The total reached 2,230 mm, or 88 inches. That exceeds the previous record, which was set in 1938.",
       "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Intel_4004",
-      "publishedAt": "evergreen"
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_8",
+      "publishedAt": "2026-12-08"
     },
     {
-      "id": "technology-1-canal",
-      "headline": "A staircase of water across an isthmus",
-      "summary": "The Panama Canal is an artificial 82-kilometre waterway that cuts across the narrowest point of the Isthmus of Panama to connect the Caribbean Sea with the Pacific Ocean. It was formally opened on 15 August 1914, with the passage of the cargo ship SS Ancon. Locks at each end lift ships up to Gatun Lake, 26 metres above sea level, and lower them again on the other side.",
+      "id": "2026-12-09-3",
+      "headline": "The largest tropical marine forest yet described lies off Brazil",
+      "summary": "Brazilian researchers have identified what they describe as the world's largest tropical marine forest. The underwater ecosystem covers at least 14,500 square kilometres off the coasts of Bahia and Espírito Santo. Their study appears in the journal Current Biology.",
       "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Panama_Canal",
-      "publishedAt": "evergreen"
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_7",
+      "publishedAt": "2026-12-07"
     }
   ],
   "seeds": {
-    "technology-1-flyer": [
+    "2026-12-09-1": [
       "quiz:1",
       "quiz:2",
-      "word"
+      "crossword:2 Down"
     ],
-    "technology-1-canal": [
-      "quiz:3"
-    ],
-    "technology-1-chip": [
+    "2026-12-09-2": [
+      "quiz:3",
       "quiz:4",
-      "quiz:5",
       "letters",
-      "crossword:4 Across"
+      "crossword:5 Across"
+    ],
+    "2026-12-09-3": [
+      "quiz:5",
+      "word"
     ]
-  }
+  },
+  "publishedAt": "2026-12-09T02:22:54.081197Z"
 }
