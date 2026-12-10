@@ -1,0 +1,21 @@
+{
+  "id": "word-2026-12-10-en-v2",
+  "game": "word",
+  "editionDate": "2026-12-10",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "dictionaryVersion": "enable1-2026-09",
+  "payload": {
+    "length": 6,
+    "firstLetter": "G",
+    "maxGuesses": 6,
+    "teaser": "Today's word comes from a story about a new species of snake in Mexico."
+  },
+  "reveal": {
+    "answer": "GARTER",
+    "storyId": "2026-12-10-3",
+    "excerpt": "A mysterious snake specimen collected in 1965 has turned out to be an entirely new species of garter snake."
+  },
+  "storyId": "2026-12-10-3"
+}

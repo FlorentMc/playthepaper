@@ -1,0 +1,120 @@
+{
+  "id": "crossword-2026-12-10-en-v2",
+  "game": "crossword",
+  "editionDate": "2026-12-10",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "dictionaryVersion": "enable1-2026-09",
+  "payload": {
+    "size": 5,
+    "grid": [
+      "##...",
+      "##...",
+      ".....",
+      "...##",
+      "...##"
+    ],
+    "clues": {
+      "across": [
+        {
+          "number": 1,
+          "row": 0,
+          "col": 2,
+          "length": 3,
+          "clue": "That girl"
+        },
+        {
+          "number": 4,
+          "row": 1,
+          "col": 2,
+          "length": 3,
+          "clue": "At this moment"
+        },
+        {
+          "number": 5,
+          "row": 2,
+          "col": 0,
+          "length": 5,
+          "clue": "Nation; the Federal Council is collectively its head, and of government",
+          "storyId": "2026-12-10-2"
+        },
+        {
+          "number": 7,
+          "row": 3,
+          "col": 0,
+          "length": 3,
+          "clue": "Acorn tree"
+        },
+        {
+          "number": 8,
+          "row": 4,
+          "col": 0,
+          "length": 3,
+          "clue": "Expected to arrive"
+        }
+      ],
+      "down": [
+        {
+          "number": 1,
+          "row": 0,
+          "col": 2,
+          "length": 5,
+          "clue": "The animal found to be a species new to science",
+          "storyId": "2026-12-10-3"
+        },
+        {
+          "number": 2,
+          "row": 0,
+          "col": 3,
+          "length": 3,
+          "clue": "Scorching"
+        },
+        {
+          "number": 3,
+          "row": 0,
+          "col": 4,
+          "length": 3,
+          "clue": "Female sheep"
+        },
+        {
+          "number": 5,
+          "row": 2,
+          "col": 0,
+          "length": 3,
+          "clue": "Piece of grass and earth"
+        },
+        {
+          "number": 6,
+          "row": 2,
+          "col": 1,
+          "length": 3,
+          "clue": "Letter after sigma"
+        }
+      ]
+    },
+    "teaser": "Two of today's clues come from the news."
+  },
+  "reveal": {
+    "solution": [
+      "##SHE",
+      "##NOW",
+      "STATE",
+      "OAK##",
+      "DUE##"
+    ],
+    "seeded": [
+      {
+        "label": "1 Down",
+        "storyId": "2026-12-10-3",
+        "excerpt": "A mysterious snake specimen collected in 1965 has turned out to be an entirely new species of garter snake."
+      },
+      {
+        "label": "5 Across",
+        "storyId": "2026-12-10-2",
+        "excerpt": "The seven-seat executive Federal Council is Switzerland's collective head of state and head of government."
+      }
+    ]
+  },
+  "storyId": "2026-12-10-3"
+}

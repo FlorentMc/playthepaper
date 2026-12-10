@@ -1,0 +1,200 @@
+{
+  "slug": "2026-12-10",
+  "label": "Today",
+  "stories": [
+    {
+      "id": "2026-12-10-1",
+      "headline": "Samsung agrees to buy an American cooling systems maker",
+      "summary": "Samsung Electronics has agreed to buy Modexus Solutions, an American cooling systems manufacturer, for US$14.5 billion, or ₩19.1 trillion. The purchase is meant to expand its AI infrastructure business. It would be the largest overseas acquisition by a South Korean company.",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_9",
+      "publishedAt": "2026-12-09"
+    },
+    {
+      "id": "2026-12-10-2",
+      "headline": "Switzerland elects Marco Chiesa to its Federal Council",
+      "summary": "The United Federal Assembly of Switzerland has elected Marco Chiesa to the seven-seat Federal Council. He won on the third ballot, taking the seat of Guy Parmelin, who is retiring at the end of the year. Vice president Ignazio Cassis was elected president to succeed Parmelin.",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2026_Swiss_Federal_Council_election",
+      "publishedAt": "2026-12-09"
+    },
+    {
+      "id": "2026-12-10-3",
+      "headline": "A snake kept since 1965 proves to be a new species",
+      "summary": "A snake specimen collected in 1965 has turned out to be an entirely new species of garter snake. It lives in Mexico's cloud forests, where habitat loss and climate change may already threaten it. Researchers have named it Thamnophis citlaltepetl, after the Indigenous name for the tallest mountain in the region.",
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261207182458.htm",
+      "publishedAt": "2026-12-09"
+    }
+  ],
+  "quiz": {
+    "payload": {
+      "questions": [
+        {
+          "lead": "Samsung Electronics has agreed to buy the American company Modexus Solutions in order to expand its AI infrastructure business. It would be the largest overseas acquisition by a South Korean company.",
+          "prompt": "What does Modexus Solutions manufacture?",
+          "options": [
+            "Cooling systems",
+            "Solar panels",
+            "Memory chips",
+            "Display screens"
+          ],
+          "level": "easy",
+          "storyId": "2026-12-10-1"
+        },
+        {
+          "lead": "Samsung Electronics is buying Modexus Solutions, an American cooling systems manufacturer, to expand its AI infrastructure business. The sum agreed would make it the largest overseas acquisition by a South Korean company.",
+          "prompt": "How much is Samsung paying?",
+          "options": [
+            "US$145 million",
+            "US$1.45 billion",
+            "US$14.5 billion",
+            "US$145 billion"
+          ],
+          "level": "easy",
+          "storyId": "2026-12-10-1"
+        },
+        {
+          "lead": "The United Federal Assembly of Switzerland has filled the seat of Guy Parmelin, who is retiring from the Federal Council at the end of the year. The Swiss People's Party had originally put forward a different pair of names.",
+          "prompt": "Who was elected to the seat?",
+          "options": [
+            "Marco Chiesa",
+            "Thomas Aeschi",
+            "Michael Graber",
+            "Ignazio Cassis"
+          ],
+          "level": "easy",
+          "storyId": "2026-12-10-2"
+        },
+        {
+          "lead": "Marco Chiesa won the Swiss Federal Council seat left by Guy Parmelin. The assembly votes by secret ballot, and the last-placed candidate drops out of each further round.",
+          "prompt": "On which ballot was Chiesa elected?",
+          "options": [
+            "The first",
+            "The second",
+            "The third",
+            "The fifth"
+          ],
+          "level": "medium",
+          "storyId": "2026-12-10-2"
+        },
+        {
+          "lead": "The new garter snake has been named Thamnophis citlaltepetl, after Citlaltepetl, the Indigenous name for the tallest mountain in the region. The mountain is the source of the Rio Metlac, near which the snake was found.",
+          "prompt": "Which mountain is that?",
+          "options": [
+            "Pico de Orizaba",
+            "Popocatépetl",
+            "Iztaccíhuatl",
+            "Nevado de Toluca"
+          ],
+          "level": "hard",
+          "storyId": "2026-12-10-3"
+        }
+      ],
+      "wagerQuestion": 4
+    },
+    "reveal": {
+      "answers": [
+        0,
+        2,
+        0,
+        2,
+        0
+      ],
+      "explanations": [
+        "Modexus Solutions makes cooling systems. Samsung is buying it to expand its AI infrastructure business.",
+        "The price is US$14.5 billion, or ₩19.1 trillion. It would be the largest overseas acquisition by a South Korean company.",
+        "The assembly elected Marco Chiesa. He replaces Guy Parmelin, who is retiring from his seat at the end of the year.",
+        "He was elected on the third ballot. He will take over the leadership of the Federal Department of Economic Affairs, Education and Research.",
+        "The mountain is Pico de Orizaba, whose Indigenous name is Citlaltepetl. It is the source of the Rio Metlac, near which the snake was discovered."
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_9",
+        "excerpt": "Samsung Electronics agrees to purchase American cooling systems manufacturer Modexus Solutions for US$14.5 billion (₩19.1 trillion) to expand its AI infrastructure business, in what would be the largest overseas acquisition by a South Korean company."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_9",
+        "excerpt": "The United Federal Assembly of Switzerland elects CoS member Marco Chiesa as a Federal Councillor, replacing president Guy Parmelin, who is retiring from his seat at the end of the year."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_9",
+        "excerpt": "Vice president Ignazio Cassis is elected president to succeed Parmelin."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2026_Swiss_Federal_Council_election",
+        "excerpt": "Marco Chiesa was elected on the third ballot and will take over the leadership of the Federal Department of Economic Affairs, Education and Research."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2026_Swiss_Federal_Council_election",
+        "excerpt": "The seven-seat executive Federal Council is Switzerland's collective head of state and head of government."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2026_Swiss_Federal_Council_election",
+        "excerpt": "The SVP originally nominated Thomas Aeschi and Michael Graber as its official ticket, leading to controversy over whether Romandy would be under-represented on the council."
+      },
+      {
+        "publisher": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261207182458.htm",
+        "excerpt": "A mysterious snake specimen collected in 1965 has turned out to be an entirely new species of garter snake."
+      },
+      {
+        "publisher": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261207182458.htm",
+        "excerpt": "The newly identified species inhabits Mexico’s cloud forests, where it may already be threatened by habitat loss and climate change."
+      },
+      {
+        "publisher": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261207182458.htm",
+        "excerpt": "Its name comes from Citlaltepetl, the Indigenous name for Pico de Orizaba, the tallest mountain in the region. The mountain is the source of the Rio Metlac, near which the snake was discovered."
+      }
+    ]
+  },
+  "seeds": {
+    "word": {
+      "answer": "GARTER",
+      "storyId": "2026-12-10-3",
+      "teaser": "Today's word comes from a story about a new species of snake in Mexico.",
+      "excerpt": "A mysterious snake specimen collected in 1965 has turned out to be an entirely new species of garter snake."
+    },
+    "letters": {
+      "pangram": "COMPANY",
+      "storyId": "2026-12-10-1",
+      "teaser": "Today's letters come from a story about a very big company purchase.",
+      "excerpt": "Samsung Electronics agrees to purchase American cooling systems manufacturer Modexus Solutions for US$14.5 billion (₩19.1 trillion) to expand its AI infrastructure business, in what would be the largest overseas acquisition by a South Korean company."
+    },
+    "crossword": [
+      {
+        "answer": "SNAKE",
+        "clue": "The animal found to be a species new to science",
+        "storyId": "2026-12-10-3",
+        "excerpt": "A mysterious snake specimen collected in 1965 has turned out to be an entirely new species of garter snake."
+      },
+      {
+        "answer": "STATE",
+        "clue": "Nation; the Federal Council is collectively its head, and of government",
+        "storyId": "2026-12-10-2",
+        "excerpt": "The seven-seat executive Federal Council is Switzerland's collective head of state and head of government."
+      },
+      {
+        "answer": "CLOUD",
+        "clue": "The damp, high kind of forest the new species lives in",
+        "storyId": "2026-12-10-3",
+        "excerpt": "The newly identified species inhabits Mexico’s cloud forests, where it may already be threatened by habitat loss and climate change."
+      },
+      {
+        "answer": "SOUTH",
+        "clue": "Half of Korea; home of the company making the purchase",
+        "storyId": "2026-12-10-1",
+        "excerpt": "Samsung Electronics agrees to purchase American cooling systems manufacturer Modexus Solutions for US$14.5 billion (₩19.1 trillion) to expand its AI infrastructure business, in what would be the largest overseas acquisition by a South Korean company."
+      }
+    ]
+  }
+}
