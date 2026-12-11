@@ -1,0 +1,114 @@
+{
+  "id": "crossword-2026-12-11-en-v2",
+  "game": "crossword",
+  "editionDate": "2026-12-11",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "dictionaryVersion": "enable1-2026-09",
+  "payload": {
+    "size": 5,
+    "grid": [
+      "#....",
+      "#....",
+      ".....",
+      "....#",
+      "....#"
+    ],
+    "clues": {
+      "across": [
+        {
+          "number": 1,
+          "row": 0,
+          "col": 1,
+          "length": 4,
+          "clue": "Grow weary"
+        },
+        {
+          "number": 5,
+          "row": 1,
+          "col": 1,
+          "length": 4,
+          "clue": "Pop star, to fans"
+        },
+        {
+          "number": 6,
+          "row": 2,
+          "col": 0,
+          "length": 5,
+          "clue": "Kettle vapour"
+        },
+        {
+          "number": 7,
+          "row": 3,
+          "col": 0,
+          "length": 4,
+          "clue": "Sadly"
+        },
+        {
+          "number": 8,
+          "row": 4,
+          "col": 0,
+          "length": 4,
+          "clue": "Throw things at"
+        }
+      ],
+      "down": [
+        {
+          "number": 1,
+          "row": 0,
+          "col": 1,
+          "length": 5,
+          "clue": "What Sindarov won with a draw in the thirteenth game",
+          "storyId": "2026-12-11-1"
+        },
+        {
+          "number": 2,
+          "row": 0,
+          "col": 2,
+          "length": 5,
+          "clue": "Best imaginable"
+        },
+        {
+          "number": 3,
+          "row": 0,
+          "col": 3,
+          "length": 5,
+          "clue": "Cook in the oven"
+        },
+        {
+          "number": 4,
+          "row": 0,
+          "col": 4,
+          "length": 3,
+          "clue": "Tall shade tree"
+        },
+        {
+          "number": 6,
+          "row": 2,
+          "col": 0,
+          "length": 3,
+          "clue": "Tree juice"
+        }
+      ]
+    },
+    "teaser": "One of today's clues comes from the news."
+  },
+  "reveal": {
+    "solution": [
+      "#TIRE",
+      "#IDOL",
+      "STEAM",
+      "ALAS#",
+      "PELT#"
+    ],
+    "seeded": [
+      {
+        "label": "1 Down",
+        "storyId": "2026-12-11-1",
+        "excerpt": "The thirteenth game of the match was a 69-move draw. Sindarov reached 7½ points, winning the title."
+      }
+    ]
+  },
+  "storyId": "2026-12-11-1"
+}

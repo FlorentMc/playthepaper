@@ -1,0 +1,21 @@
+{
+  "id": "word-2026-12-11-en-v2",
+  "game": "word",
+  "editionDate": "2026-12-11",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "dictionaryVersion": "enable1-2026-09",
+  "payload": {
+    "length": 6,
+    "firstLetter": "T",
+    "maxGuesses": 6,
+    "teaser": "Today's word comes from a story about the deepest valley on the ocean floor."
+  },
+  "reveal": {
+    "answer": "TRENCH",
+    "storyId": "2026-12-11-3",
+    "excerpt": "About 52 million years ago, the Pacific tectonic plate began sinking beneath the Philippine Sea plate, creating what would become the Mariana Trench, the deepest known valley on Earth's ocean floor."
+  },
+  "storyId": "2026-12-11-3"
+}

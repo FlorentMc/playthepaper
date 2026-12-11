@@ -1,57 +1,58 @@
 {
   "date": "2026-12-11",
-  "kind": "evergreen",
-  "label": "Evergreen · Discovery",
-  "version": 1,
+  "kind": "news",
+  "label": "Today",
+  "version": 2,
   "puzzles": [
-    "word-2026-12-11-en-v1",
+    "word-2026-12-11-en-v2",
     "sudoku-2026-12-11-en-easy-v1",
     "sudoku-2026-12-11-en-medium-v1",
     "sudoku-2026-12-11-en-hard-v1",
-    "letters-2026-12-11-en-v1",
-    "crossword-2026-12-11-en-v1",
-    "quiz-2026-12-11-en-v1"
+    "letters-2026-12-11-en-v2",
+    "crossword-2026-12-11-en-v2",
+    "quiz-2026-12-11-en-v2"
   ],
   "stories": [
     {
-      "id": "discovery-1-penicillin",
-      "headline": "A contaminated plate, a holiday, and the first antibiotic",
-      "summary": "On 3 September 1928, Alexander Fleming returned to his laboratory from a holiday with his family in Suffolk and noticed that one of the culture plates he had left on a bench was contaminated with a fungus, and that the staphylococci around it had been destroyed. He shared the 1945 Nobel Prize in Physiology or Medicine with Howard Florey and Ernst Chain for the discovery of penicillin.",
+      "id": "2026-12-11-1",
+      "headline": "Sindarov wins the world chess title in Switzerland",
+      "summary": "Javokhir Sindarov has won the World Chess Championship, beating the defending champion, Gukesh Dommaraju, by 7½–5½. The match was played at Cologny, near Geneva, and ended after 13 of the 14 games scheduled. Sindarov is the 19th undisputed world champion.",
       "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Alexander_Fleming",
-      "publishedAt": "evergreen"
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2026",
+      "publishedAt": "2026-12-10"
     },
     {
-      "id": "discovery-1-deep",
-      "headline": "The deepest point in the ocean, measured to the metre",
-      "summary": "The Challenger Deep is the deepest known point of the seabed, lying in the western Pacific at the southern end of the Mariana Trench. A 2021 study put its depth at 10,935 metres, give or take about six metres. The first descent by any vehicle was made by the United States Navy's bathyscaphe Trieste in January 1960.",
+      "id": "2026-12-11-2",
+      "headline": "Canada sets up its first foreign intelligence service",
+      "summary": "Canada is to have its first foreign intelligence service. The prime minister, Mark Carney, announced that the Canadian Security Intelligence Service will have its mandate widened to gather intelligence abroad on geopolitical and economic matters. The aim is to reduce dependence on the United States' Central Intelligence Agency.",
       "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Challenger_Deep",
-      "publishedAt": "evergreen"
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_10",
+      "publishedAt": "2026-12-10"
     },
     {
-      "id": "discovery-1-valley",
-      "headline": "The valley where the pharaohs were laid to rest",
-      "summary": "The Valley of the Kings is a wadi on the west bank of the Nile, opposite Thebes, the modern-day Luxor. For nearly 500 years rock-cut tombs were excavated there for the pharaohs and powerful nobles of Egypt's New Kingdom, and it is now known to contain 65 tombs and chambers. Howard Carter discovered the tomb of Tutankhamun there on 4 November 1922.",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Valley_of_the_Kings",
-      "publishedAt": "evergreen"
+      "id": "2026-12-11-3",
+      "headline": "A robot submarine finds the deepest known undersea eruptions",
+      "summary": "A robotic vehicle sent into the Mariana Trench has found rocks left by the deepest explosive underwater volcanic eruptions yet recorded. The flow of volcanic debris lies 6,148 metres below sea level. The trench's lowest point, the Challenger Deep, reaches nearly 11,000 metres.",
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm",
+      "publishedAt": "2026-12-09"
     }
   ],
   "seeds": {
-    "discovery-1-penicillin": [
+    "2026-12-11-1": [
       "quiz:1",
       "quiz:2",
-      "letters",
-      "crossword:3 Down"
+      "crossword:1 Down"
     ],
-    "discovery-1-deep": [
+    "2026-12-11-2": [
       "quiz:3",
       "quiz:4",
-      "word"
+      "letters"
     ],
-    "discovery-1-valley": [
-      "quiz:5"
+    "2026-12-11-3": [
+      "quiz:5",
+      "word"
     ]
-  }
+  },
+  "publishedAt": "2026-12-11T02:24:34.125199Z"
 }

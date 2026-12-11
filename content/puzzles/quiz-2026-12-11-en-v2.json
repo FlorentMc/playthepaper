@@ -1,0 +1,131 @@
+{
+  "id": "quiz-2026-12-11-en-v2",
+  "game": "quiz",
+  "editionDate": "2026-12-11",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "payload": {
+    "questions": [
+      {
+        "lead": "The world chess title was decided at Cologny, near Geneva, after 13 games. The defending champion, Gukesh Dommaraju, was playing the winner of this year's Candidates Tournament.",
+        "prompt": "Who won the match?",
+        "options": [
+          "Javokhir Sindarov",
+          "Gukesh Dommaraju",
+          "Magnus Carlsen",
+          "Ding Liren"
+        ],
+        "level": "easy",
+        "storyId": "2026-12-11-1"
+      },
+      {
+        "lead": "Javokhir Sindarov took the world chess title from Gukesh Dommaraju at Cologny, near Geneva. The match had been scheduled for 14 games, but it ended after the thirteenth.",
+        "prompt": "What was the final score?",
+        "options": [
+          "7½–5½",
+          "7–6",
+          "6½–6½",
+          "8½–4½"
+        ],
+        "level": "easy",
+        "storyId": "2026-12-11-1"
+      },
+      {
+        "lead": "Canada is to set up its first foreign intelligence service, gathering intelligence abroad on geopolitical and economic matters. The announcement came from the prime minister.",
+        "prompt": "Who announced it?",
+        "options": [
+          "Mark Carney",
+          "Justin Trudeau",
+          "Pierre Poilievre",
+          "Jagmeet Singh"
+        ],
+        "level": "easy",
+        "storyId": "2026-12-11-2"
+      },
+      {
+        "lead": "The new Canadian service is not being built from scratch. An existing agency is to have its mandate widened to gather intelligence abroad, reducing dependence on the United States' Central Intelligence Agency.",
+        "prompt": "Which agency is that?",
+        "options": [
+          "The Canadian Security Intelligence Service",
+          "The Communications Security Establishment",
+          "The Royal Canadian Mounted Police",
+          "The Canada Border Services Agency"
+        ],
+        "level": "medium",
+        "storyId": "2026-12-11-2"
+      },
+      {
+        "lead": "A robotic vehicle sent into the Mariana Trench found rocks left by the deepest explosive underwater volcanic eruptions yet recorded. The trench's lowest point, the Challenger Deep, reaches nearly 11,000 metres below sea level.",
+        "prompt": "How deep do those rocks lie?",
+        "options": [
+          "1,048 metres",
+          "3,148 metres",
+          "6,148 metres",
+          "10,148 metres"
+        ],
+        "level": "hard",
+        "storyId": "2026-12-11-3"
+      }
+    ],
+    "wagerQuestion": 4
+  },
+  "reveal": {
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      2
+    ],
+    "explanations": [
+      "Javokhir Sindarov won the match and became the 19th undisputed World Chess Champion. He had qualified for it by winning the Candidates Tournament 2026.",
+      "The final score was 7½–5½. Sindarov reached 7½ points in the thirteenth game, so the fourteenth was never played.",
+      "The prime minister, Mark Carney, announced it. It would be Canada's first service for gathering intelligence abroad.",
+      "It is the Canadian Security Intelligence Service. Its mandate is being widened to gather intelligence abroad on geopolitical and economic matters.",
+      "The rocks lie 6,148 metres below sea level. They are the deepest pyroclastic rocks documented anywhere in the ocean."
+    ]
+  },
+  "sources": [
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2026",
+      "excerpt": "The match was won by Sindarov 7½–5½ after 13 games. Sindarov became the 19th undisputed World Chess Champion."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2026",
+      "excerpt": "Since Sindarov reached 7½ points with game 13, the match ended even though not all 14 games were played."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2026",
+      "excerpt": "It was played between the defending champion, Gukesh Dommaraju, and the challenger, Javokhir Sindarov, the winner of the Candidates Tournament 2026. The match took place between 24 November and 10 December 2026 in Cologny, Geneva, Switzerland."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_10",
+      "excerpt": "Canadian prime minister Mark Carney announces the establishment of Canada's first foreign intelligence service"
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_10",
+      "excerpt": "expanding the Canadian Security Intelligence Service's mandate to gather intelligence abroad on geopolitical and economic matters and reduce dependence on the United States' Central Intelligence Agency"
+    },
+    {
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm",
+      "excerpt": "An expedition to the Mariana Trench has uncovered evidence of the deepest explosive underwater volcanic eruptions ever recorded."
+    },
+    {
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm",
+      "excerpt": "Pyroclastic flow discovered at 6,148 meters below sea level."
+    },
+    {
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm",
+      "excerpt": "These are the deepest pyroclastic rocks documented to date from anywhere in the ocean."
+    }
+  ]
+}
