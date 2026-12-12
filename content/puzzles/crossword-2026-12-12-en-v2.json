@@ -1,0 +1,120 @@
+{
+  "id": "crossword-2026-12-12-en-v2",
+  "game": "crossword",
+  "editionDate": "2026-12-12",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "dictionaryVersion": "enable1-2026-09",
+  "payload": {
+    "size": 5,
+    "grid": [
+      "##...",
+      "##...",
+      ".....",
+      "...##",
+      "...##"
+    ],
+    "clues": {
+      "across": [
+        {
+          "number": 1,
+          "row": 0,
+          "col": 2,
+          "length": 3,
+          "clue": "Word joining two items"
+        },
+        {
+          "number": 4,
+          "row": 1,
+          "col": 2,
+          "length": 3,
+          "clue": "Manner"
+        },
+        {
+          "number": 5,
+          "row": 2,
+          "col": 0,
+          "length": 5,
+          "clue": "Picture"
+        },
+        {
+          "number": 7,
+          "row": 3,
+          "col": 0,
+          "length": 3,
+          "clue": "Road vehicle"
+        },
+        {
+          "number": 8,
+          "row": 4,
+          "col": 0,
+          "length": 3,
+          "clue": "Finish"
+        }
+      ],
+      "down": [
+        {
+          "number": 1,
+          "row": 0,
+          "col": 2,
+          "length": 5,
+          "clue": "Prize of the kind handed out at the Peacock Theater show",
+          "storyId": "2026-12-12-1"
+        },
+        {
+          "number": 2,
+          "row": 0,
+          "col": 3,
+          "length": 3,
+          "clue": "Old horse"
+        },
+        {
+          "number": 3,
+          "row": 0,
+          "col": 4,
+          "length": 3,
+          "clue": "Hair colouring"
+        },
+        {
+          "number": 5,
+          "row": 2,
+          "col": 0,
+          "length": 3,
+          "clue": "Its dance is one of the four Grand Prix disciplines",
+          "storyId": "2026-12-12-2"
+        },
+        {
+          "number": 6,
+          "row": 2,
+          "col": 1,
+          "length": 3,
+          "clue": "Adult male"
+        }
+      ]
+    },
+    "teaser": "Two of today's clues come from the news."
+  },
+  "reveal": {
+    "solution": [
+      "##AND",
+      "##WAY",
+      "IMAGE",
+      "CAR##",
+      "END##"
+    ],
+    "seeded": [
+      {
+        "label": "1 Down",
+        "storyId": "2026-12-12-1",
+        "excerpt": "The Game Awards 2026 was an award show honoring the best video games of 2026."
+      },
+      {
+        "label": "5 Down",
+        "storyId": "2026-12-12-2",
+        "excerpt": "Medals will be awarded in men's singles, women's singles, pair skating, and ice dance."
+      }
+    ]
+  },
+  "storyId": "2026-12-12-1"
+}

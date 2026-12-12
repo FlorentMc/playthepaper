@@ -1,0 +1,21 @@
+{
+  "id": "word-2026-12-12-en-v2",
+  "game": "word",
+  "editionDate": "2026-12-12",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "dictionaryVersion": "enable1-2026-09",
+  "payload": {
+    "length": 6,
+    "firstLetter": "M",
+    "maxGuesses": 6,
+    "teaser": "Today's word comes from a story about shooting stars that peak this weekend."
+  },
+  "reveal": {
+    "answer": "METEOR",
+    "storyId": "2026-12-12-4",
+    "excerpt": "The strongest annual meteor shower will reach its peak on the night of December 13 into the morning of December 14, 2026."
+  },
+  "storyId": "2026-12-12-4"
+}

@@ -1,0 +1,146 @@
+{
+  "id": "quiz-2026-12-12-en-v2",
+  "game": "quiz",
+  "editionDate": "2026-12-12",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "payload": {
+    "questions": [
+      {
+        "lead": "The Game Awards were held with a live audience at the Peacock Theater in Los Angeles on 10 December. One game went into the evening with nine nominations, more than any other.",
+        "prompt": "Which game was named Game of the Year?",
+        "options": [
+          "Grand Theft Auto VI",
+          "Resident Evil Requiem",
+          "The Legend of Zelda: Ocarina of Time",
+          "Control Resonant"
+        ],
+        "level": "easy",
+        "storyId": "2026-12-12-1"
+      },
+      {
+        "lead": "Ilia Malinin won the men's singles title at the ISU Grand Prix Final in Chongqing with 298.23 points. The win equalled his compatriot Nathan Chen's record of ten consecutive Grand Prix victories.",
+        "prompt": "How many Grand Prix Final titles in a row does that make for Malinin?",
+        "options": [
+          "Two",
+          "Three",
+          "Four",
+          "Five"
+        ],
+        "level": "easy",
+        "storyId": "2026-12-12-2"
+      },
+      {
+        "lead": "Indonesia's People's Consultative Assembly met in plenary session on 11 December to fill the vacant vice presidency. President Prabowo Subianto had put forward two names for it to vote on.",
+        "prompt": "Who was elected vice president?",
+        "options": [
+          "Amran Sulaiman",
+          "Sugiono",
+          "Gibran Rakabuming Raka",
+          "Sufmi Dasco Ahmad"
+        ],
+        "level": "easy",
+        "storyId": "2026-12-12-3"
+      },
+      {
+        "lead": "The Geminids are the strongest annual meteor shower, and they peak this weekend. Most meteor showers are made of dust shed by a comet as it nears the Sun, but this one is different.",
+        "prompt": "What kind of body leaves the debris behind the Geminids?",
+        "options": [
+          "An asteroid",
+          "A comet",
+          "A moon",
+          "A planet"
+        ],
+        "level": "medium",
+        "storyId": "2026-12-12-4"
+      },
+      {
+        "lead": "The Geminids become visible early in the evening and carry on until dawn. How many a watcher sees depends largely on local light pollution.",
+        "prompt": "What is the peak rate under clear, dark skies?",
+        "options": [
+          "About 5 meteors an hour",
+          "About 20 meteors an hour",
+          "About 50 meteors an hour",
+          "About 150 meteors an hour"
+        ],
+        "level": "hard",
+        "storyId": "2026-12-12-4"
+      }
+    ],
+    "wagerQuestion": 4
+  },
+  "reveal": {
+    "answers": [
+      0,
+      2,
+      0,
+      0,
+      2
+    ],
+    "explanations": [
+      "Grand Theft Auto VI was named Game of the Year. It led the ceremony with nine nominations and took eight awards, among them Best Game Direction.",
+      "It was his fourth consecutive ISU Grand Prix Final men's singles title. He scored 298.23 points in Chongqing.",
+      "The assembly elected Amran Sulaiman, the minister of agriculture. The other name submitted was Sugiono, the coordinating minister for human development and cultural affairs.",
+      "The Geminids come from an asteroid known as 3200 Phaethon. Its orbit resembles that of a comet and carries it remarkably close to the Sun.",
+      "The peak rate is about 50 meteors per hour under clear, dark skies. The shower reaches it on the night of 13 December into the morning of 14 December."
+    ]
+  },
+  "sources": [
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Game_Awards_2026",
+      "excerpt": "It was the thirteenth show hosted by Geoff Keighley, creator and producer of the Game Awards, and held with a live audience at the Peacock Theater in Los Angeles, California, and live streamed across online platforms globally on December 10, 2026."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Game_Awards_2026",
+      "excerpt": "Grand Theft Auto VI led the ceremony with nine nominations and eight awards, including Game of the Year, Best Game Direction, and Best Performance for Manni L. Perez."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Game_Awards_2026",
+      "excerpt": "The Legend of Zelda: Ocarina of Time, Resident Evil Requiem, and Control Resonant marked Nintendo's twelfth, Capcom's fifth, and Remedy Entertainment's third nominations in the category, respectively"
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_11",
+      "excerpt": "In figure skating, American skater Ilia Malinin wins his fourth consecutive ISU Grand Prix Final men's singles title in Chongqing, China, with 298.23 points, equalling compatriot Nathan Chen's record of ten consecutive Grand Prix victories."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_11",
+      "excerpt": "Indonesian agricultural minister Andi Amran Sulaiman is elected as vice president by the People's Consultative Assembly."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2026_Indonesian_vice-presidential_election",
+      "excerpt": "A special election took place on 11 December 2026, during a plenary session of the People's Consultative Assembly (MPR)."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2026_Indonesian_vice-presidential_election",
+      "excerpt": "On 23 November 2026, President Prabowo Subianto submitted the nominations of Amran Sulaiman, Minister of Agriculture, and Sugiono, Coordinating Minister for Human Development and Cultural Affairs and Secretary General of the Gerindra Party, to the MPR."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2026_Indonesian_vice-presidential_election",
+      "excerpt": "These include Sufmi Dasco Ahmad, Deputy Speaker of the House of Representatives (DPR)"
+    },
+    {
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215139.htm",
+      "excerpt": "The strongest annual meteor shower will reach its peak on the night of December 13 into the morning of December 14, 2026."
+    },
+    {
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215139.htm",
+      "excerpt": "The Geminids, however, originate from an asteroid known as 3200 Phaethon."
+    },
+    {
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215139.htm",
+      "excerpt": "Peak rate: Approximately 50 meteors per hour under clear, dark skies"
+    }
+  ]
+}

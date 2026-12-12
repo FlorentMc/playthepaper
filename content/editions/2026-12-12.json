@@ -1,57 +1,69 @@
 {
   "date": "2026-12-12",
-  "kind": "evergreen",
-  "label": "Evergreen · Everyday",
-  "version": 1,
+  "kind": "news",
+  "label": "Today",
+  "version": 2,
   "puzzles": [
-    "word-2026-12-12-en-v1",
+    "word-2026-12-12-en-v2",
     "sudoku-2026-12-12-en-easy-v1",
     "sudoku-2026-12-12-en-medium-v1",
     "sudoku-2026-12-12-en-hard-v1",
-    "letters-2026-12-12-en-v1",
-    "crossword-2026-12-12-en-v1",
-    "quiz-2026-12-12-en-v1"
+    "letters-2026-12-12-en-v2",
+    "crossword-2026-12-12-en-v2",
+    "quiz-2026-12-12-en-v2"
   ],
   "stories": [
     {
-      "id": "everyday-1-pencil",
-      "headline": "Why there has never been any lead in a pencil",
-      "summary": "The black core of a pencil is graphite and has never contained the element lead. In 1565 a large deposit of graphite was discovered at Borrowdale in Cumbria; in 1795 Nicolas-Jacques Conté found a way to mix powdered graphite with clay and fire the rods in a kiln, and on 30 March 1858 Hymen Lipman received the first patent for attaching an eraser to the end of a pencil.",
+      "id": "2026-12-12-1",
+      "headline": "Grand Theft Auto VI wins eight prizes at the Game Awards",
+      "summary": "Grand Theft Auto VI has been named Game of the Year at the Game Awards. It led the ceremony with nine nominations and came away with eight awards, among them Best Game Direction. The show was held with a live audience at the Peacock Theater in Los Angeles on 10 December.",
       "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Pencil",
-      "publishedAt": "evergreen"
+      "url": "https://en.wikipedia.org/wiki/The_Game_Awards_2026",
+      "publishedAt": "2026-12-10"
     },
     {
-      "id": "everyday-1-dominoes",
-      "headline": "Every tile in the box: the arithmetic of a domino set",
-      "summary": "The traditional European domino set consists of 28 tiles, also known as bones, stones or simply dominoes, featuring every combination of spot counts from zero to six. Larger sets extend the idea: a double-nine set has 55 tiles and a double-twelve set 91.",
+      "id": "2026-12-12-2",
+      "headline": "Malinin takes a fourth Grand Prix Final title in a row",
+      "summary": "The American skater Ilia Malinin has won the men's singles title at the ISU Grand Prix Final in Chongqing with 298.23 points. It is his fourth consecutive title at the meeting that closes the series. The win equalled his compatriot Nathan Chen's record of ten consecutive Grand Prix victories.",
       "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Dominoes",
-      "publishedAt": "evergreen"
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_11",
+      "publishedAt": "2026-12-11"
     },
     {
-      "id": "everyday-1-greenwich",
-      "headline": "The hill where the world's clocks are set",
-      "summary": "The Royal Observatory, Greenwich, stands on a hill in Greenwich Park in south-east London, overlooking the River Thames. It was commissioned by King Charles II in 1675, and because the Prime Meridian passed through it, it gave its name to Greenwich Mean Time. The meridian was adopted as the world's Prime Meridian at the International Meridian Conference in Washington on 22 October 1884.",
+      "id": "2026-12-12-3",
+      "headline": "Indonesia chooses Amran Sulaiman as vice president",
+      "summary": "Indonesia has a new vice president. The People's Consultative Assembly met in plenary session on 11 December and elected Amran Sulaiman, the minister of agriculture. He was one of two names submitted by President Prabowo Subianto after the post fell vacant in November.",
       "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Royal_Observatory,_Greenwich",
-      "publishedAt": "evergreen"
+      "url": "https://en.wikipedia.org/wiki/2026_Indonesian_vice-presidential_election",
+      "publishedAt": "2026-12-11"
+    },
+    {
+      "id": "2026-12-12-4",
+      "headline": "The year's strongest meteor shower peaks this weekend",
+      "summary": "The Geminids, the strongest annual meteor shower, reach their peak on the night of 13 December into the morning of 14 December. About 50 meteors an hour are expected under clear, dark skies. Unusually, their debris comes from an asteroid, 3200 Phaethon, rather than a comet.",
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215139.htm",
+      "publishedAt": "2026-12-11"
     }
   ],
   "seeds": {
-    "everyday-1-pencil": [
+    "2026-12-12-1": [
       "quiz:1",
+      "crossword:1 Down"
+    ],
+    "2026-12-12-2": [
+      "quiz:2",
+      "letters",
+      "crossword:5 Down"
+    ],
+    "2026-12-12-3": [
+      "quiz:3"
+    ],
+    "2026-12-12-4": [
+      "quiz:4",
       "quiz:5",
       "word"
-    ],
-    "everyday-1-dominoes": [
-      "quiz:2",
-      "quiz:3",
-      "letters"
-    ],
-    "everyday-1-greenwich": [
-      "quiz:4",
-      "crossword:1 Down"
     ]
-  }
+  },
+  "publishedAt": "2026-12-12T02:26:10.535367Z"
 }
