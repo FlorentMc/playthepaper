@@ -1,0 +1,106 @@
+{
+  "id": "quiz-2026-12-13-en-v2",
+  "game": "quiz",
+  "editionDate": "2026-12-13",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "payload": {
+    "questions": [
+      {
+        "lead": "Bart De Wever took the oath of office as prime minister of Belgium in February 2025. He resigned on 12 December 2026 after negotiations inside his government failed.",
+        "prompt": "What were those negotiations about?",
+        "options": [
+          "The budget",
+          "A new constitution",
+          "Electoral boundaries",
+          "Nuclear power"
+        ],
+        "level": "easy",
+        "storyId": "2026-12-13-1"
+      },
+      {
+        "lead": "Belgium's prime minister Bart De Wever resigned on 12 December 2026 after budget negotiations in his government failed. He has not left office altogether.",
+        "prompt": "In what capacity does De Wever stay on?",
+        "options": [
+          "In a caretaker capacity",
+          "As deputy prime minister",
+          "As finance minister",
+          "As a senator"
+        ],
+        "level": "easy",
+        "storyId": "2026-12-13-1"
+      },
+      {
+        "lead": "A series of cyberattacks on large companies was reported in Australia in December. On 10 December the parent company Wesfarmers said a Bunnings database had been reached without authorisation.",
+        "prompt": "How many customer and supplier records did the database hold?",
+        "options": [
+          "7,000",
+          "70,000",
+          "700,000",
+          "7 million"
+        ],
+        "level": "easy",
+        "storyId": "2026-12-13-2"
+      },
+      {
+        "lead": "At Ningaloo Reef in Western Australia, researchers clamped small camera tags to juvenile whale sharks and let them swim off. The cameras filmed the front half of each shark and its own point of view.",
+        "prompt": "How long was the tag set to stay on before it fell away?",
+        "options": [
+          "Six hours",
+          "24 hours",
+          "Three days",
+          "Two weeks"
+        ],
+        "level": "medium",
+        "storyId": "2026-12-13-3"
+      },
+      {
+        "lead": "The footage showed whale sharks feeding throughout the water column and along the seafloor, not just at the surface. They used a mix of feeding behaviours as they went.",
+        "prompt": "How deep did the sharks feed at the study site?",
+        "options": [
+          "Up to 20 metres",
+          "Up to 70 metres",
+          "Up to 150 metres",
+          "Up to 400 metres"
+        ],
+        "level": "hard",
+        "storyId": "2026-12-13-3"
+      }
+    ],
+    "wagerQuestion": 4
+  },
+  "reveal": {
+    "answers": [
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "explanations": [
+      "They were budget negotiations, and their failure brought the government down. De Wever had been prime minister since February 2025, the first Flemish nationalist politician to hold the office.",
+      "He remains in a caretaker capacity. A caretaker government keeps the state running but holds back from new commitments.",
+      "The database held 70,000 customer and supplier records. Federal officials have linked the Australian incidents to a wider international rise in cybercrime assisted by artificial intelligence.",
+      "The clamp released after a pre-set period of 24 hours. The tag fell off, leaving nothing on the animal, and the team could then retrieve the data.",
+      "They fed down to 70 metres at the study site. That is about 230 feet, well below the surface where whale sharks were once thought to take most of their food."
+    ]
+  },
+  "sources": [
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bart_De_Wever",
+      "excerpt": "On 3 February 2025, De Wever took the oath of office, becoming the first Flemish nationalist politician to hold the office of prime minister of Belgium. He resigned on 12 December 2026 after budget negotiations in his government failed, and will remain in a caretaker capacity."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2026_Australian_cyberattacks",
+      "excerpt": "On 10 December 2026, parent company Wesfarmers reported unauthorised access to a Bunnings database containing 70,000 customer and supplier records. Federal officials noted that the Australian incidents coincided with a broader international rise in AI-assisted cybercrime."
+    },
+    {
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261210215202.htm",
+      "excerpt": "After a pre-set 24-hour period, the clamp and camera tag fell off, leaving nothing on the animal. We discovered whale sharks use a mix of several feeding behaviors throughout the water column and along the seafloor, up to 70 meters (230 feet) deep in our study site."
+    }
+  ]
+}

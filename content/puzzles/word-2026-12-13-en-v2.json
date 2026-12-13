@@ -1,0 +1,21 @@
+{
+  "id": "word-2026-12-13-en-v2",
+  "game": "word",
+  "editionDate": "2026-12-13",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "dictionaryVersion": "enable1-2026-09",
+  "payload": {
+    "length": 6,
+    "firstLetter": "C",
+    "maxGuesses": 6,
+    "teaser": "Today's word comes from a story about cameras carried by whale sharks."
+  },
+  "reveal": {
+    "answer": "CAMERA",
+    "storyId": "2026-12-13-3",
+    "excerpt": "The camera provided footage of the front half of the shark, along with their own point of view."
+  },
+  "storyId": "2026-12-13-3"
+}
