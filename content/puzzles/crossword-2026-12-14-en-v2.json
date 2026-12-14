@@ -1,0 +1,114 @@
+{
+  "id": "crossword-2026-12-14-en-v2",
+  "game": "crossword",
+  "editionDate": "2026-12-14",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "dictionaryVersion": "enable1-2026-09",
+  "payload": {
+    "size": 5,
+    "grid": [
+      "##...",
+      "##...",
+      ".....",
+      "...##",
+      "...##"
+    ],
+    "clues": {
+      "across": [
+        {
+          "number": 1,
+          "row": 0,
+          "col": 2,
+          "length": 3,
+          "clue": "Dairy animal"
+        },
+        {
+          "number": 4,
+          "row": 1,
+          "col": 2,
+          "length": 3,
+          "clue": "Tint"
+        },
+        {
+          "number": 5,
+          "row": 2,
+          "col": 0,
+          "length": 5,
+          "clue": "One of three equal parts"
+        },
+        {
+          "number": 7,
+          "row": 3,
+          "col": 0,
+          "length": 3,
+          "clue": "Atom that has lost or gained an electron"
+        },
+        {
+          "number": 8,
+          "row": 4,
+          "col": 0,
+          "length": 3,
+          "clue": "Small green vegetable"
+        }
+      ],
+      "down": [
+        {
+          "number": 1,
+          "row": 0,
+          "col": 2,
+          "length": 5,
+          "clue": "The country where Hangzhou staged the badminton finals.",
+          "storyId": "2026-12-14-1"
+        },
+        {
+          "number": 2,
+          "row": 0,
+          "col": 3,
+          "length": 3,
+          "clue": "___ house"
+        },
+        {
+          "number": 3,
+          "row": 0,
+          "col": 4,
+          "length": 3,
+          "clue": "Marry"
+        },
+        {
+          "number": 5,
+          "row": 2,
+          "col": 0,
+          "length": 3,
+          "clue": "Gratuity"
+        },
+        {
+          "number": 6,
+          "row": 2,
+          "col": 1,
+          "length": 3,
+          "clue": "Weeding tool"
+        }
+      ]
+    },
+    "teaser": "One of today's clues comes from the news."
+  },
+  "reveal": {
+    "solution": [
+      "##COW",
+      "##HUE",
+      "THIRD",
+      "ION##",
+      "PEA##"
+    ],
+    "seeded": [
+      {
+        "label": "1 Down",
+        "storyId": "2026-12-14-1",
+        "excerpt": "The 2026 BWF World Tour Finals (officially known as the HSBC BWF World Tour Finals 2026 for sponsorship reasons) was the final tournament of the 2026 BWF World Tour. It was held from 9 to 13 December, 2026 in Hangzhou, China and featured a total prize pool of $3,500,000."
+      }
+    ]
+  },
+  "storyId": "2026-12-14-1"
+}

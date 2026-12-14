@@ -1,0 +1,21 @@
+{
+  "id": "word-2026-12-14-en-v2",
+  "game": "word",
+  "editionDate": "2026-12-14",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "dictionaryVersion": "enable1-2026-09",
+  "payload": {
+    "length": 6,
+    "firstLetter": "W",
+    "maxGuesses": 6,
+    "teaser": "Today's word comes from a story about fossilised plesiosaur vomit."
+  },
+  "reveal": {
+    "answer": "WALNUT",
+    "storyId": "2026-12-14-3",
+    "excerpt": "After examining more than 20 regurgitalites, the scientific term for fossilized vomit, ranging in size from a walnut to a mango, Knaust concluded that plesiosaurs most likely gathered shellfish from the seabed in deeper waters."
+  },
+  "storyId": "2026-12-14-3"
+}

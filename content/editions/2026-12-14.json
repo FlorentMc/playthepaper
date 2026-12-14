@@ -1,57 +1,58 @@
 {
   "date": "2026-12-14",
-  "kind": "evergreen",
-  "label": "Evergreen · Nature",
-  "version": 1,
+  "kind": "news",
+  "label": "Today",
+  "version": 2,
   "puzzles": [
-    "word-2026-12-14-en-v1",
+    "word-2026-12-14-en-v2",
     "sudoku-2026-12-14-en-easy-v1",
     "sudoku-2026-12-14-en-medium-v1",
     "sudoku-2026-12-14-en-hard-v1",
-    "letters-2026-12-14-en-v1",
-    "crossword-2026-12-14-en-v1",
-    "quiz-2026-12-14-en-v1"
+    "letters-2026-12-14-en-v2",
+    "crossword-2026-12-14-en-v2",
+    "quiz-2026-12-14-en-v2"
   ],
   "stories": [
     {
-      "id": "nature-1-whale",
-      "headline": "The largest animal that has ever lived",
-      "summary": "The blue whale is the largest animal known ever to have existed. The longest one scientifically measured was 29.9 metres from snout to tail, and the heart of one stranded animal weighed 180 kg, the largest known in any animal. Whalers hunted the species almost to extinction until the International Whaling Commission banned all blue whale hunting in 1966.",
+      "id": "2026-12-14-1",
+      "headline": "Antonsen and Wang take the season's last badminton titles",
+      "summary": "The badminton season closed with the BWF World Tour Finals in Hangzhou, China, held from 9 to 13 December. The Danish player Anders Antonsen won the men's singles and the Chinese player Wang Zhiyi the women's singles, a second such title for each. They defeated the Indonesian player Alwi Farhan and the Chinese player Chen Yufei.",
       "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Blue_whale",
-      "publishedAt": "evergreen"
+      "url": "https://en.wikipedia.org/wiki/2026_BWF_World_Tour_Finals",
+      "publishedAt": "2026-12-13"
     },
     {
-      "id": "nature-1-falls",
-      "headline": "A kilometre of falling water in the Venezuelan highlands",
-      "summary": "Angel Falls in Venezuela is the world's tallest uninterrupted waterfall, with a height of 979 metres and a single plunge of 807 metres. The water drops over the edge of the Auyán-tepui mountain in Canaima National Park, a UNESCO World Heritage Site.",
+      "id": "2026-12-14-2",
+      "headline": "Ohio State receiver Jeremiah Smith wins the Heisman Trophy",
+      "summary": "Jeremiah Smith, a wide receiver for the Ohio State Buckeyes, won the Heisman Trophy on December 12. The trophy goes to the most outstanding college football player in the United States, and he received 83.8% of the possible voting points. He is the seventh player from Ohio State and the sixth wide receiver to win it.",
       "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Angel_Falls",
-      "publishedAt": "evergreen"
+      "url": "https://en.wikipedia.org/wiki/Jeremiah_Smith_(American_football)",
+      "publishedAt": "2026-12-12"
     },
     {
-      "id": "nature-1-galapagos",
-      "headline": "The islands that straddle the equator",
-      "summary": "The Galápagos Islands are an archipelago of volcanic islands in the eastern Pacific, located around the equator about 900 km west of the South American mainland. HMS Beagle reached them on 15 September 1835, and the young naturalist Charles Darwin, aboard on the ship's second voyage, was so struck by the volcanic landscape that he later called the archipelago \"that land of craters\".",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Gal%C3%A1pagos_Islands",
-      "publishedAt": "evergreen"
+      "id": "2026-12-14-3",
+      "headline": "Fossil vomit suggests where plesiosaurs rested after feeding",
+      "summary": "A study has identified more than 20 lumps of fossilised plesiosaur vomit, recovered about 50 kilometres off the coast of Norway. They range from a walnut to a mango in size and hold shellfish that the reptiles gathered from the seabed in deeper water. Shallow coastal waters may have been where the animals rested after feeding.",
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
+      "publishedAt": "2026-12-13"
     }
   ],
   "seeds": {
-    "nature-1-whale": [
+    "2026-12-14-1": [
       "quiz:1",
-      "quiz:5",
+      "quiz:3",
       "crossword:1 Down"
     ],
-    "nature-1-falls": [
+    "2026-12-14-2": [
       "quiz:2",
       "quiz:4",
       "letters"
     ],
-    "nature-1-galapagos": [
-      "quiz:3",
+    "2026-12-14-3": [
+      "quiz:5",
       "word"
     ]
-  }
+  },
+  "publishedAt": "2026-12-14T02:21:37.587800Z"
 }

@@ -1,0 +1,190 @@
+{
+  "slug": "2026-12-14",
+  "label": "Today",
+  "stories": [
+    {
+      "id": "2026-12-14-1",
+      "headline": "Antonsen and Wang take the season's last badminton titles",
+      "summary": "The badminton season closed with the BWF World Tour Finals in Hangzhou, China, held from 9 to 13 December. The Danish player Anders Antonsen won the men's singles and the Chinese player Wang Zhiyi the women's singles, a second such title for each. They defeated the Indonesian player Alwi Farhan and the Chinese player Chen Yufei.",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2026_BWF_World_Tour_Finals",
+      "publishedAt": "2026-12-13"
+    },
+    {
+      "id": "2026-12-14-2",
+      "headline": "Ohio State receiver Jeremiah Smith wins the Heisman Trophy",
+      "summary": "Jeremiah Smith, a wide receiver for the Ohio State Buckeyes, won the Heisman Trophy on December 12. The trophy goes to the most outstanding college football player in the United States, and he received 83.8% of the possible voting points. He is the seventh player from Ohio State and the sixth wide receiver to win it.",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Jeremiah_Smith_(American_football)",
+      "publishedAt": "2026-12-12"
+    },
+    {
+      "id": "2026-12-14-3",
+      "headline": "Fossil vomit suggests where plesiosaurs rested after feeding",
+      "summary": "A study has identified more than 20 lumps of fossilised plesiosaur vomit, recovered about 50 kilometres off the coast of Norway. They range from a walnut to a mango in size and hold shellfish that the reptiles gathered from the seabed in deeper water. Shallow coastal waters may have been where the animals rested after feeding.",
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
+      "publishedAt": "2026-12-13"
+    }
+  ],
+  "quiz": {
+    "payload": {
+      "questions": [
+        {
+          "lead": "The last tournament of the season's world tour was played in Hangzhou, China. The Danish player Anders Antonsen and the Chinese player Wang Zhiyi each won a second singles title there.",
+          "prompt": "In which sport were those titles won?",
+          "options": [
+            "Badminton",
+            "Table tennis",
+            "Squash",
+            "Fencing"
+          ],
+          "level": "easy",
+          "storyId": "2026-12-14-1"
+        },
+        {
+          "lead": "The Heisman Trophy goes each year to the most outstanding college football player in the United States. On December 12 it went to Jeremiah Smith of the Ohio State Buckeyes.",
+          "prompt": "In which position does Smith play?",
+          "options": [
+            "Wide receiver",
+            "Quarterback",
+            "Running back",
+            "Linebacker"
+          ],
+          "level": "easy",
+          "storyId": "2026-12-14-2"
+        },
+        {
+          "lead": "The BWF World Tour Finals, the last badminton tournament of the season, ran from 9 to 13 December. The Danish player Anders Antonsen and the Chinese player Wang Zhiyi won the singles titles.",
+          "prompt": "Which Chinese city hosted the tournament?",
+          "options": [
+            "Chongqing",
+            "Hangzhou",
+            "Shenzhen",
+            "Qingdao"
+          ],
+          "level": "easy",
+          "storyId": "2026-12-14-1"
+        },
+        {
+          "lead": "Jeremiah Smith won the Heisman Trophy on December 12, the seventh player from Ohio State to take it. Voters decide the trophy by points, and his share of them was high.",
+          "prompt": "What share of the possible voting points did he receive?",
+          "options": [
+            "58.1%",
+            "71.4%",
+            "83.8%",
+            "96.2%"
+          ],
+          "level": "medium",
+          "storyId": "2026-12-14-2"
+        },
+        {
+          "lead": "More than 20 lumps of fossilised plesiosaur vomit have been identified, in deposits that once formed in the shallow waters of ancient river deltas. The shellfish inside them came from the seabed in deeper water.",
+          "prompt": "About how far off the coast of Norway were the specimens recovered?",
+          "options": [
+            "5 kilometres",
+            "50 kilometres",
+            "500 kilometres",
+            "1,200 kilometres"
+          ],
+          "level": "hard",
+          "storyId": "2026-12-14-3"
+        }
+      ],
+      "wagerQuestion": 4
+    },
+    "reveal": {
+      "answers": [
+        0,
+        0,
+        1,
+        2,
+        1
+      ],
+      "explanations": [
+        "The titles were won in badminton, at the season-ending BWF World Tour Finals. It was a second men's or women's singles title there for each of the two winners.",
+        "Smith plays as a wide receiver for the Ohio State Buckeyes. He is only the sixth wide receiver to win the Heisman Trophy.",
+        "The tournament was held in Hangzhou. It ran from 9 to 13 December and carried a total prize pool of $3,500,000.",
+        "He received 83.8% of the possible voting points. He also took the Maxwell Award, the Walter Camp Award and the Fred Biletnikoff Award this season.",
+        "They came from about 50 kilometres off the coast of Norway. The deposits there once formed in the shallow waters of ancient river deltas, far from the open seabed where the shellfish had lived."
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_13",
+        "excerpt": "In badminton, Danish player Anders Antonsen and Chinese player Wang Zhiyi win their second BWF World Tour Finals men's and women's singles titles, respectively, in Hangzhou, China, defeating Indonesian player Alwi Farhan and Chinese player Chen Yufei."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2026_BWF_World_Tour_Finals",
+        "excerpt": "The 2026 BWF World Tour Finals (officially known as the HSBC BWF World Tour Finals 2026 for sponsorship reasons) was the final tournament of the 2026 BWF World Tour. It was held from 9 to 13 December, 2026 in Hangzhou, China and featured a total prize pool of $3,500,000."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jeremiah_Smith_(American_football)",
+        "excerpt": "In 2026, he won the Heisman Trophy as the nation's most outstanding college football player, receiving 83.8% of the possible voting points. He also received the Maxwell Award, Walter Camp Award, and Fred Biletnikoff Award."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jeremiah_Smith_(American_football)",
+        "excerpt": "On December 12, he won the Heisman Trophy, becoming the seventh player from Ohio State and the sixth wide receiver to win the award."
+      },
+      {
+        "publisher": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
+        "excerpt": "The specimens were recovered approximately 50 kilometers off the coast of Norway from deposits that once formed in the shallow waters of ancient river deltas."
+      },
+      {
+        "publisher": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
+        "excerpt": "After examining more than 20 regurgitalites, the scientific term for fossilized vomit, ranging in size from a walnut to a mango, Knaust concluded that plesiosaurs most likely gathered shellfish from the seabed in deeper waters."
+      },
+      {
+        "publisher": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
+        "excerpt": "The findings suggest that shallow coastal environments may have served as resting areas for plesiosaurs after feeding in deeper, potentially more dangerous waters."
+      }
+    ]
+  },
+  "seeds": {
+    "word": {
+      "answer": "WALNUT",
+      "storyId": "2026-12-14-3",
+      "teaser": "Today's word comes from a story about fossilised plesiosaur vomit.",
+      "excerpt": "After examining more than 20 regurgitalites, the scientific term for fossilized vomit, ranging in size from a walnut to a mango, Knaust concluded that plesiosaurs most likely gathered shellfish from the seabed in deeper waters."
+    },
+    "letters": {
+      "pangram": "RECEIVING",
+      "storyId": "2026-12-14-2",
+      "teaser": "Today's letters come from a story about the Heisman Trophy.",
+      "excerpt": "In 2026, he won the Heisman Trophy as the nation's most outstanding college football player, receiving 83.8% of the possible voting points."
+    },
+    "crossword": [
+      {
+        "answer": "CHINA",
+        "clue": "The country where Hangzhou staged the badminton finals.",
+        "storyId": "2026-12-14-1",
+        "excerpt": "The 2026 BWF World Tour Finals (officially known as the HSBC BWF World Tour Finals 2026 for sponsorship reasons) was the final tournament of the 2026 BWF World Tour. It was held from 9 to 13 December, 2026 in Hangzhou, China and featured a total prize pool of $3,500,000."
+      },
+      {
+        "answer": "AWARD",
+        "clue": "Something given for achievement; the Heisman Trophy is one.",
+        "storyId": "2026-12-14-2",
+        "excerpt": "On December 12, he won the Heisman Trophy, becoming the seventh player from Ohio State and the sixth wide receiver to win the award."
+      },
+      {
+        "answer": "MANGO",
+        "clue": "The tropical fruit the largest of the fossil lumps matched for size.",
+        "storyId": "2026-12-14-3",
+        "excerpt": "After examining more than 20 regurgitalites, the scientific term for fossilized vomit, ranging in size from a walnut to a mango, Knaust concluded that plesiosaurs most likely gathered shellfish from the seabed in deeper waters."
+      },
+      {
+        "answer": "OWLS",
+        "clue": "Birds that bring up pellets of what they cannot digest.",
+        "storyId": "2026-12-14-3",
+        "excerpt": "Instead, their stomachs may have compressed these materials into pellets that could be regurgitated, much like owls dispose of indigestible parts of their prey today."
+      }
+    ]
+  }
+}
