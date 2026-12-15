@@ -1,0 +1,120 @@
+{
+  "id": "crossword-2026-12-15-en-v2",
+  "game": "crossword",
+  "editionDate": "2026-12-15",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "dictionaryVersion": "enable1-2026-09",
+  "payload": {
+    "size": 5,
+    "grid": [
+      "...##",
+      "....#",
+      ".....",
+      "#....",
+      "##..."
+    ],
+    "clues": {
+      "across": [
+        {
+          "number": 1,
+          "row": 0,
+          "col": 0,
+          "length": 3,
+          "clue": "The self"
+        },
+        {
+          "number": 4,
+          "row": 1,
+          "col": 0,
+          "length": 4,
+          "clue": "Rushed"
+        },
+        {
+          "number": 6,
+          "row": 2,
+          "col": 0,
+          "length": 5,
+          "clue": "Set of songs"
+        },
+        {
+          "number": 8,
+          "row": 3,
+          "col": 1,
+          "length": 4,
+          "clue": "Flames"
+        },
+        {
+          "number": 9,
+          "row": 4,
+          "col": 2,
+          "length": 3,
+          "clue": "Pull a car"
+        }
+      ],
+      "down": [
+        {
+          "number": 1,
+          "row": 0,
+          "col": 0,
+          "length": 3,
+          "clue": "Letter after zeta"
+        },
+        {
+          "number": 2,
+          "row": 0,
+          "col": 1,
+          "length": 4,
+          "clue": "Sport played on a course"
+        },
+        {
+          "number": 3,
+          "row": 0,
+          "col": 2,
+          "length": 5,
+          "clue": "The stretched path that Sedna follows around the Sun.",
+          "storyId": "2026-12-15-3"
+        },
+        {
+          "number": 5,
+          "row": 1,
+          "col": 3,
+          "length": 4,
+          "clue": "The single currency whose notes are being redesigned.",
+          "storyId": "2026-12-15-1"
+        },
+        {
+          "number": 7,
+          "row": 2,
+          "col": 4,
+          "length": 3,
+          "clue": "Kitten's sound"
+        }
+      ]
+    },
+    "teaser": "Two of today's clues come from the news."
+  },
+  "reveal": {
+    "solution": [
+      "EGO##",
+      "TORE#",
+      "ALBUM",
+      "#FIRE",
+      "##TOW"
+    ],
+    "seeded": [
+      {
+        "label": "3 Down",
+        "storyId": "2026-12-15-3",
+        "excerpt": "Among the most fascinating examples is Sedna, a remote celestial body that follows an exceptionally elongated orbit, carrying it well beyond the realm of the Solar System's known planets."
+      },
+      {
+        "label": "5 Down",
+        "storyId": "2026-12-15-1",
+        "excerpt": "Since 2021, the European Central Bank (ECB) has been in the process of redesigning the euro banknotes."
+      }
+    ]
+  },
+  "storyId": "2026-12-15-1"
+}

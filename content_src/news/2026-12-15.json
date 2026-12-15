@@ -1,0 +1,200 @@
+{
+  "slug": "2026-12-15",
+  "label": "Today",
+  "stories": [
+    {
+      "id": "2026-12-15-1",
+      "headline": "Rivers and birds chosen for the next euro banknotes",
+      "summary": "The European Central Bank has been redesigning the euro banknotes since 2021. On 14 December its Governing Council picked Design H, by Atelier Goppel-Toperngpong, from the Rivers and birds theme. The new series is expected to enter circulation by 2030.",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Third_series_euro_redesign",
+      "publishedAt": "2026-12-14"
+    },
+    {
+      "id": "2026-12-15-2",
+      "headline": "Transnistria elects Vitali Neagu as its president",
+      "summary": "Moldova's unrecognised breakaway region of Transnistria held a presidential election on 13 December, with the sitting president term-limited and unable to stand. The deputy prime minister, Vitali Neagu, received 141,014 votes, or 72.77% of the vote. Turnout was 50.21%.",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2026_Transnistrian_presidential_election",
+      "publishedAt": "2026-12-14"
+    },
+    {
+      "id": "2026-12-15-3",
+      "headline": "Astronomers model a planet that may hide beyond Neptune",
+      "summary": "Astronomers have described an undiscovered world that could explain the odd orbits of icy bodies beyond Neptune, and nicknamed it Planet X2. Their calculations put it at between 1.5 and 2 times Earth's mass, travelling around the Sun at distances hundreds of times greater than Earth's. The team tested the idea with computer simulations covering 4.5 billion years of the Solar System's evolution.",
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm",
+      "publishedAt": "2026-12-14"
+    }
+  ],
+  "quiz": {
+    "payload": {
+      "questions": [
+        {
+          "lead": "The European Central Bank has been redesigning the euro banknotes since 2021. On 14 December its Governing Council picked the winning entry, Design H by the studio Atelier Goppel-Toperngpong.",
+          "prompt": "Which theme will the new banknotes follow?",
+          "options": [
+            "Rivers and birds",
+            "European culture",
+            "Bridges and doorways",
+            "Mountains and coasts"
+          ],
+          "level": "easy",
+          "storyId": "2026-12-15-1"
+        },
+        {
+          "lead": "Moldova's unrecognised breakaway region of Transnistria held a presidential election on 13 December. The sitting president, Vadim Krasnoselsky, was term-limited and could not seek re-election.",
+          "prompt": "Who won the election?",
+          "options": [
+            "Vitali Neagu",
+            "Vadim Kravchuk",
+            "Stanislav Kasap",
+            "Aleksandr Rozenberg"
+          ],
+          "level": "easy",
+          "storyId": "2026-12-15-2"
+        },
+        {
+          "lead": "The winning banknote design still has to be printed and distributed before anyone can spend it. The bank has named the point by which it expects that to happen.",
+          "prompt": "By which year is the new series expected to enter circulation?",
+          "options": [
+            "2027",
+            "2030",
+            "2035",
+            "2041"
+          ],
+          "level": "easy",
+          "storyId": "2026-12-15-1"
+        },
+        {
+          "lead": "Astronomers have modelled an undiscovered world that could account for the stretched and tilted orbits of icy bodies far beyond Neptune. They have nicknamed it Planet X2.",
+          "prompt": "What does the team estimate the planet's mass to be?",
+          "options": [
+            "About a tenth of Earth's mass",
+            "Between 1.5 and 2 times Earth's mass",
+            "About 20 times Earth's mass",
+            "About 300 times Earth's mass"
+          ],
+          "level": "medium",
+          "storyId": "2026-12-15-3"
+        },
+        {
+          "lead": "Transnistria's electoral commission published the result on 14 December, with Neagu taking 141,014 votes. It gave the turnout figure at the same time.",
+          "prompt": "What was the turnout in the election?",
+          "options": [
+            "30.08%",
+            "50.21%",
+            "67.95%",
+            "81.40%"
+          ],
+          "level": "hard",
+          "storyId": "2026-12-15-2"
+        }
+      ],
+      "wagerQuestion": 4
+    },
+    "reveal": {
+      "answers": [
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "explanations": [
+        "The chosen theme is Rivers and birds. Of all ten proposals, Design H had drawn the most positive feedback in the public surveys, across the euro area and in every age group.",
+        "Vitali Neagu won, with 141,014 votes against 43,174 for his only rival. He had been serving as deputy prime minister of Transnistria.",
+        "The new series is expected to enter circulation by 2030. The European Central Bank has been working on the redesign since 2021.",
+        "The team puts it at between 1.5 and 2 times Earth's mass. They tested the idea with computer simulations covering 4.5 billion years of the Solar System's evolution.",
+        "Turnout was 50.21%, with 193,781 people voting. Neagu took 72.77% of the vote and his only rival 22.28%."
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Third_series_euro_redesign",
+        "excerpt": "Since 2021, the European Central Bank (ECB) has been in the process of redesigning the euro banknotes."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Third_series_euro_redesign",
+        "excerpt": "On 14 December 2026, the Governing Council picked Design H by Atelier Goppel-Toperngpong, from the \"Rivers and birds\" theme. Of all ten proposals it had drawn the most positive feedback in the public surveys, across the euro area and in every age group."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Third_series_euro_redesign",
+        "excerpt": "The new series is expected to enter circulation by 2030."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_14",
+        "excerpt": "In preliminary results from yesterday's election in Moldova's unrecognized separatist region of Transnistria, deputy prime minister Vitali Neagu is elected as President of Transnistria."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2026_Transnistrian_presidential_election",
+        "excerpt": "Presidential elections were held in Moldova's unrecognized breakaway region of Transnistria on 13 December 2026. Incumbent president Vadim Krasnoselsky was term-limited and could not seek re-election."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2026_Transnistrian_presidential_election",
+        "excerpt": "Transnistria's electoral commission announced on 14 December that Neagu received 141,014 votes, winning 72.77% of the vote. Kravchuk took 43,174 votes, receiving 22.28% of the vote."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2026_Transnistrian_presidential_election",
+        "excerpt": "193,781 people voted in the election, which is a turnout of 50.21%."
+      },
+      {
+        "publisher": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm",
+        "excerpt": "His team has nicknamed the hypothetical world 'Planet X2' (PX2). According to their calculations, the planet could have between 1.5 and 2 times Earth's mass and travel around the Sun at distances hundreds of times greater than Earth's."
+      },
+      {
+        "publisher": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm",
+        "excerpt": "To investigate whether an undiscovered planet could be responsible for these peculiar trajectories, the research team ran computer simulations covering 4.5 billion years of the Solar System's evolution."
+      }
+    ]
+  },
+  "seeds": {
+    "word": {
+      "answer": "SERIES",
+      "storyId": "2026-12-15-1",
+      "teaser": "Today's word comes from a story about the euro's next banknotes.",
+      "excerpt": "The new series is expected to enter circulation by 2030."
+    },
+    "letters": {
+      "pangram": "ELECTION",
+      "storyId": "2026-12-15-2",
+      "teaser": "Today's letters come from a story about a vote in Transnistria.",
+      "excerpt": "193,781 people voted in the election, which is a turnout of 50.21%."
+    },
+    "crossword": [
+      {
+        "answer": "EURO",
+        "clue": "The single currency whose notes are being redesigned.",
+        "storyId": "2026-12-15-1",
+        "excerpt": "Since 2021, the European Central Bank (ECB) has been in the process of redesigning the euro banknotes."
+      },
+      {
+        "answer": "VOTES",
+        "clue": "What Neagu received 141,014 of.",
+        "storyId": "2026-12-15-2",
+        "excerpt": "Transnistria's electoral commission announced on 14 December that Neagu received 141,014 votes, winning 72.77% of the vote. Kravchuk took 43,174 votes, receiving 22.28% of the vote."
+      },
+      {
+        "answer": "BELT",
+        "clue": "The Kuiper ___, home to most icy bodies beyond Neptune.",
+        "storyId": "2026-12-15-3",
+        "excerpt": "Most are found within the Kuiper Belt, a broad, disk-shaped region extending from about 38 to 50 times Earth's distance from the Sun."
+      },
+      {
+        "answer": "ORBIT",
+        "clue": "The stretched path that Sedna follows around the Sun.",
+        "storyId": "2026-12-15-3",
+        "excerpt": "Among the most fascinating examples is Sedna, a remote celestial body that follows an exceptionally elongated orbit, carrying it well beyond the realm of the Solar System's known planets."
+      }
+    ]
+  }
+}
