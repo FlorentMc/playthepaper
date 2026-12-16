@@ -1,0 +1,136 @@
+{
+  "id": "quiz-2026-12-16-en-v2",
+  "game": "quiz",
+  "editionDate": "2026-12-16",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "payload": {
+    "questions": [
+      {
+        "lead": "Each year the American dictionary publisher Merriam-Webster names a word of the year, and has done so since 2003. Its choice for 2026 has now been announced.",
+        "prompt": "Which word did Merriam-Webster name its word of the year for 2026?",
+        "options": [
+          "agency",
+          "odyssey",
+          "rebuke",
+          "verity"
+        ],
+        "level": "easy",
+        "storyId": "2026-12-16-1"
+      },
+      {
+        "lead": "Leaders of the Group of Twenty met in Doral, Florida, on 14 and 15 December for the 21st G20 summit. One pair of leaders used the occasion to announce the signing of a US$500 billion trade deal.",
+        "prompt": "Which two countries announced the deal?",
+        "options": [
+          "India and the United States",
+          "Brazil and China",
+          "Japan and Germany",
+          "Canada and Mexico"
+        ],
+        "level": "easy",
+        "storyId": "2026-12-16-3"
+      },
+      {
+        "lead": "The Australian company Lindian Resources has opened a new rare earth mine, with its first exports of monazite concentrate bound for Kazakhstan in January 2027. It is the first mine of its kind in the country.",
+        "prompt": "In which country is the new rare earth mine?",
+        "options": [
+          "Malawi",
+          "Namibia",
+          "Zambia",
+          "Mozambique"
+        ],
+        "level": "easy",
+        "storyId": "2026-12-16-2"
+      },
+      {
+        "lead": "A fossil predator from the ancient floodplains of what is now England and Wales has been identified as the largest known scorpion in Earth's history. It lived long before the first trees appeared on Earth.",
+        "prompt": "How long was the creature?",
+        "options": [
+          "About 10 centimetres",
+          "About half a metre",
+          "About a metre",
+          "About three metres"
+        ],
+        "level": "medium",
+        "storyId": "2026-12-16-4"
+      },
+      {
+        "lead": "The animal's fossils were first studied in the nineteenth century, when researchers took them for an enormous crustacean resembling a woodlouse. Only later was it recognised as a scorpion.",
+        "prompt": "In which year was Praearcturus gigas first scientifically described?",
+        "options": [
+          "1804",
+          "1871",
+          "1912",
+          "1958"
+        ],
+        "level": "hard",
+        "storyId": "2026-12-16-4"
+      }
+    ],
+    "wagerQuestion": 4
+  },
+  "reveal": {
+    "answers": [
+      0,
+      0,
+      0,
+      2,
+      1
+    ],
+    "explanations": [
+      "The word is agency. Merriam-Webster has published an annual list of ten words of the year since 2003.",
+      "India and the United States announced it. The deal is worth US$500 billion and was announced during the G20 summit in Doral, Florida.",
+      "The mine is in Malawi, in Balaka District. It is called Kangankunde and holds a reserve of 2.53 million tons at a grade of 4.24% rare earth elements.",
+      "It measured around a metre, or 3.3 feet. Researchers at the University of Manchester and the Natural History Museum in London identified it as the largest known scorpion in Earth's history.",
+      "It was first described in 1871. At that time it was not recognised as a scorpion but as an enormous crustacean resembling a woodlouse."
+    ]
+  },
+  "sources": [
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_14",
+      "excerpt": "Merriam-Webster declares the word \"agency\" their word of the year for 2026."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lists_of_Merriam-Webster%27s_Words_of_the_Year",
+      "excerpt": "Since 2003, the American dictionary-publishing company Merriam-Webster annually publishes words of the year lists. These feature ten words from the English language."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_14",
+      "excerpt": "Australian company Lindian Resources opens the first rare earth mine in Malawi, the Kangankunde mine in Balaka District, with initial exports of monazite concentrate to Kazakhstan scheduled for January 2027."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mining_industry_of_Malawi",
+      "excerpt": "The Kangankunde mine in the southwest of Balaka has a reserve of 2.53 million tons of 4.24% grade of rare earth elements."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_14",
+      "excerpt": "Indian prime minister Narendra Modi and United States president Donald Trump announce the signing of a US$500 billion trade deal between India and the U.S. during the G20 summit in Doral, Florida."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2026_G20_Miami_summit",
+      "excerpt": "The 2026 G20 Miami summit was the 21st leaders' summit of the Group of Twenty (G20), held on 14 and 15 December 2026 at Trump National Doral Miami in Doral, Florida, United States."
+    },
+    {
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
+      "excerpt": "Long before the first trees appeared on Earth, an enormous scorpion inhabited the ancient floodplains of what is now England and Wales."
+    },
+    {
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
+      "excerpt": "Measuring around a meter (3.3 feet) in length, the creature has been identified as the largest known scorpion in Earth's history by researchers at the University of Manchester and the Natural History Museum in London."
+    },
+    {
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
+      "excerpt": "When Praearcturus gigas was first scientifically described in 1871, it was not recognized as a scorpion. Instead, researchers believed it was an enormous crustacean resembling a woodlouse."
+    }
+  ]
+}

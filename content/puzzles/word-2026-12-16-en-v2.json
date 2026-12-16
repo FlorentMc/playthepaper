@@ -1,0 +1,21 @@
+{
+  "id": "word-2026-12-16-en-v2",
+  "game": "word",
+  "editionDate": "2026-12-16",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "dictionaryVersion": "enable1-2026-09",
+  "payload": {
+    "length": 6,
+    "firstLetter": "S",
+    "maxGuesses": 6,
+    "teaser": "Today's word comes from a story about a meeting of world leaders in Florida."
+  },
+  "reveal": {
+    "answer": "SUMMIT",
+    "storyId": "2026-12-16-3",
+    "excerpt": "The 2026 G20 Miami summit was the 21st leaders' summit of the Group of Twenty (G20), held on 14 and 15 December 2026 at Trump National Doral Miami in Doral, Florida, United States."
+  },
+  "storyId": "2026-12-16-3"
+}
