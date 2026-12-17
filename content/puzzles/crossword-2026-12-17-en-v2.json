@@ -1,0 +1,120 @@
+{
+  "id": "crossword-2026-12-17-en-v2",
+  "game": "crossword",
+  "editionDate": "2026-12-17",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "dictionaryVersion": "enable1-2026-09",
+  "payload": {
+    "size": 5,
+    "grid": [
+      "##...",
+      "#....",
+      ".....",
+      "....#",
+      "...##"
+    ],
+    "clues": {
+      "across": [
+        {
+          "number": 1,
+          "row": 0,
+          "col": 2,
+          "length": 3,
+          "clue": "Pub pint"
+        },
+        {
+          "number": 4,
+          "row": 1,
+          "col": 1,
+          "length": 4,
+          "clue": "What the anglerfish drew into its mouth by suction.",
+          "storyId": "2026-12-17-3"
+        },
+        {
+          "number": 5,
+          "row": 2,
+          "col": 0,
+          "length": 5,
+          "clue": "Green or black fruit in a martini"
+        },
+        {
+          "number": 6,
+          "row": 3,
+          "col": 0,
+          "length": 4,
+          "clue": "Optimistic"
+        },
+        {
+          "number": 7,
+          "row": 4,
+          "col": 0,
+          "length": 3,
+          "clue": "Farewell"
+        }
+      ],
+      "down": [
+        {
+          "number": 1,
+          "row": 0,
+          "col": 2,
+          "length": 5,
+          "clue": "Get up"
+        },
+        {
+          "number": 2,
+          "row": 0,
+          "col": 3,
+          "length": 4,
+          "clue": "Charge to be paid by every British home from 2028.",
+          "storyId": "2026-12-17-1"
+        },
+        {
+          "number": 3,
+          "row": 0,
+          "col": 4,
+          "length": 3,
+          "clue": "Needle's hole"
+        },
+        {
+          "number": 4,
+          "row": 1,
+          "col": 1,
+          "length": 4,
+          "clue": "Cunning move"
+        },
+        {
+          "number": 5,
+          "row": 2,
+          "col": 0,
+          "length": 3,
+          "clue": "Sphere"
+        }
+      ]
+    },
+    "teaser": "Two of today's clues come from the news."
+  },
+  "reveal": {
+    "solution": [
+      "##ALE",
+      "#PREY",
+      "OLIVE",
+      "ROSY#",
+      "BYE##"
+    ],
+    "seeded": [
+      {
+        "label": "2 Down",
+        "storyId": "2026-12-17-1",
+        "excerpt": "The British government announces that the £180 television licence fee will be replaced with a universal £150 levy on all households, whether they own a television or not."
+      },
+      {
+        "label": "4 Across",
+        "storyId": "2026-12-17-3",
+        "excerpt": "For the first time, scientists have captured footage of a deep-sea anglerfish eating, confirming that the creatures use suction to draw prey into their mouths and clench their teeth into an inescapable cage."
+      }
+    ]
+  },
+  "storyId": "2026-12-17-1"
+}

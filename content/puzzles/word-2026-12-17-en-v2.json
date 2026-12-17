@@ -1,0 +1,21 @@
+{
+  "id": "word-2026-12-17-en-v2",
+  "game": "word",
+  "editionDate": "2026-12-17",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "dictionaryVersion": "enable1-2026-09",
+  "payload": {
+    "length": 6,
+    "firstLetter": "F",
+    "maxGuesses": 6,
+    "teaser": "Today's word comes from a story about a fish filmed feeding in the deep sea."
+  },
+  "reveal": {
+    "answer": "FEMALE",
+    "storyId": "2026-12-17-3",
+    "excerpt": "Female humpback anglerfish, for example, can grow up to 7 inches long, while males top out at a little more than 1 inch long."
+  },
+  "storyId": "2026-12-17-3"
+}

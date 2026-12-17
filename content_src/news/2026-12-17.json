@@ -1,0 +1,159 @@
+{
+  "slug": "2026-12-17",
+  "label": "Today",
+  "stories": [
+    {
+      "id": "2026-12-17-1",
+      "headline": "Britain replaces the television licence with a fee for every home",
+      "summary": "The British government has announced that the £180 television licence fee will be replaced by a single £150 levy on all households. Homes will pay it whether they own a television or not. The culture secretary, Lisa Nandy, says the new fee will be called the National Media Licence and will be brought in from 2028.",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16",
+      "publishedAt": "2026-12-16"
+    },
+    {
+      "id": "2026-12-17-2",
+      "headline": "Dominica returns Roosevelt Skerrit for a seventh term",
+      "summary": "Voters on the Caribbean island of Dominica elected 21 members of the House of Assembly on 16 December. The incumbent prime minister, Roosevelt Skerrit, won a seventh term in office following a sixth consecutive Labour victory. Members are chosen in single-member constituencies under first-past-the-post voting.",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2026_Dominican_general_election",
+      "publishedAt": "2026-12-16"
+    },
+    {
+      "id": "2026-12-17-3",
+      "headline": "First footage shows a deep-sea anglerfish feeding",
+      "summary": "Scientists have captured footage of a deep-sea anglerfish eating for the first time. The fish, a female humpback anglerfish also known as the black seadevil, came up in a net off the coast of Namibia in 2021, roughly 1,640 feet below the surface. The film shows it drawing prey in by suction and clenching its teeth into an inescapable cage.",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/watch-a-black-seadevil-slurp-prey-into-its-toothy-mouth-in-the-first-known-footage-of-a-deep-sea-anglerfish-feeding-180990060/",
+      "publishedAt": "2026-12-16"
+    }
+  ],
+  "quiz": {
+    "payload": {
+      "questions": [
+        {
+          "lead": "The British government has set out a new way of paying for public broadcasting. From 2028 every household will pay the same amount, whether or not it owns a television.",
+          "prompt": "How much will the new household fee be?",
+          "options": ["£100", "£120", "£150", "£180"],
+          "level": "easy",
+          "storyId": "2026-12-17-1"
+        },
+        {
+          "lead": "The same announcement gave the charge a new name, meant to reflect that it no longer covers television alone.",
+          "prompt": "What will the new fee be called?",
+          "options": ["National Media Licence", "National Broadcast Levy", "Universal Media Charge", "British Viewing Licence"],
+          "level": "easy",
+          "storyId": "2026-12-17-1"
+        },
+        {
+          "lead": "Voters on the Caribbean island of Dominica chose a new House of Assembly on 16 December, and the governing Labour party won again.",
+          "prompt": "Which term in office did Roosevelt Skerrit win?",
+          "options": ["His third", "His fifth", "His seventh", "His ninth"],
+          "level": "easy",
+          "storyId": "2026-12-17-2"
+        },
+        {
+          "lead": "A research team netted a live deep-sea anglerfish during an expedition in 2021 and later filmed it feeding.",
+          "prompt": "Off which country's coast was the fish caught?",
+          "options": ["Kenya", "Morocco", "Namibia", "Senegal"],
+          "level": "medium",
+          "storyId": "2026-12-17-3"
+        },
+        {
+          "lead": "The net that brought up the anglerfish off Namibia was working in deep water, and the team recorded how far down it had been.",
+          "prompt": "About how far below the surface was the fish caught?",
+          "options": ["164 feet", "520 feet", "1,640 feet", "5,200 feet"],
+          "level": "hard",
+          "storyId": "2026-12-17-3"
+        }
+      ],
+      "wagerQuestion": 4
+    },
+    "reveal": {
+      "answers": [2, 0, 2, 2, 2],
+      "explanations": [
+        "The new fee is £150, replacing the £180 television licence. Every household will pay it, whether or not it owns a television.",
+        "It will be known as the National Media Licence. The culture secretary, Lisa Nandy, says it will be brought in from 2028.",
+        "Roosevelt Skerrit won a seventh term in office. His Labour party has now taken six victories in a row.",
+        "The fish was netted off the coast of Namibia in 2021. It was a female humpback anglerfish, also known as the black seadevil.",
+        "It came up from roughly 1,640 feet below the surface. Females of the species can grow up to 7 inches long, while males stop at a little more than 1 inch."
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16",
+        "excerpt": "The British government announces that the £180 television licence fee will be replaced with a universal £150 levy on all households, whether they own a television or not."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16",
+        "excerpt": "The new fee, to be brought in from 2028, will be known as the \"National Media Licence\", according to culture secretary Lisa Nandy."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16",
+        "excerpt": "Dominicans vote to elect 21 members of the House of Assembly. Incumbent prime minister Roosevelt Skerrit wins a seventh term in office following a sixth consecutive Labour victory."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2026_Dominican_general_election",
+        "excerpt": "The 21 elected members of the House of Assembly are elected in single-member constituencies under first-past-the-post voting."
+      },
+      {
+        "publisher": "Smithsonian Magazine",
+        "url": "https://www.smithsonianmag.com/smart-news/watch-a-black-seadevil-slurp-prey-into-its-toothy-mouth-in-the-first-known-footage-of-a-deep-sea-anglerfish-feeding-180990060/",
+        "excerpt": "For the first time, scientists have captured footage of a deep-sea anglerfish eating, confirming that the creatures use suction to draw prey into their mouths and clench their teeth into an inescapable cage."
+      },
+      {
+        "publisher": "Smithsonian Magazine",
+        "url": "https://www.smithsonianmag.com/smart-news/watch-a-black-seadevil-slurp-prey-into-its-toothy-mouth-in-the-first-known-footage-of-a-deep-sea-anglerfish-feeding-180990060/",
+        "excerpt": "In 2021, scientists were conducting a research expedition off the coast of Namibia when their net captured a live, female humpback anglerfish (Melanocetus johnsonii), also known as the black seadevil, roughly 1,640 feet below the surface."
+      },
+      {
+        "publisher": "Smithsonian Magazine",
+        "url": "https://www.smithsonianmag.com/smart-news/watch-a-black-seadevil-slurp-prey-into-its-toothy-mouth-in-the-first-known-footage-of-a-deep-sea-anglerfish-feeding-180990060/",
+        "excerpt": "Female humpback anglerfish, for example, can grow up to 7 inches long, while males top out at a little more than 1 inch long."
+      }
+    ]
+  },
+  "seeds": {
+    "word": {
+      "answer": "FEMALE",
+      "storyId": "2026-12-17-3",
+      "teaser": "Today's word comes from a story about a fish filmed feeding in the deep sea.",
+      "excerpt": "Female humpback anglerfish, for example, can grow up to 7 inches long, while males top out at a little more than 1 inch long."
+    },
+    "letters": {
+      "pangram": "HOUSEHOLDS",
+      "storyId": "2026-12-17-1",
+      "teaser": "Today's letters come from a story about a new broadcasting fee in Britain.",
+      "excerpt": "The British government announces that the £180 television licence fee will be replaced with a universal £150 levy on all households, whether they own a television or not."
+    },
+    "crossword": [
+      {
+        "answer": "LEVY",
+        "clue": "Charge to be paid by every British home from 2028.",
+        "storyId": "2026-12-17-1",
+        "excerpt": "The British government announces that the £180 television licence fee will be replaced with a universal £150 levy on all households, whether they own a television or not."
+      },
+      {
+        "answer": "VOTE",
+        "clue": "What Dominicans cast to fill the House of Assembly.",
+        "storyId": "2026-12-17-2",
+        "excerpt": "Dominicans vote to elect 21 members of the House of Assembly. Incumbent prime minister Roosevelt Skerrit wins a seventh term in office following a sixth consecutive Labour victory."
+      },
+      {
+        "answer": "PREY",
+        "clue": "What the anglerfish drew into its mouth by suction.",
+        "storyId": "2026-12-17-3",
+        "excerpt": "For the first time, scientists have captured footage of a deep-sea anglerfish eating, confirming that the creatures use suction to draw prey into their mouths and clench their teeth into an inescapable cage."
+      },
+      {
+        "answer": "TEETH",
+        "clue": "What the fish clenched into a cage around its catch.",
+        "storyId": "2026-12-17-3",
+        "excerpt": "For the first time, scientists have captured footage of a deep-sea anglerfish eating, confirming that the creatures use suction to draw prey into their mouths and clench their teeth into an inescapable cage."
+      }
+    ]
+  }
+}
