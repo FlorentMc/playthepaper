@@ -1,0 +1,21 @@
+{
+  "id": "word-2026-12-18-en-v2",
+  "game": "word",
+  "editionDate": "2026-12-18",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "dictionaryVersion": "enable1-2026-09",
+  "payload": {
+    "length": 6,
+    "firstLetter": "M",
+    "maxGuesses": 6,
+    "teaser": "Today's word comes from a story about a new animal found in the mountains of Colorado."
+  },
+  "reveal": {
+    "answer": "MAMMAL",
+    "storyId": "2026-12-18-4",
+    "excerpt": "A small, lightweight shrew living in the mountains of Colorado is America’s first brand-new land mammal species in more than eight decades."
+  },
+  "storyId": "2026-12-18-4"
+}

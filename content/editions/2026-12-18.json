@@ -1,57 +1,69 @@
 {
   "date": "2026-12-18",
-  "kind": "evergreen",
-  "label": "Evergreen · Discovery",
-  "version": 1,
+  "kind": "news",
+  "label": "Today",
+  "version": 2,
   "puzzles": [
-    "word-2026-12-18-en-v1",
+    "word-2026-12-18-en-v2",
     "sudoku-2026-12-18-en-easy-v1",
     "sudoku-2026-12-18-en-medium-v1",
     "sudoku-2026-12-18-en-hard-v1",
-    "letters-2026-12-18-en-v1",
-    "crossword-2026-12-18-en-v1",
-    "quiz-2026-12-18-en-v1"
+    "letters-2026-12-18-en-v2",
+    "crossword-2026-12-18-en-v2",
+    "quiz-2026-12-18-en-v2"
   ],
   "stories": [
     {
-      "id": "discovery-1-penicillin",
-      "headline": "A contaminated plate, a holiday, and the first antibiotic",
-      "summary": "On 3 September 1928, Alexander Fleming returned to his laboratory from a holiday with his family in Suffolk and noticed that one of the culture plates he had left on a bench was contaminated with a fungus, and that the staphylococci around it had been destroyed. He shared the 1945 Nobel Prize in Physiology or Medicine with Howard Florey and Ernst Chain for the discovery of penicillin.",
+      "id": "2026-12-18-1",
+      "headline": "Paris Saint-Germain keep their world club title in Qatar",
+      "summary": "Paris Saint-Germain beat the South African club Mamelodi Sundowns 2–0 in the FIFA Intercontinental Cup final at the Ahmad bin Ali Stadium in Al Rayyan, Qatar. The tournament brings together the club champions of the six continental confederations. It was a second consecutive title for the French club.",
       "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Alexander_Fleming",
-      "publishedAt": "evergreen"
+      "url": "https://en.wikipedia.org/wiki/2026_FIFA_Intercontinental_Cup_final",
+      "publishedAt": "2026-12-16"
     },
     {
-      "id": "discovery-1-deep",
-      "headline": "The deepest point in the ocean, measured to the metre",
-      "summary": "The Challenger Deep is the deepest known point of the seabed, lying in the western Pacific at the southern end of the Mariana Trench. A 2021 study put its depth at 10,935 metres, give or take about six metres. The first descent by any vehicle was made by the United States Navy's bathyscaphe Trieste in January 1960.",
+      "id": "2026-12-18-2",
+      "headline": "Asiana Airlines takes its final flight and joins Korean Air",
+      "summary": "Asiana Airlines has merged with Korean Air after taking its final flight. The South Korean carrier flew from 1988 to 2026 and was headquartered in Seoul. It operated 90 international passenger routes, 14 domestic passenger routes and 27 cargo routes across Asia, Europe and North America.",
       "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Challenger_Deep",
-      "publishedAt": "evergreen"
+      "url": "https://en.wikipedia.org/wiki/Asiana_Airlines",
+      "publishedAt": "2026-12-17"
     },
     {
-      "id": "discovery-1-valley",
-      "headline": "The valley where the pharaohs were laid to rest",
-      "summary": "The Valley of the Kings is a wadi on the west bank of the Nile, opposite Thebes, the modern-day Luxor. For nearly 500 years rock-cut tombs were excavated there for the pharaohs and powerful nobles of Egypt's New Kingdom, and it is now known to contain 65 tombs and chambers. Howard Carter discovered the tomb of Tutankhamun there on 4 November 1922.",
+      "id": "2026-12-18-3",
+      "headline": "Gibraltar appoints its first woman chief minister",
+      "summary": "Gemma Arias-Vasquez was formally appointed Chief Minister of Gibraltar on 17 December, in a ceremony officiated by the Governor of Gibraltar, Ben Bathurst. She is the first woman to hold the post and the first to lead the Gibraltar Socialist Labour Party. In June 2024 she became the first Gibraltarian woman to address the United Nations.",
       "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Valley_of_the_Kings",
-      "publishedAt": "evergreen"
+      "url": "https://en.wikipedia.org/wiki/Gemma_Arias-Vasquez",
+      "publishedAt": "2026-12-17"
+    },
+    {
+      "id": "2026-12-18-4",
+      "headline": "A shrew in Colorado is America's first new mammal in decades",
+      "summary": "A small shrew living in the mountains of Colorado has been described as a new species. It is America's first brand-new land mammal species in more than eight decades; the last was a type of pocket mouse found in 1938. Researchers named it miipuvuchi, the Ute word for tiny, after consulting the Southern Ute Cultural Preservation Department.",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/a-teensy-furry-shrew-that-weighs-less-than-a-dime-is-the-united-states-first-brand-new-land-mammal-species-in-88-years-180990064/",
+      "publishedAt": "2026-12-17"
     }
   ],
   "seeds": {
-    "discovery-1-penicillin": [
+    "2026-12-18-1": [
       "quiz:1",
+      "letters"
+    ],
+    "2026-12-18-2": [
       "quiz:2",
-      "letters",
       "crossword:1 Down"
     ],
-    "discovery-1-deep": [
-      "quiz:3",
-      "quiz:4",
-      "word"
+    "2026-12-18-3": [
+      "quiz:3"
     ],
-    "discovery-1-valley": [
-      "quiz:5"
+    "2026-12-18-4": [
+      "quiz:4",
+      "quiz:5",
+      "word",
+      "crossword:5 Across"
     ]
-  }
+  },
+  "publishedAt": "2026-12-18T02:22:39.786310Z"
 }

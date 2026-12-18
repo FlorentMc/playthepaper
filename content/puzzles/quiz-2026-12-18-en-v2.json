@@ -1,0 +1,151 @@
+{
+  "id": "quiz-2026-12-18-en-v2",
+  "game": "quiz",
+  "editionDate": "2026-12-18",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "payload": {
+    "questions": [
+      {
+        "lead": "The club champions of the six continental confederations met in Qatar for the FIFA Intercontinental Cup. The final was played at the Ahmad bin Ali Stadium in Al Rayyan.",
+        "prompt": "Which club won the final?",
+        "options": [
+          "Al Ahly",
+          "Flamengo",
+          "Mamelodi Sundowns",
+          "Paris Saint-Germain"
+        ],
+        "level": "easy",
+        "storyId": "2026-12-18-1"
+      },
+      {
+        "lead": "A South Korean carrier that had flown since 1988 took its final flight this week. Its name now disappears in a merger with a larger airline.",
+        "prompt": "Which airline did Asiana Airlines merge with?",
+        "options": [
+          "China Airlines",
+          "Japan Airlines",
+          "Korean Air",
+          "Singapore Airlines"
+        ],
+        "level": "easy",
+        "storyId": "2026-12-18-2"
+      },
+      {
+        "lead": "A new chief minister was sworn in this week, the first woman to hold the office there. The ceremony was officiated by the governor, Ben Bathurst.",
+        "prompt": "Which territory does she now lead?",
+        "options": [
+          "Gibraltar",
+          "Guernsey",
+          "Isle of Man",
+          "Jersey"
+        ],
+        "level": "easy",
+        "storyId": "2026-12-18-3"
+      },
+      {
+        "lead": "Scientists have described a new species of shrew living in the mountains of Colorado. They chose its name after consulting the Southern Ute Cultural Preservation Department.",
+        "prompt": "What does the Ute word miipuvuchi mean?",
+        "options": [
+          "Grey",
+          "Hidden",
+          "Swift",
+          "Tiny"
+        ],
+        "level": "medium",
+        "storyId": "2026-12-18-4"
+      },
+      {
+        "lead": "The miipuvuchi shrew is the first brand-new land mammal species to be described in the United States for many decades. The one before it was a type of pocket mouse.",
+        "prompt": "In which year was that pocket mouse found?",
+        "options": [
+          "1908",
+          "1938",
+          "1968",
+          "1998"
+        ],
+        "level": "hard",
+        "storyId": "2026-12-18-4"
+      }
+    ],
+    "wagerQuestion": 4
+  },
+  "reveal": {
+    "answers": [
+      3,
+      2,
+      0,
+      3,
+      1
+    ],
+    "explanations": [
+      "Paris Saint-Germain won the final 2–0. It was their second Intercontinental Cup in a row, and they came to the tournament as winners of the 2025–26 UEFA Champions League.",
+      "Asiana Airlines was merged into Korean Air on 17 December 2026. It had flown since 1988 and operated 90 international passenger routes, 14 domestic passenger routes and 27 cargo routes.",
+      "Gemma Arias-Vasquez became Chief Minister of Gibraltar on 17 December. She is the first woman to hold that post and the first to lead the Gibraltar Socialist Labour Party.",
+      "Miipuvuchi is the Ute word for tiny. It was recommended by the Southern Ute Cultural Preservation Department as the name for the new species.",
+      "The pocket mouse was found in 1938. The shrew is the first brand-new land mammal species described in America in more than eight decades."
+    ]
+  },
+  "sources": [
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2026_FIFA_Intercontinental_Cup_final",
+      "excerpt": "The 2026 FIFA Intercontinental Cup final was the deciding match of the 2026 FIFA Intercontinental Cup, an international club football tournament featuring the club champions from each of the six continental confederations."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2026_FIFA_Intercontinental_Cup_final",
+      "excerpt": "Paris Saint-Germain won the match 2–0 for their second club world championship title."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16",
+      "excerpt": "In association football, French club Paris Saint-Germain win their second consecutive FIFA Intercontinental Cup after defeating South African club Mamelodi Sundowns 2–0 in the final at the Ahmad bin Ali Stadium in Al Rayyan, Qatar."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Asiana_Airlines",
+      "excerpt": "Asiana Airlines Inc. was a South Korean airline from 1988 to 2026, headquartered in Seoul. It was merged into Korean Air on 17 December 2026."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Asiana_Airlines",
+      "excerpt": "The airline operated 90 international passenger routes, 14 domestic passenger routes and 27 cargo routes throughout Asia, Europe, and North America."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17",
+      "excerpt": "South Korean airline Asiana Airlines merges with Korean Air after taking its final flight."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Gemma_Arias-Vasquez",
+      "excerpt": "Gemma Arias-Vasquez is a Gibraltarian politician who has served as Chief Minister of Gibraltar and Leader of the Gibraltar Socialist Labour Party (GSLP) since December 2026. She is the first woman to hold both of these positions."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Gemma_Arias-Vasquez",
+      "excerpt": "Arias-Vasquez was formally appointed Chief Minister on 17 December, in a ceremony officiated by the Governor of Gibraltar, Ben Bathurst."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Gemma_Arias-Vasquez",
+      "excerpt": "In June 2024, Arias-Vasquez became the first Gibraltarian woman to address the United Nations, speaking before the Special Committee on Decolonization."
+    },
+    {
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/a-teensy-furry-shrew-that-weighs-less-than-a-dime-is-the-united-states-first-brand-new-land-mammal-species-in-88-years-180990064/",
+      "excerpt": "A small, lightweight shrew living in the mountains of Colorado is America’s first brand-new land mammal species in more than eight decades."
+    },
+    {
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/a-teensy-furry-shrew-that-weighs-less-than-a-dime-is-the-united-states-first-brand-new-land-mammal-species-in-88-years-180990064/",
+      "excerpt": "When it came time to name the new species, McCain consulted with Izabella Cloud and Stacey Oberly of the Southern Ute Cultural Preservation Department. They recommended miipuvuchi, the Ute word for “tiny.”"
+    },
+    {
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/a-teensy-furry-shrew-that-weighs-less-than-a-dime-is-the-united-states-first-brand-new-land-mammal-species-in-88-years-180990064/",
+      "excerpt": "The last brand-new land mammal species to be discovered in the United States was a type of pocket mouse (Perognathus collis), which was found in 1938."
+    }
+  ]
+}

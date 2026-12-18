@@ -1,0 +1,62 @@
+{
+  "id": "letters-2026-12-18-en-v2",
+  "game": "letters",
+  "editionDate": "2026-12-18",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "dictionaryVersion": "enable1-en50k-2026-09",
+  "payload": {
+    "center": "D",
+    "outer": "AIMSTU",
+    "minLength": 4,
+    "teaser": "Today's letters come from a story about a club football final in Qatar."
+  },
+  "reveal": {
+    "answers": [
+      "ADDS",
+      "ADMIT",
+      "ADMITS",
+      "AIDS",
+      "AMID",
+      "AMIDST",
+      "AUDIT",
+      "DADA",
+      "DADS",
+      "DAIS",
+      "DAMS",
+      "DATA",
+      "DIDST",
+      "DISMISS",
+      "DISS",
+      "DUDS",
+      "DUMA",
+      "DUMAS",
+      "DUST",
+      "MADAM",
+      "MADS",
+      "MAID",
+      "MAIDS",
+      "MAUD",
+      "MIDST",
+      "SADISM",
+      "SADIST",
+      "SADISTS",
+      "SAID",
+      "STADIUM",
+      "STADIUMS",
+      "STUD",
+      "STUDS",
+      "SUDS",
+      "TIMID"
+    ],
+    "pangrams": [
+      "STADIUM",
+      "STADIUMS"
+    ],
+    "maxScore": 130,
+    "storyId": "2026-12-18-1",
+    "excerpt": "In association football, French club Paris Saint-Germain win their second consecutive FIFA Intercontinental Cup after defeating South African club Mamelodi Sundowns 2–0 in the final at the Ahmad bin Ali Stadium in Al Rayyan, Qatar."
+  },
+  "storyId": "2026-12-18-1"
+}
