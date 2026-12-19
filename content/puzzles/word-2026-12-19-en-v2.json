@@ -1,0 +1,21 @@
+{
+  "id": "word-2026-12-19-en-v2",
+  "game": "word",
+  "editionDate": "2026-12-19",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "dictionaryVersion": "enable1-2026-09",
+  "payload": {
+    "length": 6,
+    "firstLetter": "O",
+    "maxGuesses": 6,
+    "teaser": "Today's word comes from a story about an animal that breathes partly through its skin."
+  },
+  "reveal": {
+    "answer": "OXYGEN",
+    "storyId": "2026-12-19-3",
+    "excerpt": "Additionally, these alien-looking rodents can survive up to 18 minutes without oxygen, and they actually seem to prefer environments low in the vital gas."
+  },
+  "storyId": "2026-12-19-3"
+}

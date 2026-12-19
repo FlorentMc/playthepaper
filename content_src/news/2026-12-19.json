@@ -1,0 +1,153 @@
+{
+  "slug": "2026-12-19",
+  "label": "Today",
+  "stories": [
+    {
+      "id": "2026-12-19-1",
+      "headline": "A new owner saves Poundland's 600 stores and 10,500 jobs",
+      "summary": "Poundland filed a notice of intention to appoint administrators on 29 October 2026, putting 12,000 jobs at risk. On 17 December the discount chain was bought by Salim Patel, a Blackburn-based businessman who co-founded the Adhan property group. The deal covers all 600 UK and Ireland stores and saved 10,500 jobs.",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Poundland",
+      "publishedAt": "2026-12-17"
+    },
+    {
+      "id": "2026-12-19-2",
+      "headline": "Nigeria loses power across the country after its grid fails",
+      "summary": "Nigeria had a major widespread power outage across the country. It followed the failure of the national power grid.",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17",
+      "publishedAt": "2026-12-17"
+    },
+    {
+      "id": "2026-12-19-3",
+      "headline": "Naked mole-rats breathe partly through their skin",
+      "summary": "Naked mole-rats take in some of their oxygen through their skin, a trick usually seen only in cold-blooded animals such as fish, amphibians and reptiles. In ordinary air, newborns exchanged an average of 6.5 percent of their oxygen that way. Adults did far less, and the rodents can survive up to 18 minutes without oxygen.",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/naked-mole-rats-just-got-weirder-the-wrinkly-hairless-critters-can-breathe-partly-through-their-skin-throughout-their-lives-180990075/",
+      "publishedAt": "2026-12-18"
+    }
+  ],
+  "quiz": {
+    "payload": {
+      "questions": [
+        {
+          "lead": "A British discount chain filed a notice of intention to appoint administrators in October, putting 12,000 jobs at risk. A buyer was finally found on 17 December.",
+          "prompt": "Which chain was bought that day?",
+          "options": ["B&M", "Poundland", "The Range", "Wilko"],
+          "level": "easy",
+          "storyId": "2026-12-19-1"
+        },
+        {
+          "lead": "Salim Patel, co-founder of the Adhan property group, bought Poundland on 17 December. The deal covered the chain's stores in the UK and Ireland, its distribution centres and its head office.",
+          "prompt": "How many jobs did the deal save?",
+          "options": ["1,500", "10,500", "35,000", "100,000"],
+          "level": "easy",
+          "storyId": "2026-12-19-1"
+        },
+        {
+          "lead": "A national power grid failed this week, and a major widespread power outage followed across the whole country.",
+          "prompt": "In which country did this happen?",
+          "options": ["Egypt", "Ghana", "Kenya", "Nigeria"],
+          "level": "easy",
+          "storyId": "2026-12-19-2"
+        },
+        {
+          "lead": "New research suggests naked mole-rats take in some oxygen through their skin, a feat usually seen only in cold-blooded animals. They also seem to prefer environments low in the vital gas.",
+          "prompt": "How long can they survive without oxygen?",
+          "options": ["Up to 4 minutes", "Up to 18 minutes", "Up to 90 minutes", "Up to 8 hours"],
+          "level": "medium",
+          "storyId": "2026-12-19-3"
+        },
+        {
+          "lead": "Researchers measured how much gas naked mole-rats exchange through the skin at different ages. In ordinary air, which contains 21 percent oxygen, newborns did much more of this than adults.",
+          "prompt": "What share of their oxygen did newborns take in through the skin?",
+          "options": ["0.7 percent", "2.7 percent", "6.5 percent", "19 percent"],
+          "level": "hard",
+          "storyId": "2026-12-19-3"
+        }
+      ],
+      "wagerQuestion": 4
+    },
+    "reveal": {
+      "answers": [1, 1, 3, 1, 2],
+      "explanations": [
+        "Poundland was bought on 17 December 2026 by Salim Patel, a Blackburn-based businessman. He co-founded the Adhan property group, which is the landlord of some Poundland stores.",
+        "The deal saved 10,500 jobs. It included all 600 of the chain's UK and Ireland stores, its distribution centres and its head office.",
+        "Nigeria had the outage, across the whole country. It followed the failure of its national power grid.",
+        "Naked mole-rats can survive up to 18 minutes without oxygen. They also seem to prefer environments low in the vital gas.",
+        "Newborns exchanged an average of 6.5 percent of their oxygen through their skin. They passed 9.5 percent of their carbon dioxide out the same way."
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Poundland",
+        "excerpt": "On 29 October 2026, after more than a year under Gordon Brothers' ownership, Poundland filed a notice of intention to appoint administrators, putting 12,000 jobs at risk."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Poundland",
+        "excerpt": "On 17 December 2026, Poundland was bought by Blackburn-based businessman Salim Patel, co-founder of the Adhan property group (landlord of some Poundland stores)."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Poundland",
+        "excerpt": "The deal included all 600 of the chain's UK and Ireland stores (and the Dealz chain), its distribution centres and head office, and saved 10,500 jobs."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17",
+        "excerpt": "Nigeria experiences a major widespread power outage across the country following the failure of its national power grid."
+      },
+      {
+        "publisher": "Smithsonian Magazine",
+        "url": "https://www.smithsonianmag.com/smart-news/naked-mole-rats-just-got-weirder-the-wrinkly-hairless-critters-can-breathe-partly-through-their-skin-throughout-their-lives-180990075/",
+        "excerpt": "Naked mole-rats seem to breathe partly through their skin, a feat typically only seen in cold-blooded creatures like fish, amphibians and reptiles."
+      },
+      {
+        "publisher": "Smithsonian Magazine",
+        "url": "https://www.smithsonianmag.com/smart-news/naked-mole-rats-just-got-weirder-the-wrinkly-hairless-critters-can-breathe-partly-through-their-skin-throughout-their-lives-180990075/",
+        "excerpt": "Additionally, these alien-looking rodents can survive up to 18 minutes without oxygen, and they actually seem to prefer environments low in the vital gas."
+      },
+      {
+        "publisher": "Smithsonian Magazine",
+        "url": "https://www.smithsonianmag.com/smart-news/naked-mole-rats-just-got-weirder-the-wrinkly-hairless-critters-can-breathe-partly-through-their-skin-throughout-their-lives-180990075/",
+        "excerpt": "Under typical atmospheric conditions, in which air contains 21 percent oxygen and 0.03 percent carbon dioxide, newborns exchanged an average of 6.5 percent of their oxygen and 9.5 percent of their carbon dioxide through their skin."
+      }
+    ]
+  },
+  "seeds": {
+    "word": {
+      "answer": "OXYGEN",
+      "storyId": "2026-12-19-3",
+      "teaser": "Today's word comes from a story about an animal that breathes partly through its skin.",
+      "excerpt": "Additionally, these alien-looking rodents can survive up to 18 minutes without oxygen, and they actually seem to prefer environments low in the vital gas."
+    },
+    "letters": {
+      "pangram": "INCLUDED",
+      "storyId": "2026-12-19-1",
+      "teaser": "Today's letters come from a story about a discount chain that found a new owner.",
+      "excerpt": "The deal included all 600 of the chain's UK and Ireland stores (and the Dealz chain), its distribution centres and head office, and saved 10,500 jobs."
+    },
+    "crossword": [
+      {
+        "answer": "SAVED",
+        "clue": "Kept from being lost, as 10,500 jobs were.",
+        "storyId": "2026-12-19-1",
+        "excerpt": "The deal included all 600 of the chain's UK and Ireland stores (and the Dealz chain), its distribution centres and head office, and saved 10,500 jobs."
+      },
+      {
+        "answer": "GRID",
+        "clue": "The national power network whose failure blacked out Nigeria.",
+        "storyId": "2026-12-19-2",
+        "excerpt": "Nigeria experiences a major widespread power outage across the country following the failure of its national power grid."
+      },
+      {
+        "answer": "SKIN",
+        "clue": "Body covering that these rodents breathe through.",
+        "storyId": "2026-12-19-3",
+        "excerpt": "Naked mole-rats seem to breathe partly through their skin, a feat typically only seen in cold-blooded creatures like fish, amphibians and reptiles."
+      }
+    ]
+  }
+}
