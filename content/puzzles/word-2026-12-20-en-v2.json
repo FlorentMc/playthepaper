@@ -1,0 +1,21 @@
+{
+  "id": "word-2026-12-20-en-v2",
+  "game": "word",
+  "editionDate": "2026-12-20",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "dictionaryVersion": "enable1-2026-09",
+  "payload": {
+    "length": 6,
+    "firstLetter": "V",
+    "maxGuesses": 6,
+    "teaser": "Today's word comes from a story about a schooner found in Lake Superior."
+  },
+  "reveal": {
+    "answer": "VESSEL",
+    "storyId": "2026-12-20-2",
+    "excerpt": "They were searching for a F-101 Voodoo Air Force jet that crashed into Lake Superior in 1962, using side-scan sonar to scour the lakebed while traveling aboard a 47-foot research vessel called the David Boyd"
+  },
+  "storyId": "2026-12-20-2"
+}

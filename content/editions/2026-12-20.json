@@ -1,57 +1,58 @@
 {
   "date": "2026-12-20",
-  "kind": "evergreen",
-  "label": "Evergreen · History",
-  "version": 1,
+  "kind": "news",
+  "label": "Today",
+  "version": 2,
   "puzzles": [
-    "word-2026-12-20-en-v1",
+    "word-2026-12-20-en-v2",
     "sudoku-2026-12-20-en-easy-v1",
     "sudoku-2026-12-20-en-medium-v1",
     "sudoku-2026-12-20-en-hard-v1",
-    "letters-2026-12-20-en-v1",
-    "crossword-2026-12-20-en-v1",
-    "quiz-2026-12-20-en-v1"
+    "letters-2026-12-20-en-v2",
+    "crossword-2026-12-20-en-v2",
+    "quiz-2026-12-20-en-v2"
   ],
   "stories": [
     {
-      "id": "history-1-gutenberg",
-      "headline": "Forty-two lines to a page: the book that started the press",
-      "summary": "The Gutenberg Bible, printed in the 1450s by Johannes Gutenberg in Mainz, was the earliest major book printed in Europe using mass-produced metal movable type. Most of its pages carry 42 lines, giving it the name 42-line Bible, and a complete copy has 1,288 pages, usually bound in two volumes. Of the 158 or 180 copies originally printed, 49 survive in at least substantial portion.",
+      "id": "2026-12-20-1",
+      "headline": "Vancouver Whitecaps win their first MLS Cup at home",
+      "summary": "Vancouver Whitecaps FC beat New England Revolution 1–0 at BC Place in Vancouver to take MLS Cup 2026. Mathías Laborda scored the goal in front of 54,620 spectators, a record for the Whitecaps in their MLS era. Both clubs had been seeking their first MLS Cup title.",
       "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Gutenberg_Bible",
-      "publishedAt": "evergreen"
+      "url": "https://en.wikipedia.org/wiki/MLS_Cup_2026",
+      "publishedAt": "2026-12-18"
     },
     {
-      "id": "history-1-pyramid",
-      "headline": "The tallest thing on Earth for 3,700 years",
-      "summary": "The Great Pyramid of Giza was built around 2600 BC, over about 26 years, as the tomb of the pharaoh Khufu. Initially standing at 146.6 metres, it was the world's tallest human-made structure for more than 3,700 years. Over time most of its smooth white limestone casing was removed, lowering it to the current 138.5 metres.",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
-      "publishedAt": "evergreen"
+      "id": "2026-12-20-2",
+      "headline": "A schooner lost in 1880 is found in Lake Superior",
+      "summary": "The small wooden schooner Tom Boy met a storm in August 1880 and sank to the bottom of Lake Superior. More than 145 years later, researchers searching with side-scan sonar for an Air Force jet that crashed into the lake in 1962 came across the wreck instead. It lies off the coast of Marquette, the largest city in Michigan's Upper Peninsula.",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/researchers-went-looking-for-a-lost-air-force-jet-at-the-bottom-of-lake-superior-they-stumbled-on-a-145-year-old-shipwreck-instead-180990076/",
+      "publishedAt": "2026-12-18"
     },
     {
-      "id": "history-1-machu",
-      "headline": "A citadel on a ridge above the Urubamba",
-      "summary": "Machu Picchu is a 15th-century Inca citadel on a mountain ridge at 2,430 metres in southern Peru, about 80 km north-west of Cusco, above the Urubamba River. Estimated to have been built around 1450, it is believed to have served as an estate for the Inca emperor Pachacuti, and it was abandoned roughly a century later.",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Machu_Picchu",
-      "publishedAt": "evergreen"
+      "id": "2026-12-20-3",
+      "headline": "Astronomers find the most chemically pristine galaxy yet seen",
+      "summary": "An international team using the Gemini South telescope in Chile has found the most chemically pristine galaxy ever observed. The galaxy, UMP-DLA-1, consists almost entirely of hydrogen and helium produced during the Big Bang. It is seen as it existed when the Universe was just 1.1 billion years old, and holds the lowest concentration of heavy elements ever measured in a galaxy.",
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
+      "publishedAt": "2026-12-17"
     }
   ],
   "seeds": {
-    "history-1-gutenberg": [
+    "2026-12-20-1": [
       "quiz:1",
-      "quiz:4",
-      "letters",
-      "crossword:1 Down"
-    ],
-    "history-1-pyramid": [
       "quiz:2",
+      "crossword:4 Across"
+    ],
+    "2026-12-20-2": [
       "quiz:3",
+      "quiz:4",
       "word"
     ],
-    "history-1-machu": [
-      "quiz:5"
+    "2026-12-20-3": [
+      "quiz:5",
+      "letters"
     ]
-  }
+  },
+  "publishedAt": "2026-12-20T02:25:53.159661Z"
 }

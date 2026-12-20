@@ -1,0 +1,106 @@
+{
+  "id": "quiz-2026-12-20-en-v2",
+  "game": "quiz",
+  "editionDate": "2026-12-20",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "payload": {
+    "questions": [
+      {
+        "lead": "Vancouver Whitecaps FC took MLS Cup 2026 at BC Place in Vancouver, winning their first MLS Cup title. They hosted the final as champions of the Western Conference.",
+        "prompt": "Which club did Vancouver Whitecaps FC beat in the MLS Cup 2026 final?",
+        "options": [
+          "New England Revolution",
+          "Columbus Crew",
+          "Philadelphia Union",
+          "Inter Miami CF"
+        ],
+        "level": "easy",
+        "storyId": "2026-12-20-1"
+      },
+      {
+        "lead": "Vancouver Whitecaps FC beat New England Revolution at BC Place on 18 December to decide the champions of the 2026 Major League Soccer season.",
+        "prompt": "What was the final score of the MLS Cup 2026 final?",
+        "options": [
+          "1–0",
+          "2–0",
+          "2–1",
+          "3–1"
+        ],
+        "level": "easy",
+        "storyId": "2026-12-20-1"
+      },
+      {
+        "lead": "A small wooden schooner that sank in a storm in 1880 has been found off the coast of Marquette, the largest city in Michigan's Upper Peninsula. Researchers came across it while scanning the lakebed with sonar.",
+        "prompt": "In which lake was the wreck of the Tom Boy found?",
+        "options": [
+          "Lake Superior",
+          "Lake Michigan",
+          "Lake Huron",
+          "Lake Erie"
+        ],
+        "level": "easy",
+        "storyId": "2026-12-20-2"
+      },
+      {
+        "lead": "Researchers were searching Lake Superior for an Air Force jet that crashed into the lake in 1962 when their side-scan sonar found a wooden schooner instead. The Tom Boy had gone down in a storm many years earlier.",
+        "prompt": "In which year did the Tom Boy sink?",
+        "options": [
+          "1840",
+          "1860",
+          "1880",
+          "1900"
+        ],
+        "level": "medium",
+        "storyId": "2026-12-20-2"
+      },
+      {
+        "lead": "An international team using the Gemini South telescope in Chile has found UMP-DLA-1, a tiny galaxy made almost entirely of hydrogen and helium produced during the Big Bang. It holds the lowest concentration of heavy elements ever measured in a galaxy, and is seen as it was in the early Universe.",
+        "prompt": "How old was the Universe when the galaxy UMP-DLA-1 is seen?",
+        "options": [
+          "300 million years",
+          "1.1 billion years",
+          "4.6 billion years",
+          "9.8 billion years"
+        ],
+        "level": "hard",
+        "storyId": "2026-12-20-3"
+      }
+    ],
+    "wagerQuestion": 4
+  },
+  "reveal": {
+    "answers": [
+      0,
+      0,
+      0,
+      2,
+      1
+    ],
+    "explanations": [
+      "Vancouver Whitecaps FC beat New England Revolution 1–0 at BC Place in Vancouver. Both finalists were seeking their first MLS Cup title, so the match was certain to produce a first-time champion.",
+      "Vancouver won 1–0 through a goal by Mathías Laborda. The crowd of 54,620 set a record for the Whitecaps in their MLS era.",
+      "The Tom Boy sank to the bottom of Lake Superior in August 1880. Researchers found it more than 145 years later, off the coast of Marquette.",
+      "The Tom Boy encountered a storm and sank in August 1880. Researchers say they have now discovered the small wooden schooner's final resting place, more than 145 years later.",
+      "UMP-DLA-1 is observed as it existed when the Universe was just 1.1 billion years old. It consists almost entirely of hydrogen and helium produced during the Big Bang, and holds the lowest concentration of heavy elements ever measured in a galaxy."
+    ]
+  },
+  "sources": [
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/MLS_Cup_2026",
+      "excerpt": "The match was played on December 18, 2026, at BC Place in Vancouver, British Columbia, and determined the champions of the 2026 season. It was hosted by Western Conference champions Vancouver Whitecaps FC against Eastern Conference champions New England Revolution. Vancouver won 1–0 through a goal by Mathías Laborda in front of 54,620 spectators, setting a record for the Whitecaps in their MLS era."
+    },
+    {
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/researchers-went-looking-for-a-lost-air-force-jet-at-the-bottom-of-lake-superior-they-stumbled-on-a-145-year-old-shipwreck-instead-180990076/",
+      "excerpt": "On August 1, 1880, the Tom Boy encountered a storm and sank to the bottom of Lake Superior. Now, more than 145 years later, researchers say they have discovered the small wooden schooner’s final resting place. The wreck is located off the coast of Marquette, the largest city in Michigan’s Upper Peninsula."
+    },
+    {
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
+      "excerpt": "An international team of astronomers using the Gemini South telescope in Chile has discovered the most chemically pristine galaxy ever observed. Known as UMP-DLA-1, the tiny galaxy consists almost entirely of hydrogen and helium produced during the Big Bang. Observed as it existed when the Universe was just 1.1 billion years old, UMP-DLA-1 has the lowest concentration of heavy elements ever measured in a galaxy."
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "id": "crossword-2026-12-20-en-v2",
+  "game": "crossword",
+  "editionDate": "2026-12-20",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "dictionaryVersion": "enable1-2026-09",
+  "payload": {
+    "size": 5,
+    "grid": [
+      "##...",
+      ".....",
+      ".....",
+      ".....",
+      "...##"
+    ],
+    "clues": {
+      "across": [
+        {
+          "number": 1,
+          "row": 0,
+          "col": 2,
+          "length": 3,
+          "clue": "Past of sit"
+        },
+        {
+          "number": 4,
+          "row": 1,
+          "col": 0,
+          "length": 5,
+          "clue": "Championship that both MLS Cup finalists were seeking for the first time",
+          "storyId": "2026-12-20-1"
+        },
+        {
+          "number": 6,
+          "row": 2,
+          "col": 0,
+          "length": 5,
+          "clue": "Got up"
+        },
+        {
+          "number": 7,
+          "row": 3,
+          "col": 0,
+          "length": 5,
+          "clue": "Punctuation mark"
+        },
+        {
+          "number": 8,
+          "row": 4,
+          "col": 0,
+          "length": 3,
+          "clue": "Lowest whole number above zero"
+        }
+      ],
+      "down": [
+        {
+          "number": 1,
+          "row": 0,
+          "col": 2,
+          "length": 5,
+          "clue": "Fur wrap"
+        },
+        {
+          "number": 2,
+          "row": 0,
+          "col": 3,
+          "length": 4,
+          "clue": "In addition"
+        },
+        {
+          "number": 3,
+          "row": 0,
+          "col": 4,
+          "length": 4,
+          "clue": "Adolescent"
+        },
+        {
+          "number": 4,
+          "row": 1,
+          "col": 0,
+          "length": 4,
+          "clue": "Folded Mexican snack"
+        },
+        {
+          "number": 5,
+          "row": 1,
+          "col": 1,
+          "length": 4,
+          "clue": "Metal that rusts"
+        }
+      ]
+    },
+    "teaser": "One of today's clues comes from the news."
+  },
+  "reveal": {
+    "solution": [
+      "##SAT",
+      "TITLE",
+      "AROSE",
+      "COLON",
+      "ONE##"
+    ],
+    "seeded": [
+      {
+        "label": "4 Across",
+        "storyId": "2026-12-20-1",
+        "excerpt": "For the second consecutive season, both finalists were seeking their first MLS Cup title, guaranteeing another first-time champion."
+      }
+    ]
+  },
+  "storyId": "2026-12-20-1"
+}
