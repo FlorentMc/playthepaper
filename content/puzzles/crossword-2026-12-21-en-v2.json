@@ -1,0 +1,114 @@
+{
+  "id": "crossword-2026-12-21-en-v2",
+  "game": "crossword",
+  "editionDate": "2026-12-21",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "dictionaryVersion": "enable1-2026-09",
+  "payload": {
+    "size": 5,
+    "grid": [
+      "##...",
+      ".....",
+      ".....",
+      ".....",
+      "...##"
+    ],
+    "clues": {
+      "across": [
+        {
+          "number": 1,
+          "row": 0,
+          "col": 2,
+          "length": 3,
+          "clue": "Neither's partner"
+        },
+        {
+          "number": 4,
+          "row": 1,
+          "col": 0,
+          "length": 5,
+          "clue": "Run away to marry"
+        },
+        {
+          "number": 6,
+          "row": 2,
+          "col": 0,
+          "length": 5,
+          "clue": "What Security Council members cast in each round of a deadlocked choice",
+          "storyId": "2026-12-21-1"
+        },
+        {
+          "number": 7,
+          "row": 3,
+          "col": 0,
+          "length": 5,
+          "clue": "Happening"
+        },
+        {
+          "number": 8,
+          "row": 4,
+          "col": 0,
+          "length": 3,
+          "clue": "Colour of ripe tomatoes"
+        }
+      ],
+      "down": [
+        {
+          "number": 1,
+          "row": 0,
+          "col": 2,
+          "length": 5,
+          "clue": "Famous"
+        },
+        {
+          "number": 2,
+          "row": 0,
+          "col": 3,
+          "length": 4,
+          "clue": "Unlock"
+        },
+        {
+          "number": 3,
+          "row": 0,
+          "col": 4,
+          "length": 4,
+          "clue": "Remainder"
+        },
+        {
+          "number": 4,
+          "row": 1,
+          "col": 0,
+          "length": 4,
+          "clue": "Always"
+        },
+        {
+          "number": 5,
+          "row": 1,
+          "col": 1,
+          "length": 4,
+          "clue": "Adore"
+        }
+      ]
+    },
+    "teaser": "One of today's clues comes from the news."
+  },
+  "reveal": {
+    "solution": [
+      "##NOR",
+      "ELOPE",
+      "VOTES",
+      "EVENT",
+      "RED##"
+    ],
+    "seeded": [
+      {
+        "label": "6 Across",
+        "storyId": "2026-12-21-1",
+        "excerpt": "On 16 December the process remained deadlocked following a record-breaking eleventh round of voting, with Grynspan again receiving the most \"encourage\" votes and each candidate receiving the same number of \"discourage\" votes as in the previous round."
+      }
+    ]
+  },
+  "storyId": "2026-12-21-1"
+}

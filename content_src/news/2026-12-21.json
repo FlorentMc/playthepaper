@@ -1,0 +1,170 @@
+{
+  "slug": "2026-12-21",
+  "label": "Today",
+  "stories": [
+    {
+      "id": "2026-12-21-1",
+      "headline": "A caretaker chief is lined up to lead the United Nations",
+      "summary": "António Guterres of Portugal completes his second five-year term as secretary-general of the United Nations on 31 December 2026, and the Security Council has not agreed on a successor. The council's permanent members have instead agreed to nominate Catherine Pollard of Guyana, one of the organisation's many under-secretaries-general, as acting secretary-general. She would hold the post for an interim period of two months.",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2026_United_Nations_Secretary-General_selection",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "2026-12-21-2",
+      "headline": "Nine banks in Bangladesh switch off digital services",
+      "summary": "Nine commercial banks in Bangladesh have suspended their digital banking services amid fears of a cyberattack. Three banks were reported to have been attacked, and one of them lost Tk 1.3 million. BGD e-Gov CIRT reported that AI agents had been used in attacks on the National Data Centre and other systems.",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20",
+      "publishedAt": "2026-12-20"
+    },
+    {
+      "id": "2026-12-21-3",
+      "headline": "Water bears could last more than 1,000 years on Mars",
+      "summary": "Tardigrades are the tiny animals known as water bears, and researchers have now tested how they would cope on Mars. They estimate that the animals could survive there for more than 1,000 years if they remain dormant and are shielded from ultraviolet radiation. In the experiments the tardigrades were in a dormant form known as a tun.",
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
+      "publishedAt": "2026-12-18"
+    }
+  ],
+  "quiz": {
+    "payload": {
+      "questions": [
+        {
+          "lead": "The Security Council has spent months trying to agree on who should lead the United Nations. The current secretary-general's second five-year term ends on 31 December 2026.",
+          "prompt": "Who is the outgoing secretary-general of the United Nations?",
+          "options": [
+            "Ban Ki-moon",
+            "António Guterres",
+            "Kofi Annan",
+            "U Thant"
+          ],
+          "level": "easy",
+          "storyId": "2026-12-21-1"
+        },
+        {
+          "lead": "With the Security Council unable to agree, its permanent members have agreed to nominate Catherine Pollard, one of the organisation's many under-secretaries-general, as acting secretary-general for an interim period of two months.",
+          "prompt": "Which country is Catherine Pollard from?",
+          "options": [
+            "Barbados",
+            "Jamaica",
+            "Guyana",
+            "Trinidad and Tobago"
+          ],
+          "level": "easy",
+          "storyId": "2026-12-21-1"
+        },
+        {
+          "lead": "Commercial banks in Bangladesh have switched off their digital banking services amid fears of a cyberattack. BGD e-Gov CIRT reported that AI agents had been used in attacks on the National Data Centre and other systems.",
+          "prompt": "How many Bangladeshi commercial banks suspended their digital banking services?",
+          "options": [
+            "Five",
+            "Nine",
+            "Fourteen",
+            "Twenty"
+          ],
+          "level": "easy",
+          "storyId": "2026-12-21-2"
+        },
+        {
+          "lead": "Researchers tested how tardigrades, the tiny animals known as water bears, would cope on Mars. The animals were dried out and in a dormant form during the experiments.",
+          "prompt": "How long do the researchers estimate dormant tardigrades could survive on Mars?",
+          "options": [
+            "More than 10 years",
+            "More than 100 years",
+            "More than 1,000 years",
+            "More than 100,000 years"
+          ],
+          "level": "medium",
+          "storyId": "2026-12-21-3"
+        },
+        {
+          "lead": "When their surroundings dry up, tardigrades curl into a ball, lose much of their body water and slow their metabolism almost to a stop. The researchers used animals in exactly this state for the Mars experiments.",
+          "prompt": "What is the name of the dormant form that tardigrades enter?",
+          "options": [
+            "A cyst",
+            "A pupa",
+            "A spore",
+            "A tun"
+          ],
+          "level": "hard",
+          "storyId": "2026-12-21-3"
+        }
+      ],
+      "wagerQuestion": 4
+    },
+    "reveal": {
+      "answers": [
+        1,
+        2,
+        1,
+        2,
+        3
+      ],
+      "explanations": [
+        "The current secretary-general is António Guterres of Portugal, who completes his second five-year term on 31 December 2026. The Security Council has not agreed on a successor, so an acting secretary-general is being lined up instead.",
+        "Catherine Pollard of Guyana is one of the organisation's many under-secretaries-general. The council's permanent members agreed to nominate her as acting secretary-general for an interim period of two months.",
+        "Nine Bangladeshi commercial banks suspended digital banking services amid cyberattack fears. Three banks were reported to have been attacked, and one of them lost Tk 1.3 million.",
+        "The researchers estimate that the tiny animals could survive on Mars for more than 1,000 years if they remain dormant and receive adequate protection from ultraviolet radiation. Their survival depends on staying in that dried-out state and being shielded from that radiation.",
+        "The dormant form is known as a tun. In it the animals lose much of their body water, curl up and dramatically reduce their metabolic activity, which lets them withstand conditions they could not normally survive."
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2026_United_Nations_Secretary-General_selection",
+        "excerpt": "The current secretary-general, António Guterres of Portugal, will complete his second five-year term on 31 December 2026. On 18 December, Council diplomats reported that on the previous day (17 December) the P5 agreed to nominate Catherine Pollard of Guyana, one of the organization's many under-secretaries-general, as acting secretary-general for an interim period of two months."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20",
+        "excerpt": "Nine Bangladeshi commercial banks suspend digital banking services amid cyberattack fears, following reported attacks on three banks, one of which lost Tk 1.3 million. BGD e-Gov CIRT reported that AI agents had been used in attacks on the National Data Centre and other systems."
+      },
+      {
+        "publisher": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
+        "excerpt": "Despite these challenges, the researchers estimate that the tiny animals could survive on Mars for more than 1,000 years if they remain dormant and receive adequate protection from ultraviolet radiation. Importantly, the tardigrades entered the experiments in a dormant form known as a tun."
+      }
+    ]
+  },
+  "seeds": {
+    "word": {
+      "answer": "ENDURE",
+      "storyId": "2026-12-21-3",
+      "teaser": "Today's word comes from a story about tiny animals that could survive on Mars.",
+      "excerpt": "In this state, the animals lose much of their body water, curl up, and dramatically reduce their metabolic activity, allowing them to endure conditions they could not normally survive."
+    },
+    "letters": {
+      "pangram": "DORMANT",
+      "storyId": "2026-12-21-3",
+      "teaser": "Today's letters come from a story about tardigrades and the surface of Mars.",
+      "excerpt": "Despite these challenges, the researchers estimate that the tiny animals could survive on Mars for more than 1,000 years if they remain dormant and receive adequate protection from ultraviolet radiation."
+    },
+    "crossword": [
+      {
+        "answer": "VOTES",
+        "clue": "What Security Council members cast in each round of a deadlocked choice",
+        "storyId": "2026-12-21-1",
+        "excerpt": "On 16 December the process remained deadlocked following a record-breaking eleventh round of voting, with Grynspan again receiving the most \"encourage\" votes and each candidate receiving the same number of \"discourage\" votes as in the previous round."
+      },
+      {
+        "answer": "BANKS",
+        "clue": "Nine of these in Bangladesh switched off their digital services",
+        "storyId": "2026-12-21-2",
+        "excerpt": "Nine Bangladeshi commercial banks suspend digital banking services amid cyberattack fears, following reported attacks on three banks, one of which lost Tk 1.3 million."
+      },
+      {
+        "answer": "BEARS",
+        "clue": "Lumbering animals that lend the tardigrade its watery nickname",
+        "storyId": "2026-12-21-3",
+        "excerpt": "Tardigrades are commonly known as \"water bears\" because of their plump bodies, clawed limbs, and lumbering movements when viewed under a microscope."
+      },
+      {
+        "answer": "WATER",
+        "clue": "What a curled-up tardigrade loses most of from its body",
+        "storyId": "2026-12-21-3",
+        "excerpt": "In this state, the animals lose much of their body water, curl up, and dramatically reduce their metabolic activity, allowing them to endure conditions they could not normally survive."
+      }
+    ]
+  }
+}

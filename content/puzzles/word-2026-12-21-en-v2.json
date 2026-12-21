@@ -1,0 +1,21 @@
+{
+  "id": "word-2026-12-21-en-v2",
+  "game": "word",
+  "editionDate": "2026-12-21",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "dictionaryVersion": "enable1-2026-09",
+  "payload": {
+    "length": 6,
+    "firstLetter": "E",
+    "maxGuesses": 6,
+    "teaser": "Today's word comes from a story about tiny animals that could survive on Mars."
+  },
+  "reveal": {
+    "answer": "ENDURE",
+    "storyId": "2026-12-21-3",
+    "excerpt": "In this state, the animals lose much of their body water, curl up, and dramatically reduce their metabolic activity, allowing them to endure conditions they could not normally survive."
+  },
+  "storyId": "2026-12-21-3"
+}
