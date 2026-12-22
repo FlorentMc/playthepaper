@@ -1,0 +1,21 @@
+{
+  "id": "word-2026-12-22-en-v2",
+  "game": "word",
+  "editionDate": "2026-12-22",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "dictionaryVersion": "enable1-2026-09",
+  "payload": {
+    "length": 6,
+    "firstLetter": "C",
+    "maxGuesses": 6,
+    "teaser": "Today's word comes from a story about a Christmas tree built from a single molecule."
+  },
+  "reveal": {
+    "answer": "CARBON",
+    "storyId": "2026-12-22-3",
+    "excerpt": "The structure, a single molecule they named Christmascene, contains 39 carbon and 17 hydrogen atoms."
+  },
+  "storyId": "2026-12-22-3"
+}

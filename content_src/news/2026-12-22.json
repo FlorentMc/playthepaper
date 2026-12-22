@@ -1,0 +1,170 @@
+{
+  "slug": "2026-12-22",
+  "label": "Today",
+  "stories": [
+    {
+      "id": "2026-12-22-1",
+      "headline": "Iraq and Iran ban sales of Grand Theft Auto VI",
+      "summary": "Grand Theft Auto VI went on sale on 19 November 2026 and is the eighth main entry in its series, following Grand Theft Auto V in 2013. Iraq and Iran have now banned sales of the game. Both governments gave several reasons, among them what they called harmful digital content.",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI",
+      "publishedAt": "2026-12-20"
+    },
+    {
+      "id": "2026-12-22-2",
+      "headline": "The Philippines names a nominee for its vacant vice presidency",
+      "summary": "The office of vice president of the Philippines has been left vacant, and the president may nominate a member of either the Senate or the House of Representatives to fill it. President Bongbong Marcos has chosen the Senate's president pro tempore, Tito Sotto. The confirmation votes in both chambers are expected to be held on 23 December.",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2026_Philippine_vice_presidential_confirmation",
+      "publishedAt": "2026-12-21"
+    },
+    {
+      "id": "2026-12-22-3",
+      "headline": "Scientists build a Christmas tree from a single molecule",
+      "summary": "Researchers at four European institutions have built a Christmas tree that is a single molecule in size. Named Christmascene, it contains 39 carbon and 17 hydrogen atoms and measures 1.3 nanometres tall. You would need to line up 50,000 of them to span the width of a human hair.",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/see-the-worlds-smallest-christmas-tree-a-single-molecule-made-of-56-atoms-that-twinkles-thanks-to-quantum-physics-180990086/",
+      "publishedAt": "2026-12-21"
+    }
+  ],
+  "quiz": {
+    "payload": {
+      "questions": [
+        {
+          "lead": "Grand Theft Auto VI went on sale on 19 November 2026 and became one of the year's biggest releases. Two governments have since stopped the game being sold, giving several reasons, among them what they called harmful digital content.",
+          "prompt": "Which two countries have banned sales of the game?",
+          "options": [
+            "Egypt and Jordan",
+            "Iraq and Iran",
+            "Kuwait and Qatar",
+            "Oman and Bahrain"
+          ],
+          "level": "easy",
+          "storyId": "2026-12-22-1"
+        },
+        {
+          "lead": "The game is the eighth main entry in the Grand Theft Auto series, following Grand Theft Auto V in 2013. It is an action-adventure game, and the studio behind it also published it.",
+          "prompt": "Which company developed and published Grand Theft Auto VI?",
+          "options": [
+            "Bethesda Game Studios",
+            "Electronic Arts",
+            "Rockstar Games",
+            "Ubisoft"
+          ],
+          "level": "easy",
+          "storyId": "2026-12-22-1"
+        },
+        {
+          "lead": "The office of vice president of the Philippines has been left vacant, and the president may nominate a member of either the Senate or the House of Representatives to fill it. President Bongbong Marcos announced his nomination on 21 December 2026.",
+          "prompt": "Whom did President Bongbong Marcos nominate as vice president?",
+          "options": [
+            "Lito Lapid",
+            "Raffy Tulfo",
+            "Sherwin Gatchalian",
+            "Tito Sotto"
+          ],
+          "level": "easy",
+          "storyId": "2026-12-22-2"
+        },
+        {
+          "lead": "A vice president of the Philippines has been confirmed by Congress only once before, when Teofisto Guingona Jr. was nominated by President Gloria Macapagal Arroyo. The confirmation votes this time are expected to be held on 23 December.",
+          "prompt": "In which year did Congress last confirm a vice president of the Philippines?",
+          "options": [
+            "1986",
+            "2001",
+            "2010",
+            "2016"
+          ],
+          "level": "medium",
+          "storyId": "2026-12-22-2"
+        },
+        {
+          "lead": "Researchers at four European institutions have built a Christmas tree that is a single molecule in size, and named it Christmascene. It contains 39 carbon and 17 hydrogen atoms and measures 1.3 nanometres tall.",
+          "prompt": "How many of the molecules would you need to line up to span the width of a human hair?",
+          "options": [
+            "500",
+            "5,000",
+            "50,000",
+            "500,000"
+          ],
+          "level": "hard",
+          "storyId": "2026-12-22-3"
+        }
+      ],
+      "wagerQuestion": 4
+    },
+    "reveal": {
+      "answers": [
+        1,
+        2,
+        3,
+        1,
+        2
+      ],
+      "explanations": [
+        "Sales of the game have been banned in Iraq and Iran. Both governments cited multiple factors, among them what they called harmful digital content.",
+        "The game was developed and published by Rockstar Games. It is the eighth main entry in the Grand Theft Auto series, following Grand Theft Auto V in 2013.",
+        "President Bongbong Marcos nominated Tito Sotto, the Senate's president pro tempore. The confirmation votes in both chambers are expected to be held on 23 December.",
+        "The only other time a vice president was confirmed by Congress was in 2001, when Teofisto Guingona Jr. was nominated by President Gloria Macapagal Arroyo. This time the votes in both chambers are expected on 23 December.",
+        "You would need to line up 50,000 of them to span the width of a human hair. The molecule even twinkles, thanks to its quantum properties."
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI",
+        "excerpt": "Grand Theft Auto VI is a 2026 action-adventure game developed and published by Rockstar Games. It is the eighth main entry in the Grand Theft Auto series, following 2013's Grand Theft Auto V. It was released on 19 November 2026. Bans on sales of the game were issued by Iraq and Iran, citing multiple factors such as \"harmful digital content\"."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2026_Philippine_vice_presidential_confirmation",
+        "excerpt": "Following Duterte's conviction, the office of the vice president was left vacant, with President Bongbong Marcos having the power to nominate a member of either the Senate or the House of Representatives to the office. On December 21, 2026, President Bongbong Marcos announced his nomination of Senate president pro tempore Tito Sotto as vice president. The confirmation votes in both chambers are expected to be held on December 23. The only other time a vice president was confirmed by Congress was in 2001, when Teofisto Guingona Jr. was nominated by President Gloria Macapagal Arroyo."
+      },
+      {
+        "publisher": "Smithsonian Magazine",
+        "url": "https://www.smithsonianmag.com/smart-news/see-the-worlds-smallest-christmas-tree-a-single-molecule-made-of-56-atoms-that-twinkles-thanks-to-quantum-physics-180990086/",
+        "excerpt": "The structure, a single molecule they named Christmascene, contains 39 carbon and 17 hydrogen atoms. It measures merely 1.3 nanometers tall; you would need to line up 50,000 of them to span the width of a human hair. It even twinkles, thanks to the molecule's quantum properties. And the work involved scientists at four European research institutions."
+      }
+    ]
+  },
+  "seeds": {
+    "word": {
+      "answer": "CARBON",
+      "storyId": "2026-12-22-3",
+      "teaser": "Today's word comes from a story about a Christmas tree built from a single molecule.",
+      "excerpt": "The structure, a single molecule they named Christmascene, contains 39 carbon and 17 hydrogen atoms."
+    },
+    "letters": {
+      "pangram": "NOMINATE",
+      "storyId": "2026-12-22-2",
+      "teaser": "Today's letters come from a story about a vacant vice presidency in the Philippines.",
+      "excerpt": "Following Duterte's conviction, the office of the vice president was left vacant, with President Bongbong Marcos having the power to nominate a member of either the Senate or the House of Representatives to the office."
+    },
+    "crossword": [
+      {
+        "answer": "SALES",
+        "clue": "Two countries have banned these for a hit video game",
+        "storyId": "2026-12-22-1",
+        "excerpt": "Bans on sales of the game were issued by Iraq and Iran, citing multiple factors such as \"harmful digital content\"."
+      },
+      {
+        "answer": "HOUSE",
+        "clue": "Chamber of the Philippine Congress that sits alongside the Senate",
+        "storyId": "2026-12-22-2",
+        "excerpt": "Following Duterte's conviction, the office of the vice president was left vacant, with President Bongbong Marcos having the power to nominate a member of either the Senate or the House of Representatives to the office."
+      },
+      {
+        "answer": "ATOMS",
+        "clue": "The 39 carbon and 17 hydrogen units that make up Christmascene",
+        "storyId": "2026-12-22-3",
+        "excerpt": "The structure, a single molecule they named Christmascene, contains 39 carbon and 17 hydrogen atoms."
+      },
+      {
+        "answer": "CAROL",
+        "clue": "Festive song whose tune made a molecular tree twinkle",
+        "storyId": "2026-12-22-3",
+        "excerpt": "By assigning specific colors to those quantum states, the researchers made the Christmas tree \"light up\" to the tune of \"Carol of the Bells.\""
+      }
+    ]
+  }
+}
