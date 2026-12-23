@@ -1,0 +1,183 @@
+{
+  "slug": "2026-12-23",
+  "label": "Today",
+  "stories": [
+    {
+      "id": "2026-12-23-1",
+      "headline": "SpaceX catches both halves of its Starship rocket",
+      "summary": "Starship flight 16 launched on 21 December 2026, the sixteenth flight of the system. The booster was caught by the launch tower arms at Starbase about six and a half minutes later. Ship 43 came back the next day and was caught as well, about 22.5 hours after launch.",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Starship_flight_16",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "id": "2026-12-23-2",
+      "headline": "The NBA approves a new team for Las Vegas",
+      "summary": "The Board of Governors of the National Basketball Association has approved an expansion team in Las Vegas. It goes to an ownership group led by Nancy Walton Laurie and her husband Bill. The team is to begin play in the 2029–30 season.",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "id": "2026-12-23-3",
+      "headline": "A royal burial shaft is uncovered at Saqqara",
+      "summary": "Archaeologists have uncovered a royal burial complex thirty-six feet beneath the desert sands of Saqqara in Egypt, tied to the family of the pharaoh Ramses II. The shaft holds three sarcophagi dating back roughly 3,200 years to the 19th Dynasty. One is engraved with the royal titles of Queen Isetnofret I and two bear the name of her son, Prince Khaemwaset.",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/archaeologists-in-egypt-unearthed-a-3200-year-old-burial-shaft-and-three-sarcophagi-linked-to-the-royal-family-of-ramses-ii-180990106/",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "id": "2026-12-23-4",
+      "headline": "White-tailed deer give off light of their own",
+      "summary": "Tests on white-tailed deer found that their tails, the glands between their toes and the glands inside their hind legs give off light. The gleam peaked in autumn and faded during the winter. Autumn is the main breeding season for the deer, so researchers think the glow may be a signal.",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/rudolph-the-red-nosed-reindeer-isnt-that-far-fetched-white-tailed-deer-seem-to-glow-at-twilight-but-humans-typically-cant-see-it-180990093/",
+      "publishedAt": "2026-12-22"
+    }
+  ],
+  "quiz": {
+    "payload": {
+      "questions": [
+        {
+          "lead": "A rocket lifted off on 21 December 2026 and its booster was caught by the arms of the launch tower about six and a half minutes later. The upper stage came back the following day and was caught as well, the first full recovery of an orbital launch system in history.",
+          "prompt": "Which company's rocket made that first full recovery?",
+          "options": [
+            "Blue Origin",
+            "Rocket Lab",
+            "SpaceX",
+            "United Launch Alliance"
+          ],
+          "level": "easy",
+          "storyId": "2026-12-23-1"
+        },
+        {
+          "lead": "The Board of Governors of the National Basketball Association has approved a new expansion team. It goes to an ownership group led by Nancy Walton Laurie and her husband Bill, and is to begin play in the 2029–30 season.",
+          "prompt": "Which city will the new team play in?",
+          "options": [
+            "Kansas City",
+            "Las Vegas",
+            "Mexico City",
+            "Seattle"
+          ],
+          "level": "easy",
+          "storyId": "2026-12-23-2"
+        },
+        {
+          "lead": "Archaeologists in Egypt have uncovered a royal burial complex thirty-six feet beneath the desert sands of Saqqara. Inside were pink granite sarcophagi, alabaster canopic jars and amulets of carnelian, turquoise and faience.",
+          "prompt": "Which pharaoh's family is the complex tied to?",
+          "options": [
+            "Akhenaten",
+            "Hatshepsut",
+            "Ramses II",
+            "Tutankhamun"
+          ],
+          "level": "easy",
+          "storyId": "2026-12-23-3"
+        },
+        {
+          "lead": "Tests on white-tailed deer found that their tails and the glands between their toes give off light. The strength of that gleam changed through the year.",
+          "prompt": "In which season was the gleam at its strongest?",
+          "options": [
+            "Autumn",
+            "Spring",
+            "Summer",
+            "Winter"
+          ],
+          "level": "medium",
+          "storyId": "2026-12-23-4"
+        },
+        {
+          "lead": "The booster of Starship flight 16 was caught at Starbase about six and a half minutes after launch. The upper stage, Ship 43, stayed in flight far longer before the tower arms caught it on 22 December.",
+          "prompt": "How long after launch was the upper stage caught?",
+          "options": [
+            "About 2.5 hours",
+            "About 9.5 hours",
+            "About 22.5 hours",
+            "About 48 hours"
+          ],
+          "level": "hard",
+          "storyId": "2026-12-23-1"
+        }
+      ],
+      "wagerQuestion": 4
+    },
+    "reveal": {
+      "answers": [
+        2,
+        1,
+        2,
+        0,
+        2
+      ],
+      "explanations": [
+        "The rocket was SpaceX's Starship. Catching the booster and then the upper stage made this the first full recovery of an orbital launch system in history.",
+        "The new team will play in Las Vegas. Its owners are a group led by Nancy Walton Laurie and her husband Bill, and the team is to begin play in the 2029–30 season.",
+        "The complex is tied to the family of the pharaoh Ramses II. It holds three sarcophagi, one engraved with the royal titles of Queen Isetnofret I and two bearing the name of her son, Prince Khaemwaset.",
+        "The gleam peaked in autumn and faded during the winter. Autumn is the main breeding season for white-tailed deer, so researchers think the glow may signal that an animal is ready to breed.",
+        "Ship 43 was caught about 22.5 hours after launch, on 22 December. The booster had come back far sooner, about six and a half minutes after lift-off, the first recovery of a Block 3 booster."
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Starship_flight_16",
+        "excerpt": "SpaceX caught the booster with the launch tower arms at Starbase about six and a half minutes after launch, the first recovery of a Block 3 booster. S43 was caught on December 22, about 22.5 hours after launch. This was the first full recovery of an orbital launch system in history."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22",
+        "excerpt": "The National Basketball Association announces that its Board of Governors approved an expansion team in Las Vegas to an ownership group led by Nancy Walton Laurie and her husband Bill, to begin play in the 2029–30 season."
+      },
+      {
+        "publisher": "Smithsonian Magazine",
+        "url": "https://www.smithsonianmag.com/smart-news/archaeologists-in-egypt-unearthed-a-3200-year-old-burial-shaft-and-three-sarcophagi-linked-to-the-royal-family-of-ramses-ii-180990106/",
+        "excerpt": "Thirty-six feet beneath the desert sands of Saqqara, Egypt, archaeologists have uncovered a royal burial complex containing pink granite sarcophagi, alabaster canopic jars and amulets of carnelian, turquoise and faience—all tied to the family of the pharaoh Ramses II."
+      },
+      {
+        "publisher": "Smithsonian Magazine",
+        "url": "https://www.smithsonianmag.com/smart-news/rudolph-the-red-nosed-reindeer-isnt-that-far-fetched-white-tailed-deer-seem-to-glow-at-twilight-but-humans-typically-cant-see-it-180990093/",
+        "excerpt": "Additionally, the gleam peaked in the fall before fading during the winter. Since autumn is the main breeding season for white-tailed deer, the researchers think glowing might be a signal of reproductive readiness."
+      }
+    ]
+  },
+  "seeds": {
+    "word": {
+      "answer": "BURIAL",
+      "storyId": "2026-12-23-3",
+      "teaser": "Today's word comes from a story about a royal find beneath the sands of Saqqara.",
+      "excerpt": "On December 21, Egyptian officials in a statement announced the discovery of the burial shaft containing three sarcophagi dating back roughly 3,200 years to ancient Egypt’s 19th Dynasty."
+    },
+    "letters": {
+      "pangram": "STARSHIP",
+      "storyId": "2026-12-23-1",
+      "teaser": "Today's letters come from a story about a rocket caught by its launch tower.",
+      "excerpt": "Starship flight 16 was the sixteenth flight of the integrated SpaceX Starship launch system, launched on December 21, 2026. The launch vehicle used Super Heavy booster B23 and upper stage Ship 43 (S43), both Block 3 vehicles."
+    },
+    "crossword": [
+      {
+        "answer": "TOWER",
+        "clue": "Its arms reached out and caught a returning booster",
+        "storyId": "2026-12-23-1",
+        "excerpt": "SpaceX caught the booster with the launch tower arms at Starbase about six and a half minutes after launch, the first recovery of a Block 3 booster."
+      },
+      {
+        "answer": "BOARD",
+        "clue": "The body of governors that approved a Las Vegas basketball team",
+        "storyId": "2026-12-23-2",
+        "excerpt": "The National Basketball Association announces that its Board of Governors approved an expansion team in Las Vegas to an ownership group led by Nancy Walton Laurie and her husband Bill, to begin play in the 2029–30 season."
+      },
+      {
+        "answer": "QUEEN",
+        "clue": "Isetnofret I's title, engraved on one of the three coffins",
+        "storyId": "2026-12-23-3",
+        "excerpt": "One is engraved with the name and royal titles of Queen Isetnofret I, and two bear the name of her son, Prince Khaemwaset."
+      },
+      {
+        "answer": "TAILS",
+        "clue": "Parts of a deer found to give off light",
+        "storyId": "2026-12-23-4",
+        "excerpt": "The experiments revealed that the animals’ tails, the glands between their toes and the glands on the inside of their hind legs glowed via photoluminescence."
+      }
+    ]
+  }
+}

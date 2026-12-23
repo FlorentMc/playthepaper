@@ -1,57 +1,68 @@
 {
   "date": "2026-12-23",
-  "kind": "evergreen",
-  "label": "Evergreen · Technology",
-  "version": 1,
+  "kind": "news",
+  "label": "Today",
+  "version": 2,
   "puzzles": [
-    "word-2026-12-23-en-v1",
+    "word-2026-12-23-en-v2",
     "sudoku-2026-12-23-en-easy-v1",
     "sudoku-2026-12-23-en-medium-v1",
     "sudoku-2026-12-23-en-hard-v1",
-    "letters-2026-12-23-en-v1",
-    "crossword-2026-12-23-en-v1",
-    "quiz-2026-12-23-en-v1"
+    "letters-2026-12-23-en-v2",
+    "crossword-2026-12-23-en-v2",
+    "quiz-2026-12-23-en-v2"
   ],
   "stories": [
     {
-      "id": "technology-1-flyer",
-      "headline": "Twelve seconds that began the age of flight",
-      "summary": "On 17 December 1903 the Wright Flyer made the first sustained flight by a piloted, powered and controlled heavier-than-air aircraft, near Kitty Hawk, North Carolina. The brothers flew it four times that day: Orville's first flight lasted 12 seconds and covered 37 metres, shorter than the wingspan of a Boeing 747, and the fourth, by Wilbur, stayed up for 59 seconds and covered 260 metres. Unoccupied, the machine weighed 274 kg.",
+      "id": "2026-12-23-1",
+      "headline": "SpaceX catches both halves of its Starship rocket",
+      "summary": "Starship flight 16 launched on 21 December 2026, the sixteenth flight of the system. The booster was caught by the launch tower arms at Starbase about six and a half minutes later. Ship 43 came back the next day and was caught as well, about 22.5 hours after launch.",
       "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Wright_Flyer",
-      "publishedAt": "evergreen"
+      "url": "https://en.wikipedia.org/wiki/Starship_flight_16",
+      "publishedAt": "2026-12-22"
     },
     {
-      "id": "technology-1-chip",
-      "headline": "The first microprocessor you could buy",
-      "summary": "The Intel 4004, released on 15 November 1971, was the first in a long line of Intel central processing units. Priced at 60 US dollars, the chip packed 2,300 transistors and ran at a maximum clock rate of 740 kHz.",
+      "id": "2026-12-23-2",
+      "headline": "The NBA approves a new team for Las Vegas",
+      "summary": "The Board of Governors of the National Basketball Association has approved an expansion team in Las Vegas. It goes to an ownership group led by Nancy Walton Laurie and her husband Bill. The team is to begin play in the 2029–30 season.",
       "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Intel_4004",
-      "publishedAt": "evergreen"
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22",
+      "publishedAt": "2026-12-22"
     },
     {
-      "id": "technology-1-canal",
-      "headline": "A staircase of water across an isthmus",
-      "summary": "The Panama Canal is an artificial 82-kilometre waterway that cuts across the narrowest point of the Isthmus of Panama to connect the Caribbean Sea with the Pacific Ocean. It was formally opened on 15 August 1914, with the passage of the cargo ship SS Ancon. Locks at each end lift ships up to Gatun Lake, 26 metres above sea level, and lower them again on the other side.",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Panama_Canal",
-      "publishedAt": "evergreen"
+      "id": "2026-12-23-3",
+      "headline": "A royal burial shaft is uncovered at Saqqara",
+      "summary": "Archaeologists have uncovered a royal burial complex thirty-six feet beneath the desert sands of Saqqara in Egypt, tied to the family of the pharaoh Ramses II. The shaft holds three sarcophagi dating back roughly 3,200 years to the 19th Dynasty. One is engraved with the royal titles of Queen Isetnofret I and two bear the name of her son, Prince Khaemwaset.",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/archaeologists-in-egypt-unearthed-a-3200-year-old-burial-shaft-and-three-sarcophagi-linked-to-the-royal-family-of-ramses-ii-180990106/",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "id": "2026-12-23-4",
+      "headline": "White-tailed deer give off light of their own",
+      "summary": "Tests on white-tailed deer found that their tails, the glands between their toes and the glands inside their hind legs give off light. The gleam peaked in autumn and faded during the winter. Autumn is the main breeding season for the deer, so researchers think the glow may be a signal.",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/rudolph-the-red-nosed-reindeer-isnt-that-far-fetched-white-tailed-deer-seem-to-glow-at-twilight-but-humans-typically-cant-see-it-180990093/",
+      "publishedAt": "2026-12-22"
     }
   ],
   "seeds": {
-    "technology-1-flyer": [
+    "2026-12-23-1": [
       "quiz:1",
-      "quiz:2",
-      "word"
-    ],
-    "technology-1-canal": [
-      "quiz:3"
-    ],
-    "technology-1-chip": [
-      "quiz:4",
       "quiz:5",
       "letters",
-      "crossword:4 Across"
+      "crossword:1 Down"
+    ],
+    "2026-12-23-2": [
+      "quiz:2"
+    ],
+    "2026-12-23-3": [
+      "quiz:3",
+      "word"
+    ],
+    "2026-12-23-4": [
+      "quiz:4"
     ]
-  }
+  },
+  "publishedAt": "2026-12-23T02:23:48.580247Z"
 }

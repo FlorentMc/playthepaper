@@ -1,0 +1,21 @@
+{
+  "id": "word-2026-12-23-en-v2",
+  "game": "word",
+  "editionDate": "2026-12-23",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "dictionaryVersion": "enable1-2026-09",
+  "payload": {
+    "length": 6,
+    "firstLetter": "B",
+    "maxGuesses": 6,
+    "teaser": "Today's word comes from a story about a royal find beneath the sands of Saqqara."
+  },
+  "reveal": {
+    "answer": "BURIAL",
+    "storyId": "2026-12-23-3",
+    "excerpt": "On December 21, Egyptian officials in a statement announced the discovery of the burial shaft containing three sarcophagi dating back roughly 3,200 years to ancient Egypt’s 19th Dynasty."
+  },
+  "storyId": "2026-12-23-3"
+}
