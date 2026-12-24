@@ -1,0 +1,54 @@
+{
+  "id": "letters-2026-12-24-en-v2",
+  "game": "letters",
+  "editionDate": "2026-12-24",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "dictionaryVersion": "enable1-en50k-2026-09",
+  "payload": {
+    "center": "N",
+    "outer": "ABEQTU",
+    "minLength": 4,
+    "teaser": "Today's letters come from a story about a mosaic of flowers and nymphs in northern Greece."
+  },
+  "reveal": {
+    "answers": [
+      "ANNA",
+      "ANTE",
+      "ANTENNA",
+      "ANTENNAE",
+      "AUNT",
+      "BANANA",
+      "BANE",
+      "BANQUET",
+      "BATTEN",
+      "BEAN",
+      "BEATEN",
+      "BEEN",
+      "BENE",
+      "BENNET",
+      "BENT",
+      "BUNT",
+      "BUTANE",
+      "EATEN",
+      "NANA",
+      "NEAT",
+      "NENE",
+      "QUEEN",
+      "TAUNT",
+      "TEEN",
+      "TENANT",
+      "TENT",
+      "TUNA",
+      "TUNE"
+    ],
+    "pangrams": [
+      "BANQUET"
+    ],
+    "maxScore": 96,
+    "storyId": "2026-12-24-4",
+    "excerpt": "The mosaic depicts a garden of blooming flowers and gold-adorned nymphs. Led by archaeologist Angeliki Kottaridi, the dig unearthed the artwork inside a grand banquet hall just as the 2026 field season wrapped up."
+  },
+  "storyId": "2026-12-24-4"
+}

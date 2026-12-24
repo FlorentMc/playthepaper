@@ -1,0 +1,152 @@
+{
+  "slug": "2026-12-24",
+  "label": "Today",
+  "stories": [
+    {
+      "id": "2026-12-24-1",
+      "headline": "North American cinemas are set to pass $10 billion",
+      "summary": "Rentrak, which tracks cinema ticket sales, reports that the North American box office will surpass the $10 billion revenue mark. It would be the first time since 2019, the year before the COVID-19 pandemic.",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "id": "2026-12-24-2",
+      "headline": "Kenya raises the penalties for supplying banned substances",
+      "summary": "Kenyan president William Ruto has signed amendments to the country's anti-doping law. Anyone who supplies prohibited substances to athletes now faces fines of at least KSh 5 million, about US$38,300, or imprisonment of at least five years, or both.",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "id": "2026-12-24-3",
+      "headline": "The IMF approves a $2 billion loan programme for Senegal",
+      "summary": "The International Monetary Fund has approved a US$2 billion loan programme for Senegal, to run for three years. It is meant to address the country's economic and financial difficulties, and an initial disbursement of $365.6 million has been authorised.",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "id": "2026-12-24-4",
+      "headline": "A pebble mosaic turns up at Aristotle's old school",
+      "summary": "Archaeologists in northern Greece have unearthed a floor mosaic of natural pebbles, roughly 1,615 square feet in size, at the school where Aristotle is widely believed to have taught a young Alexander the Great. Greece's Ministry of Culture says the artwork was found inside a grand banquet hall at the royal gymnasium of Mieza, near the modern town of Naousa.",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/archaeologists-in-greece-unearthed-a-pebble-mosaic-floor-of-blooming-flowers-and-nymphs-at-the-gymnasium-where-aristotle-tutored-alexander-the-great-180990113/",
+      "publishedAt": "2026-12-23"
+    }
+  ],
+  "quiz": {
+    "payload": {
+      "questions": [
+        {
+          "lead": "Rentrak, which tracks cinema ticket sales, has reported on the North American box office this year. Its takings are about to pass a round revenue mark for the first time since 2019, the year before the COVID-19 pandemic.",
+          "prompt": "Which revenue mark will the North American box office surpass?",
+          "options": ["$1 billion", "$5 billion", "$10 billion", "$25 billion"],
+          "level": "easy",
+          "storyId": "2026-12-24-1"
+        },
+        {
+          "lead": "Kenyan president William Ruto has signed amendments to the country's anti-doping law. The changes increase the penalties for supplying prohibited substances to athletes.",
+          "prompt": "What is the shortest prison term the amended law sets for that offence?",
+          "options": ["One year", "Five years", "Ten years", "Twenty years"],
+          "level": "easy",
+          "storyId": "2026-12-24-2"
+        },
+        {
+          "lead": "The International Monetary Fund has approved a new three-year loan programme for Senegal, to address the country's economic and financial difficulties.",
+          "prompt": "How large is the loan programme the Fund approved?",
+          "options": ["US$200 million", "US$2 billion", "US$20 billion", "US$200 billion"],
+          "level": "easy",
+          "storyId": "2026-12-24-3"
+        },
+        {
+          "lead": "Greece's Ministry of Culture has announced the discovery of a pebble mosaic floor at the royal gymnasium of Mieza, near the modern town of Naousa. The site is widely held to be the school where a young Alexander the Great was taught.",
+          "prompt": "Which philosopher is believed to have taught Alexander the Great there?",
+          "options": ["Aristotle", "Plato", "Pythagoras", "Socrates"],
+          "level": "medium",
+          "storyId": "2026-12-24-4"
+        },
+        {
+          "lead": "The mosaic depicts a garden of blooming flowers and gold-adorned nymphs, laid in natural pebbles. Archaeologists uncovered it in northern Greece as the 2026 field season wrapped up.",
+          "prompt": "Roughly how large is the mosaic floor?",
+          "options": ["About 160 square feet", "About 1,615 square feet", "About 16,000 square feet", "About 160,000 square feet"],
+          "level": "hard",
+          "storyId": "2026-12-24-4"
+        }
+      ],
+      "wagerQuestion": 4
+    },
+    "reveal": {
+      "answers": [2, 1, 1, 0, 1],
+      "explanations": [
+        "The mark is $10 billion, reported by the ticket-sales tracker Rentrak. The North American box office last passed it in 2019, the year before the COVID-19 pandemic.",
+        "The amended law sets imprisonment of at least five years. It also allows fines of at least KSh 5 million, about US$38,300, or both a fine and a prison term.",
+        "The programme is worth US$2 billion and runs for three years. The Fund has authorised an initial disbursement of $365.6 million.",
+        "Aristotle is widely believed to have taught a young Alexander the Great at Mieza. The mosaic floor was found inside a grand banquet hall there, as the 2026 field season wrapped up.",
+        "The floor covers roughly 1,615 square feet. It is laid in natural pebbles and depicts a garden of blooming flowers and gold-adorned nymphs."
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22",
+        "excerpt": "Rentrak reports that the North American box office will surpass $10 billion revenue mark for the first time since 2019, a year before the COVID-19 pandemic."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22",
+        "excerpt": "Kenyan president William Ruto signs amendments to the country's anti-doping law to increase penalties for supplying prohibited substances to athletes to fines of at least KSh 5 million (US$38,300), imprisonment of at least five years, or both."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22",
+        "excerpt": "The International Monetary Fund approves a US$2 billion, three-year loan programme for Senegal to address its economic and financial difficulties, authorizing an initial disbursement of $365.6 million."
+      },
+      {
+        "publisher": "Smithsonian Magazine",
+        "url": "https://www.smithsonianmag.com/smart-news/archaeologists-in-greece-unearthed-a-pebble-mosaic-floor-of-blooming-flowers-and-nymphs-at-the-gymnasium-where-aristotle-tutored-alexander-the-great-180990113/",
+        "excerpt": "Archaeologists in northern Greece have unearthed a roughly 1,615-square-foot floor mosaic of colorful, natural pebbles at the school where Aristotle is widely believed to have taught a young Alexander the Great."
+      }
+    ]
+  },
+  "seeds": {
+    "word": {
+      "answer": "PEBBLE",
+      "storyId": "2026-12-24-4",
+      "teaser": "Today's word comes from a story about a mosaic floor found at an ancient Greek school.",
+      "excerpt": "At Mieza, the pebble artwork decorated an andron, a men’s banquet hall where dining was paired with philosophical debate and rhetorical training."
+    },
+    "letters": {
+      "pangram": "BANQUET",
+      "storyId": "2026-12-24-4",
+      "teaser": "Today's letters come from a story about a mosaic of flowers and nymphs in northern Greece.",
+      "excerpt": "The mosaic depicts a garden of blooming flowers and gold-adorned nymphs. Led by archaeologist Angeliki Kottaridi, the dig unearthed the artwork inside a grand banquet hall just as the 2026 field season wrapped up."
+    },
+    "crossword": [
+      {
+        "answer": "MARK",
+        "clue": "A revenue level North American cinemas are about to pass",
+        "storyId": "2026-12-24-1",
+        "excerpt": "Rentrak reports that the North American box office will surpass $10 billion revenue mark for the first time since 2019, a year before the COVID-19 pandemic."
+      },
+      {
+        "answer": "FINES",
+        "clue": "Money penalties now starting at KSh 5 million in Kenya",
+        "storyId": "2026-12-24-2",
+        "excerpt": "Kenyan president William Ruto signs amendments to the country's anti-doping law to increase penalties for supplying prohibited substances to athletes to fines of at least KSh 5 million (US$38,300), imprisonment of at least five years, or both."
+      },
+      {
+        "answer": "LOAN",
+        "clue": "What the IMF approved for Senegal, to run for three years",
+        "storyId": "2026-12-24-3",
+        "excerpt": "The International Monetary Fund approves a US$2 billion, three-year loan programme for Senegal to address its economic and financial difficulties, authorizing an initial disbursement of $365.6 million."
+      },
+      {
+        "answer": "TOWN",
+        "clue": "Naousa, the modern one nearest the ruins at Mieza",
+        "storyId": "2026-12-24-4",
+        "excerpt": "In a statement this week, Greece’s Ministry of Culture announced the discovery at the mid-4th-century B.C.E. royal gymnasium of Mieza, near the modern town of Naousa."
+      }
+    ]
+  }
+}

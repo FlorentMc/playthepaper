@@ -1,0 +1,21 @@
+{
+  "id": "word-2026-12-24-en-v2",
+  "game": "word",
+  "editionDate": "2026-12-24",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "dictionaryVersion": "enable1-2026-09",
+  "payload": {
+    "length": 6,
+    "firstLetter": "P",
+    "maxGuesses": 6,
+    "teaser": "Today's word comes from a story about a mosaic floor found at an ancient Greek school."
+  },
+  "reveal": {
+    "answer": "PEBBLE",
+    "storyId": "2026-12-24-4",
+    "excerpt": "At Mieza, the pebble artwork decorated an andron, a men’s banquet hall where dining was paired with philosophical debate and rhetorical training."
+  },
+  "storyId": "2026-12-24-4"
+}

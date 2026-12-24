@@ -1,57 +1,68 @@
 {
   "date": "2026-12-24",
-  "kind": "evergreen",
-  "label": "Evergreen · Culture",
-  "version": 1,
+  "kind": "news",
+  "label": "Today",
+  "version": 2,
   "puzzles": [
-    "word-2026-12-24-en-v1",
+    "word-2026-12-24-en-v2",
     "sudoku-2026-12-24-en-easy-v1",
     "sudoku-2026-12-24-en-medium-v1",
     "sudoku-2026-12-24-en-hard-v1",
-    "letters-2026-12-24-en-v1",
-    "crossword-2026-12-24-en-v1",
-    "quiz-2026-12-24-en-v1"
+    "letters-2026-12-24-en-v2",
+    "crossword-2026-12-24-en-v2",
+    "quiz-2026-12-24-en-v2"
   ],
   "stories": [
     {
-      "id": "culture-1-monalisa",
-      "headline": "A small panel that has hung in the Louvre since 1797",
-      "summary": "Leonardo da Vinci painted the Mona Lisa in oil on a white poplar panel, probably between 1503 and 1506, though he may have kept working on it as late as 1517. King Francis I of France acquired it after Leonardo's death in 1519, and it has normally been on display at the Louvre in Paris since 1797.",
+      "id": "2026-12-24-1",
+      "headline": "North American cinemas are set to pass $10 billion",
+      "summary": "Rentrak, which tracks cinema ticket sales, reports that the North American box office will surpass the $10 billion revenue mark. It would be the first time since 2019, the year before the COVID-19 pandemic.",
       "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Mona_Lisa",
-      "publishedAt": "evergreen"
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22",
+      "publishedAt": "2026-12-22"
     },
     {
-      "id": "culture-1-piano",
-      "headline": "Eighty-eight keys, and the man who built the first of them",
-      "summary": "Most modern pianos have 52 white keys and 36 black keys, a total of 88. The invention of the instrument is credited to Bartolomeo Cristofori of Padua, keeper of the instruments for Ferdinando de' Medici, and an inventory made by the Medici family shows that a piano existed by 1700.",
+      "id": "2026-12-24-2",
+      "headline": "Kenya raises the penalties for supplying banned substances",
+      "summary": "Kenyan president William Ruto has signed amendments to the country's anti-doping law. Anyone who supplies prohibited substances to athletes now faces fines of at least KSh 5 million, about US$38,300, or imprisonment of at least five years, or both.",
       "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Piano",
-      "publishedAt": "evergreen"
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22",
+      "publishedAt": "2026-12-22"
     },
     {
-      "id": "culture-1-tajmahal",
-      "headline": "A mausoleum in white marble on the bank of the Yamuna",
-      "summary": "The Taj Mahal is an ivory-white marble mausoleum on the right bank of the river Yamuna in Agra, commissioned in 1631 by the Mughal emperor Shah Jahan to house the tomb of his late wife, Mumtaz Mahal. The mausoleum was completed in 1648, and its most striking feature is the 23-metre-high marble dome above the tomb.",
+      "id": "2026-12-24-3",
+      "headline": "The IMF approves a $2 billion loan programme for Senegal",
+      "summary": "The International Monetary Fund has approved a US$2 billion loan programme for Senegal, to run for three years. It is meant to address the country's economic and financial difficulties, and an initial disbursement of $365.6 million has been authorised.",
       "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Taj_Mahal",
-      "publishedAt": "evergreen"
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "id": "2026-12-24-4",
+      "headline": "A pebble mosaic turns up at Aristotle's old school",
+      "summary": "Archaeologists in northern Greece have unearthed a floor mosaic of natural pebbles, roughly 1,615 square feet in size, at the school where Aristotle is widely believed to have taught a young Alexander the Great. Greece's Ministry of Culture says the artwork was found inside a grand banquet hall at the royal gymnasium of Mieza, near the modern town of Naousa.",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/archaeologists-in-greece-unearthed-a-pebble-mosaic-floor-of-blooming-flowers-and-nymphs-at-the-gymnasium-where-aristotle-tutored-alexander-the-great-180990113/",
+      "publishedAt": "2026-12-23"
     }
   ],
   "seeds": {
-    "culture-1-monalisa": [
+    "2026-12-24-1": [
       "quiz:1",
+      "crossword:5 Down"
+    ],
+    "2026-12-24-2": [
+      "quiz:2"
+    ],
+    "2026-12-24-3": [
+      "quiz:3"
+    ],
+    "2026-12-24-4": [
       "quiz:4",
-      "letters"
-    ],
-    "culture-1-piano": [
-      "quiz:2",
-      "quiz:3",
-      "crossword:1 Down"
-    ],
-    "culture-1-tajmahal": [
       "quiz:5",
-      "word"
+      "word",
+      "letters"
     ]
-  }
+  },
+  "publishedAt": "2026-12-24T02:24:44.330048Z"
 }
