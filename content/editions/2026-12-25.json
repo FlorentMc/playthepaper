@@ -1,57 +1,58 @@
 {
   "date": "2026-12-25",
-  "kind": "evergreen",
-  "label": "Evergreen · Discovery",
-  "version": 1,
+  "kind": "news",
+  "label": "Today",
+  "version": 2,
   "puzzles": [
-    "word-2026-12-25-en-v1",
+    "word-2026-12-25-en-v2",
     "sudoku-2026-12-25-en-easy-v1",
     "sudoku-2026-12-25-en-medium-v1",
     "sudoku-2026-12-25-en-hard-v1",
-    "letters-2026-12-25-en-v1",
-    "crossword-2026-12-25-en-v1",
-    "quiz-2026-12-25-en-v1"
+    "letters-2026-12-25-en-v2",
+    "crossword-2026-12-25-en-v2",
+    "quiz-2026-12-25-en-v2"
   ],
   "stories": [
     {
-      "id": "discovery-1-penicillin",
-      "headline": "A contaminated plate, a holiday, and the first antibiotic",
-      "summary": "On 3 September 1928, Alexander Fleming returned to his laboratory from a holiday with his family in Suffolk and noticed that one of the culture plates he had left on a bench was contaminated with a fungus, and that the staphylococci around it had been destroyed. He shared the 1945 Nobel Prize in Physiology or Medicine with Howard Florey and Ernst Chain for the discovery of penicillin.",
+      "id": "2026-12-25-1",
+      "headline": "China and the United States extend their trade truce",
+      "summary": "The two countries have agreed to keep their trade truce running for another six months. Existing tariff rates are maintained until 10 July 2027, under the Busan Agreement.",
       "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Alexander_Fleming",
-      "publishedAt": "evergreen"
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23",
+      "publishedAt": "2026-12-23"
     },
     {
-      "id": "discovery-1-deep",
-      "headline": "The deepest point in the ocean, measured to the metre",
-      "summary": "The Challenger Deep is the deepest known point of the seabed, lying in the western Pacific at the southern end of the Mariana Trench. A 2021 study put its depth at 10,935 metres, give or take about six metres. The first descent by any vehicle was made by the United States Navy's bathyscaphe Trieste in January 1960.",
+      "id": "2026-12-25-2",
+      "headline": "Kenya is declared free of Ebola",
+      "summary": "Kenya's Ministry of Health has declared the country Ebola-free. The announcement followed forty-two days with no new infections.",
       "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Challenger_Deep",
-      "publishedAt": "evergreen"
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23",
+      "publishedAt": "2026-12-23"
     },
     {
-      "id": "discovery-1-valley",
-      "headline": "The valley where the pharaohs were laid to rest",
-      "summary": "The Valley of the Kings is a wadi on the west bank of the Nile, opposite Thebes, the modern-day Luxor. For nearly 500 years rock-cut tombs were excavated there for the pharaohs and powerful nobles of Egypt's New Kingdom, and it is now known to contain 65 tombs and chambers. Howard Carter discovered the tomb of Tutankhamun there on 4 November 1922.",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Valley_of_the_Kings",
-      "publishedAt": "evergreen"
+      "id": "2026-12-25-3",
+      "headline": "A study finds no real object could have led the Magi",
+      "summary": "A physicist and historian at MIT simulated more than 1.5 billion possible celestial trajectories, looking for something that could guide travellers and then stop over one place. None came close. The work, published on 17 December in npj Heritage Science, suggests the Star of Bethlehem was a literary device.",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/could-the-star-of-bethlehem-have-been-a-real-celestial-object-a-new-study-suggests-it-would-have-defied-the-laws-of-physics-180990109/",
+      "publishedAt": "2026-12-23"
     }
   ],
   "seeds": {
-    "discovery-1-penicillin": [
+    "2026-12-25-1": [
       "quiz:1",
       "quiz:2",
-      "letters",
       "crossword:1 Down"
     ],
-    "discovery-1-deep": [
-      "quiz:3",
-      "quiz:4",
-      "word"
+    "2026-12-25-2": [
+      "quiz:3"
     ],
-    "discovery-1-valley": [
-      "quiz:5"
+    "2026-12-25-3": [
+      "quiz:4",
+      "quiz:5",
+      "word",
+      "letters"
     ]
-  }
+  },
+  "publishedAt": "2026-12-25T02:25:30.567098Z"
 }

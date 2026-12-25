@@ -1,0 +1,21 @@
+{
+  "id": "word-2026-12-25-en-v2",
+  "game": "word",
+  "editionDate": "2026-12-25",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "dictionaryVersion": "enable1-2026-09",
+  "payload": {
+    "length": 6,
+    "firstLetter": "M",
+    "maxGuesses": 6,
+    "teaser": "Today's word comes from a story about the Star of Bethlehem."
+  },
+  "reveal": {
+    "answer": "METEOR",
+    "storyId": "2026-12-25-3",
+    "excerpt": "Some have proposed a temporary alignment of Jupiter and Saturn, which took on the appearance of a bright star. Others think it was a meteor or an explosive supernova."
+  },
+  "storyId": "2026-12-25-3"
+}

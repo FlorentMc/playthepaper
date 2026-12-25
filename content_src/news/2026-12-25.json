@@ -1,0 +1,180 @@
+{
+  "slug": "2026-12-25",
+  "label": "Today",
+  "stories": [
+    {
+      "id": "2026-12-25-1",
+      "headline": "China and the United States extend their trade truce",
+      "summary": "The two countries have agreed to keep their trade truce running for another six months. Existing tariff rates are maintained until 10 July 2027, under the Busan Agreement.",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "id": "2026-12-25-2",
+      "headline": "Kenya is declared free of Ebola",
+      "summary": "Kenya's Ministry of Health has declared the country Ebola-free. The announcement followed forty-two days with no new infections.",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "id": "2026-12-25-3",
+      "headline": "A study finds no real object could have led the Magi",
+      "summary": "A physicist and historian at MIT simulated more than 1.5 billion possible celestial trajectories, looking for something that could guide travellers and then stop over one place. None came close. The work, published on 17 December in npj Heritage Science, suggests the Star of Bethlehem was a literary device.",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/could-the-star-of-bethlehem-have-been-a-real-celestial-object-a-new-study-suggests-it-would-have-defied-the-laws-of-physics-180990109/",
+      "publishedAt": "2026-12-23"
+    }
+  ],
+  "quiz": {
+    "payload": {
+      "questions": [
+        {
+          "lead": "China and the United States have held off higher tariffs on each other through a series of temporary agreements. On 23 December the two sides agreed to keep that arrangement running for a further stretch.",
+          "prompt": "How long is the latest extension to the trade truce?",
+          "options": [
+            "Six weeks",
+            "Three months",
+            "Six months",
+            "Two years"
+          ],
+          "level": "easy",
+          "storyId": "2026-12-25-1"
+        },
+        {
+          "lead": "The extension leaves the tariff rates already in force untouched rather than lowering them. A date was given for how long that will hold.",
+          "prompt": "Until when are the existing tariff rates maintained?",
+          "options": [
+            "10 January 2027",
+            "10 April 2027",
+            "10 July 2027",
+            "10 October 2027"
+          ],
+          "level": "easy",
+          "storyId": "2026-12-25-1"
+        },
+        {
+          "lead": "Kenya's health ministry has been counting the days since the last confirmed infection in the country. Once the count reached the figure set for Ebola, it made its announcement.",
+          "prompt": "How many days without a new infection did Kenya record before making the declaration?",
+          "options": [
+            "Fourteen",
+            "Twenty-one",
+            "Forty-two",
+            "Ninety"
+          ],
+          "level": "easy",
+          "storyId": "2026-12-25-2"
+        },
+        {
+          "lead": "Astronomers and historians have argued for centuries about the Star of Bethlehem. A physicist at MIT tried to settle it by simulating how a real object could cross the sky and then stop over one spot.",
+          "prompt": "Roughly how many possible celestial trajectories did the study simulate?",
+          "options": [
+            "1.5 million",
+            "15 million",
+            "150 million",
+            "1.5 billion"
+          ],
+          "level": "medium",
+          "storyId": "2026-12-25-3"
+        },
+        {
+          "lead": "The study also asked whether ancient writers had ever recorded anything behaving that way. It worked through a set of Greek astronomical texts spanning several centuries.",
+          "prompt": "How many Greek astronomical works did the study examine?",
+          "options": [
+            "12",
+            "24",
+            "48",
+            "96"
+          ],
+          "level": "hard",
+          "storyId": "2026-12-25-3"
+        }
+      ],
+      "wagerQuestion": 4
+    },
+    "reveal": {
+      "answers": [
+        2,
+        2,
+        2,
+        3,
+        1
+      ],
+      "explanations": [
+        "The truce was extended by six months. It runs under the Busan Agreement reached between the two countries.",
+        "The rates already in force are maintained until 10 July 2027. Nothing changes for either side before then.",
+        "Kenya declared itself Ebola-free after forty-two days with no new infections. The declaration came from the country's Ministry of Health.",
+        "The study simulated more than 1.5 billion possible celestial trajectories. Its author concluded that the Christmas Star's journey across the sky never happened.",
+        "The study examined 24 Greek astronomical works. They were written between the fourth century B.C.E. and the fourth century C.E."
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23",
+        "excerpt": "United States president Donald Trump announces that China and the U.S. have agreed to extend their trade truce under the Busan Agreement for six months, maintaining existing tariff rates until July 10, 2027."
+      },
+      {
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23",
+        "excerpt": "Kenya's Ministry of Health declares the country Ebola-free after forty-two days of no new infections."
+      },
+      {
+        "publisher": "Smithsonian Magazine",
+        "url": "https://www.smithsonianmag.com/smart-news/could-the-star-of-bethlehem-have-been-a-real-celestial-object-a-new-study-suggests-it-would-have-defied-the-laws-of-physics-180990109/",
+        "excerpt": "But an MIT physicist and historian who simulated more than 1.5 billion possible celestial trajectories suspects the Christmas Star’s journey across the sky never happened."
+      },
+      {
+        "publisher": "Smithsonian Magazine",
+        "url": "https://www.smithsonianmag.com/smart-news/could-the-star-of-bethlehem-have-been-a-real-celestial-object-a-new-study-suggests-it-would-have-defied-the-laws-of-physics-180990109/",
+        "excerpt": "He examined 24 Greek astronomical works written between the fourth century B.C.E. and the fourth century C.E., looking for instances in which the authors described objects behaving like the Star of Bethlehem."
+      },
+      {
+        "publisher": "Smithsonian Magazine",
+        "url": "https://www.smithsonianmag.com/smart-news/could-the-star-of-bethlehem-have-been-a-real-celestial-object-a-new-study-suggests-it-would-have-defied-the-laws-of-physics-180990109/",
+        "excerpt": "Because of those findings, published December 17 in the journal npj Heritage Science, he suggests that the Star of Bethlehem was likely a literary device."
+      }
+    ]
+  },
+  "seeds": {
+    "word": {
+      "answer": "METEOR",
+      "storyId": "2026-12-25-3",
+      "teaser": "Today's word comes from a story about the Star of Bethlehem.",
+      "excerpt": "Some have proposed a temporary alignment of Jupiter and Saturn, which took on the appearance of a bright star. Others think it was a meteor or an explosive supernova."
+    },
+    "letters": {
+      "pangram": "ORBITING",
+      "storyId": "2026-12-25-3",
+      "teaser": "Today's letters come from a story about the Star of Bethlehem.",
+      "excerpt": "To find out, Adair simulated about 529 million routes of objects orbiting the sun between 12 and 1 B.C.E. to cover various proposed dates for the birth of Christ."
+    },
+    "crossword": [
+      {
+        "answer": "TRADE",
+        "clue": "What China and the United States have a six-month truce on",
+        "storyId": "2026-12-25-1",
+        "excerpt": "United States president Donald Trump announces that China and the U.S. have agreed to extend their trade truce under the Busan Agreement for six months, maintaining existing tariff rates until July 10, 2027."
+      },
+      {
+        "answer": "FORTY",
+        "clue": "Two short of the run of clear days Kenya counted",
+        "storyId": "2026-12-25-2",
+        "excerpt": "Kenya's Ministry of Health declares the country Ebola-free after forty-two days of no new infections."
+      },
+      {
+        "answer": "COMET",
+        "clue": "Icy visitor once read as a bad omen, and one candidate for the star",
+        "storyId": "2026-12-25-3",
+        "excerpt": "Last year, for instance, NASA planetary scientist Mark Matney proposed that the star was the same comet recorded by Chinese observers in 5 B.C.E."
+      },
+      {
+        "answer": "ORBIT",
+        "clue": "Path round the sun that none of the simulated objects could match",
+        "storyId": "2026-12-25-3",
+        "excerpt": "No orbit fit the bill, even when Adair widened the stretch of sky in which the star could appear and reduced the required guidance time to 15 minutes."
+      }
+    ]
+  }
+}
