@@ -1,0 +1,120 @@
+{
+  "id": "crossword-2026-12-26-en-v2",
+  "game": "crossword",
+  "editionDate": "2026-12-26",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "dictionaryVersion": "enable1-2026-09",
+  "payload": {
+    "size": 5,
+    "grid": [
+      "...##",
+      "...##",
+      ".....",
+      "##...",
+      "##..."
+    ],
+    "clues": {
+      "across": [
+        {
+          "number": 1,
+          "row": 0,
+          "col": 0,
+          "length": 3,
+          "clue": "It has pulled back from Greenland's summer coast",
+          "storyId": "2026-12-26-3"
+        },
+        {
+          "number": 4,
+          "row": 1,
+          "col": 0,
+          "length": 3,
+          "clue": "Government levy"
+        },
+        {
+          "number": 5,
+          "row": 2,
+          "col": 0,
+          "length": 5,
+          "clue": "Not bending"
+        },
+        {
+          "number": 8,
+          "row": 3,
+          "col": 2,
+          "length": 3,
+          "clue": "Fib"
+        },
+        {
+          "number": 9,
+          "row": 4,
+          "col": 2,
+          "length": 3,
+          "clue": "Conclusion"
+        }
+      ],
+      "down": [
+        {
+          "number": 1,
+          "row": 0,
+          "col": 0,
+          "length": 3,
+          "clue": "Belonging to that thing"
+        },
+        {
+          "number": 2,
+          "row": 0,
+          "col": 1,
+          "length": 3,
+          "clue": "Feline pet"
+        },
+        {
+          "number": 3,
+          "row": 0,
+          "col": 2,
+          "length": 5,
+          "clue": "Banishment"
+        },
+        {
+          "number": 6,
+          "row": 2,
+          "col": 3,
+          "length": 3,
+          "clue": "Kind of whale now gathering off East Greenland",
+          "storyId": "2026-12-26-3"
+        },
+        {
+          "number": 7,
+          "row": 2,
+          "col": 4,
+          "length": 3,
+          "clue": "Gave food to"
+        }
+      ]
+    },
+    "teaser": "Two of today's clues come from the news."
+  },
+  "reveal": {
+    "solution": [
+      "ICE##",
+      "TAX##",
+      "STIFF",
+      "##LIE",
+      "##END"
+    ],
+    "seeded": [
+      {
+        "label": "1 Across",
+        "storyId": "2026-12-26-3",
+        "excerpt": "Since the 1990s, sea surface temperatures east of Greenland have increased by approximately 2°C. Beginning in the mid-2000s, the northern boundary of open water during summer expanded considerably as the sea ice retreated, leaving much less pack ice along Greenland's eastern coastline."
+      },
+      {
+        "label": "6 Down",
+        "storyId": "2026-12-26-3",
+        "excerpt": "This has led to regular mixed 'feeding frenzies' of fin whales, humpback whales, and common minke whales - species which historically were only rarely observed in coastal East Greenland."
+      }
+    ]
+  },
+  "storyId": "2026-12-26-3"
+}

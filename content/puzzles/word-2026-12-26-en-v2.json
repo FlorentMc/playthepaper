@@ -1,0 +1,21 @@
+{
+  "id": "word-2026-12-26-en-v2",
+  "game": "word",
+  "editionDate": "2026-12-26",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "dictionaryVersion": "enable1-2026-09",
+  "payload": {
+    "length": 6,
+    "firstLetter": "A",
+    "maxGuesses": 6,
+    "teaser": "Today's word comes from a story about whales feeding off East Greenland."
+  },
+  "reveal": {
+    "answer": "ARCTIC",
+    "storyId": "2026-12-26-3",
+    "excerpt": "Researchers have discovered that thousands of baleen whales are taking advantage of abundant new feeding opportunities in the Greenland Sea, which lies east of Greenland and extends north of the Arctic Circle."
+  },
+  "storyId": "2026-12-26-3"
+}

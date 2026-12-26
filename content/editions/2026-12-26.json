@@ -1,57 +1,59 @@
 {
   "date": "2026-12-26",
-  "kind": "evergreen",
-  "label": "Evergreen · Everyday",
-  "version": 1,
+  "kind": "news",
+  "label": "Today",
+  "version": 2,
   "puzzles": [
-    "word-2026-12-26-en-v1",
+    "word-2026-12-26-en-v2",
     "sudoku-2026-12-26-en-easy-v1",
     "sudoku-2026-12-26-en-medium-v1",
     "sudoku-2026-12-26-en-hard-v1",
-    "letters-2026-12-26-en-v1",
-    "crossword-2026-12-26-en-v1",
-    "quiz-2026-12-26-en-v1"
+    "letters-2026-12-26-en-v2",
+    "crossword-2026-12-26-en-v2",
+    "quiz-2026-12-26-en-v2"
   ],
   "stories": [
     {
-      "id": "everyday-1-pencil",
-      "headline": "Why there has never been any lead in a pencil",
-      "summary": "The black core of a pencil is graphite and has never contained the element lead. In 1565 a large deposit of graphite was discovered at Borrowdale in Cumbria; in 1795 Nicolas-Jacques Conté found a way to mix powdered graphite with clay and fire the rods in a kiln, and on 30 March 1858 Hymen Lipman received the first patent for attaching an eraser to the end of a pencil.",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Pencil",
-      "publishedAt": "evergreen"
+      "id": "2026-12-26-1",
+      "headline": "Spacewalkers start replacing a failed pump on the space station",
+      "summary": "Two astronauts worked outside the International Space Station for 6 hours and 20 minutes. They removed two of the four fluid lines that carry ammonia to a failed cooling pump. It was the 287th spacewalk in support of the station's assembly, maintenance and upgrades.",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
+      "publishedAt": "2026-12-24"
     },
     {
-      "id": "everyday-1-dominoes",
-      "headline": "Every tile in the box: the arithmetic of a domino set",
-      "summary": "The traditional European domino set consists of 28 tiles, also known as bones, stones or simply dominoes, featuring every combination of spot counts from zero to six. Larger sets extend the idea: a double-nine set has 55 tiles and a double-twelve set 91.",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Dominoes",
-      "publishedAt": "evergreen"
+      "id": "2026-12-26-2",
+      "headline": "White patches spread on more Sistine Chapel frescoes",
+      "summary": "A tour guide was the first to spot new patches of white film on the south wall of the Sistine Chapel, opposite the Last Judgment. They were seen again during the Solemn Vespers on 18 December. The blotches cleaned off the Last Judgment earlier this year were a salt left by visitors' sweat.",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/a-tour-guide-spotted-patches-of-white-grime-spreading-on-the-frescoes-of-the-sistine-chapel-months-after-michelangleo-last-judgment-was-cleansed-180990108/",
+      "publishedAt": "2026-12-23"
     },
     {
-      "id": "everyday-1-greenwich",
-      "headline": "The hill where the world's clocks are set",
-      "summary": "The Royal Observatory, Greenwich, stands on a hill in Greenwich Park in south-east London, overlooking the River Thames. It was commissioned by King Charles II in 1675, and because the Prime Meridian passed through it, it gave its name to Greenwich Mean Time. The meridian was adopted as the world's Prime Meridian at the International Meridian Conference in Washington on 22 October 1884.",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Royal_Observatory,_Greenwich",
-      "publishedAt": "evergreen"
+      "id": "2026-12-26-3",
+      "headline": "Thousands of whales are now feeding off East Greenland",
+      "summary": "Researchers estimate about 16,000 baleen whales fed in the Greenland Sea during the summer of 2024. Fin, humpback and common minke whales were once only rarely seen along that coast. Sea surface temperatures east of Greenland have risen by about 2°C since the 1990s, and the summer sea ice has pulled back.",
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
+      "publishedAt": "2026-12-25"
     }
   ],
   "seeds": {
-    "everyday-1-pencil": [
+    "2026-12-26-1": [
       "quiz:1",
-      "quiz:5",
-      "word"
-    ],
-    "everyday-1-dominoes": [
       "quiz:2",
-      "quiz:3",
       "letters"
     ],
-    "everyday-1-greenwich": [
+    "2026-12-26-2": [
+      "quiz:3"
+    ],
+    "2026-12-26-3": [
       "quiz:4",
-      "crossword:3 Down"
+      "quiz:5",
+      "word",
+      "crossword:1 Across",
+      "crossword:6 Down"
     ]
-  }
+  },
+  "publishedAt": "2026-12-26T02:28:46.837Z"
 }

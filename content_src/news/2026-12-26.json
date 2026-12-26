@@ -1,0 +1,200 @@
+{
+  "slug": "2026-12-26",
+  "label": "Today",
+  "stories": [
+    {
+      "id": "2026-12-26-1",
+      "headline": "Spacewalkers start replacing a failed pump on the space station",
+      "summary": "Two astronauts worked outside the International Space Station for 6 hours and 20 minutes. They removed two of the four fluid lines that carry ammonia to a failed cooling pump. It was the 287th spacewalk in support of the station's assembly, maintenance and upgrades.",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
+      "publishedAt": "2026-12-24"
+    },
+    {
+      "id": "2026-12-26-2",
+      "headline": "White patches spread on more Sistine Chapel frescoes",
+      "summary": "A tour guide was the first to spot new patches of white film on the south wall of the Sistine Chapel, opposite the Last Judgment. They were seen again during the Solemn Vespers on 18 December. The blotches cleaned off the Last Judgment earlier this year were a salt left by visitors' sweat.",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/a-tour-guide-spotted-patches-of-white-grime-spreading-on-the-frescoes-of-the-sistine-chapel-months-after-michelangleo-last-judgment-was-cleansed-180990108/",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "id": "2026-12-26-3",
+      "headline": "Thousands of whales are now feeding off East Greenland",
+      "summary": "Researchers estimate about 16,000 baleen whales fed in the Greenland Sea during the summer of 2024. Fin, humpback and common minke whales were once only rarely seen along that coast. Sea surface temperatures east of Greenland have risen by about 2°C since the 1990s, and the summer sea ice has pulled back.",
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
+      "publishedAt": "2026-12-25"
+    }
+  ],
+  "quiz": {
+    "payload": {
+      "questions": [
+        {
+          "lead": "Two crew members went outside the International Space Station to begin replacing a cooling unit that had failed. Ground teams tracked how long they were able to stay out.",
+          "prompt": "How long did the spacewalk last?",
+          "options": [
+            "2 hours, 45 minutes",
+            "6 hours, 20 minutes",
+            "9 hours, 10 minutes",
+            "12 hours, 5 minutes"
+          ],
+          "level": "easy",
+          "storyId": "2026-12-26-1"
+        },
+        {
+          "lead": "The failed unit is part of the plumbing that carries heat away from the station's systems. The spacewalkers set about disconnecting the fluid lines running into it.",
+          "prompt": "Which substance do those fluid lines carry?",
+          "options": [
+            "Liquid water",
+            "Oxygen",
+            "Ammonia",
+            "Helium"
+          ],
+          "level": "easy",
+          "storyId": "2026-12-26-1"
+        },
+        {
+          "lead": "Patches of white film have appeared on frescoes in the Sistine Chapel, months after Michelangelo's Last Judgment was cleaned. Conservators already know what the patches taken off that mural were made of.",
+          "prompt": "What were those earlier patches?",
+          "options": [
+            "Soot from candles",
+            "Salt left by visitors' sweat",
+            "Mould from rising damp",
+            "Dust blown up from the floor"
+          ],
+          "level": "easy",
+          "storyId": "2026-12-26-2"
+        },
+        {
+          "lead": "Baleen whales are now gathering along the east coast of Greenland, where fin, humpback and minke whales were once only rarely seen. Researchers put a figure on how many came in the summer of 2024.",
+          "prompt": "Roughly how many baleen whales visited the Greenland Sea that summer?",
+          "options": [
+            "About 1,600",
+            "About 4,000",
+            "About 16,000",
+            "About 60,000"
+          ],
+          "level": "medium",
+          "storyId": "2026-12-26-3"
+        },
+        {
+          "lead": "The whales' arrival follows a long shift in the water itself. Sea surface temperatures east of Greenland have been climbing since the 1990s, and the summer sea ice has pulled back.",
+          "prompt": "By roughly how much have those sea surface temperatures risen?",
+          "options": [
+            "About 0.5°C",
+            "About 2°C",
+            "About 4°C",
+            "About 8°C"
+          ],
+          "level": "hard",
+          "storyId": "2026-12-26-3"
+        }
+      ],
+      "wagerQuestion": 4
+    },
+    "reveal": {
+      "answers": [
+        1,
+        2,
+        1,
+        2,
+        1
+      ],
+      "explanations": [
+        "The spacewalk lasted 6 hours and 20 minutes. In that time the pair removed two of the four quick disconnect fluid lines from the failed pump module.",
+        "The lines carry ammonia, which helps cool the space station's systems. Two of the four were taken off before the spacewalk ended.",
+        "The earlier patches were calcium lactate, a salt formed when lactic acid in visitors' sweat met the calcium carbonate in the plaster. Restorers lifted it away with washi, a traditional Japanese paper made from plant fibres.",
+        "Researchers estimate about 16,000 baleen whales visited the Greenland Sea in the summer of 2024. At least 4,000 were humpbacks, with 6,000 fin whales and 6,000 minke whales alongside them.",
+        "Sea surface temperatures east of Greenland have risen by approximately 2°C since the 1990s. The summer sea ice has retreated with them, leaving much less pack ice along the coast."
+      ]
+    },
+    "sources": [
+      {
+        "publisher": "NASA",
+        "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
+        "excerpt": "During the 6-hour, 20-minute spacewalk, the crew members successfully removed two of four quick disconnect fluid lines from the failed pump module, which carry ammonia used to help cool space station systems."
+      },
+      {
+        "publisher": "NASA",
+        "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
+        "excerpt": "NASA astronaut Anil Menon and CSA (Canadian Space Agency) astronaut Joshua Kutryk concluded their spacewalk outside the International Space Station at 1:42 p.m. EST."
+      },
+      {
+        "publisher": "NASA",
+        "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
+        "excerpt": "Today’s spacewalk was the sixth for Menon and the third for Kutryk. It marked the 287th spacewalk in support of space station assembly, maintenance and upgrades."
+      },
+      {
+        "publisher": "Smithsonian Magazine",
+        "url": "https://www.smithsonianmag.com/smart-news/a-tour-guide-spotted-patches-of-white-grime-spreading-on-the-frescoes-of-the-sistine-chapel-months-after-michelangleo-last-judgment-was-cleansed-180990108/",
+        "excerpt": "But the blotches that were recently removed from the Last Judgment were calcium lactate, a type of salt that formed from lactic acid in visitors’ sweat reacting with calcium carbonate in the plaster walls."
+      },
+      {
+        "publisher": "Smithsonian Magazine",
+        "url": "https://www.smithsonianmag.com/smart-news/a-tour-guide-spotted-patches-of-white-grime-spreading-on-the-frescoes-of-the-sistine-chapel-months-after-michelangleo-last-judgment-was-cleansed-180990108/",
+        "excerpt": "Restorers cleared the build-up from the Last Judgment, which depicts the second coming of Christ and God’s final judgment, by covering it with washi, a traditional Japanese paper made from plant fibers."
+      },
+      {
+        "publisher": "Smithsonian Magazine",
+        "url": "https://www.smithsonianmag.com/smart-news/a-tour-guide-spotted-patches-of-white-grime-spreading-on-the-frescoes-of-the-sistine-chapel-months-after-michelangleo-last-judgment-was-cleansed-180990108/",
+        "excerpt": "A tour guide was the first person to spot the new patches, which are located on the south wall of the chapel opposite from the Last Judgment. They were observed again during a religious service called the Solemn Vespers on December 18."
+      },
+      {
+        "publisher": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
+        "excerpt": "The researchers estimate that at least 4,000 humpback whales, 6,000 fin whales, and 6,000 minke whales visited the Greenland Sea during the summer of 2024, bringing the combined total to approximately 16,000 whales."
+      },
+      {
+        "publisher": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
+        "excerpt": "Since the 1990s, sea surface temperatures east of Greenland have increased by approximately 2°C. Beginning in the mid-2000s, the northern boundary of open water during summer expanded considerably as the sea ice retreated, leaving much less pack ice along Greenland's eastern coastline."
+      },
+      {
+        "publisher": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
+        "excerpt": "This has led to regular mixed 'feeding frenzies' of fin whales, humpback whales, and common minke whales - species which historically were only rarely observed in coastal East Greenland."
+      }
+    ]
+  },
+  "seeds": {
+    "word": {
+      "answer": "ARCTIC",
+      "storyId": "2026-12-26-3",
+      "teaser": "Today's word comes from a story about whales feeding off East Greenland.",
+      "excerpt": "Researchers have discovered that thousands of baleen whales are taking advantage of abundant new feeding opportunities in the Greenland Sea, which lies east of Greenland and extends north of the Arctic Circle."
+    },
+    "letters": {
+      "pangram": "OUTSIDE",
+      "storyId": "2026-12-26-1",
+      "teaser": "Today's letters come from a story about a spacewalk.",
+      "excerpt": "NASA astronaut Anil Menon and CSA (Canadian Space Agency) astronaut Joshua Kutryk concluded their spacewalk outside the International Space Station at 1:42 p.m. EST."
+    },
+    "crossword": [
+      {
+        "answer": "ALTAR",
+        "clue": "The Last Judgment fills the wall behind it",
+        "storyId": "2026-12-26-2",
+        "excerpt": "Earlier this year, experts cleaned and restored the Last Judgment, Michelangelo's mural behind the altar in the Sistine Chapel, for the first time in three decades."
+      },
+      {
+        "answer": "ICE",
+        "clue": "It has pulled back from Greenland's summer coast",
+        "storyId": "2026-12-26-3",
+        "excerpt": "Since the 1990s, sea surface temperatures east of Greenland have increased by approximately 2°C. Beginning in the mid-2000s, the northern boundary of open water during summer expanded considerably as the sea ice retreated, leaving much less pack ice along Greenland's eastern coastline."
+      },
+      {
+        "answer": "FIN",
+        "clue": "Kind of whale now gathering off East Greenland",
+        "storyId": "2026-12-26-3",
+        "excerpt": "This has led to regular mixed 'feeding frenzies' of fin whales, humpback whales, and common minke whales - species which historically were only rarely observed in coastal East Greenland."
+      },
+      {
+        "answer": "BAR",
+        "clue": "Grapple fitting the spacewalkers moved into place",
+        "storyId": "2026-12-26-1",
+        "excerpt": "Prior to completing the spacewalk, the crew disconnected three of five electrical connectors on the failed pump module, loosened bolts on both the failed and spare pump modules, and moved an adjustable grapple bar that will be used to help move both modules between locations on the space station."
+      }
+    ]
+  }
+}
