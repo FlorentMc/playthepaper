@@ -1,0 +1,120 @@
+{
+  "id": "crossword-2026-12-27-en-v2",
+  "game": "crossword",
+  "editionDate": "2026-12-27",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "dictionaryVersion": "enable1-2026-09",
+  "payload": {
+    "size": 5,
+    "grid": [
+      "...##",
+      "....#",
+      ".....",
+      "#....",
+      "##..."
+    ],
+    "clues": {
+      "across": [
+        {
+          "number": 1,
+          "row": 0,
+          "col": 0,
+          "length": 3,
+          "clue": "Perform on stage"
+        },
+        {
+          "number": 4,
+          "row": 1,
+          "col": 0,
+          "length": 4,
+          "clue": "Reward on offer for picking out the right symbol",
+          "storyId": "2026-12-27-3"
+        },
+        {
+          "number": 6,
+          "row": 2,
+          "col": 0,
+          "length": 5,
+          "clue": "Saturn's largest moon"
+        },
+        {
+          "number": 8,
+          "row": 3,
+          "col": 1,
+          "length": 4,
+          "clue": "After the expected time"
+        },
+        {
+          "number": 9,
+          "row": 4,
+          "col": 2,
+          "length": 3,
+          "clue": "Rule of the land"
+        }
+      ],
+      "down": [
+        {
+          "number": 1,
+          "row": 0,
+          "col": 0,
+          "length": 3,
+          "clue": "At the back of a ship"
+        },
+        {
+          "number": 2,
+          "row": 0,
+          "col": 1,
+          "length": 4,
+          "clue": "Spiral"
+        },
+        {
+          "number": 3,
+          "row": 0,
+          "col": 2,
+          "length": 5,
+          "clue": "Sum"
+        },
+        {
+          "number": 5,
+          "row": 1,
+          "col": 3,
+          "length": 4,
+          "clue": "Information a customs system may have let out",
+          "storyId": "2026-12-27-1"
+        },
+        {
+          "number": 7,
+          "row": 2,
+          "col": 4,
+          "length": 3,
+          "clue": "Brand ___"
+        }
+      ]
+    },
+    "teaser": "Two of today's clues come from the news."
+  },
+  "reveal": {
+    "solution": [
+      "ACT##",
+      "FOOD#",
+      "TITAN",
+      "#LATE",
+      "##LAW"
+    ],
+    "seeded": [
+      {
+        "label": "4 Across",
+        "storyId": "2026-12-27-3",
+        "excerpt": "The study involved 22 baboons living at the CNRS Primatology Station in France. Using a touchscreen, the monkeys could select from several tasks that offered food rewards for correctly identifying a symbol."
+      },
+      {
+        "label": "5 Down",
+        "storyId": "2026-12-27-1",
+        "excerpt": "The South Korean customs service reports that a suspected artificial intelligence-assisted cyberattack on its online customs declaration system may have exposed the personal data of approximately 860,000 travellers."
+      }
+    ]
+  },
+  "storyId": "2026-12-27-1"
+}

@@ -1,0 +1,131 @@
+{
+  "id": "quiz-2026-12-27-en-v2",
+  "game": "quiz",
+  "editionDate": "2026-12-27",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "payload": {
+    "questions": [
+      {
+        "lead": "A national customs service has told the public that its online system for declaring goods was broken into, and that the break-in appears to have been helped by artificial intelligence.",
+        "prompt": "Which country's customs service reported the attack?",
+        "options": [
+          "Japan",
+          "Singapore",
+          "South Korea",
+          "Taiwan"
+        ],
+        "level": "easy",
+        "storyId": "2026-12-27-1"
+      },
+      {
+        "lead": "A mathematician has worked with an AI model and announced a claimed proof of one of the most famous unsolved problems in mathematics. Experts think the proof is highly likely to be correct, although no human yet understands all of it.",
+        "prompt": "Which famous hypothesis does the claimed proof concern?",
+        "options": [
+          "The Collatz conjecture",
+          "Goldbach's conjecture",
+          "The Riemann hypothesis",
+          "The twin prime conjecture"
+        ],
+        "level": "easy",
+        "storyId": "2026-12-27-2"
+      },
+      {
+        "lead": "NASA has featured an oil painting of a night sky, made around 1850 by the French artist Jean-François Millet. The stars of Orion shine above a path through faintly lit countryside. A later painter who admired Millet's work made two starry nights of his own.",
+        "prompt": "Which Dutch artist was that admirer?",
+        "options": [
+          "Rembrandt",
+          "Johannes Vermeer",
+          "Piet Mondrian",
+          "Vincent van Gogh"
+        ],
+        "level": "easy",
+        "storyId": "2026-12-27-4"
+      },
+      {
+        "lead": "At a primatology station in France, baboons could use a touchscreen to pick tasks of different difficulty, each offering food for correctly identifying a symbol. Most of them went for the easiest challenge.",
+        "prompt": "How many baboons took part in the study?",
+        "options": [
+          "8",
+          "22",
+          "64",
+          "150"
+        ],
+        "level": "medium",
+        "storyId": "2026-12-27-3"
+      },
+      {
+        "lead": "The proof was published as computer code rather than as pages of prose, which is why experts believe it is highly likely to be correct even though no human has yet read all of it.",
+        "prompt": "How many lines of code does the claimed proof span?",
+        "options": [
+          "More than 17 thousand",
+          "More than 170 thousand",
+          "More than 1.7 million",
+          "More than 17 million"
+        ],
+        "level": "hard",
+        "storyId": "2026-12-27-2"
+      }
+    ],
+    "wagerQuestion": 4
+  },
+  "reveal": {
+    "answers": [
+      2,
+      2,
+      3,
+      1,
+      3
+    ],
+    "explanations": [
+      "It was South Korea's customs service. It says the personal data of approximately 860,000 travellers may have been exposed.",
+      "The answer is the Riemann hypothesis, and the claim is for its generalized form. Levent Alpöge produced the proof with the help of an AI model.",
+      "The admirer was Vincent van Gogh, who painted two moving starry nights of his own. Millet set the belt and sword of Orion above a path through the faintly lit countryside.",
+      "Twenty-two baboons took part, at the CNRS Primatology Station in France. Most favoured the easiest challenge, selecting it approximately two-thirds of the time.",
+      "The claimed proof spans more than 17 million lines of code. Experts think it is highly likely to be correct, despite remaining beyond full human understanding."
+    ]
+  },
+  "sources": [
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25",
+      "excerpt": "The South Korean customs service reports that a suspected artificial intelligence-assisted cyberattack on its online customs declaration system may have exposed the personal data of approximately 860,000 travellers."
+    },
+    {
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+      "excerpt": "Mathematician Levent Alpöge has used AI to produce a claimed proof of the generalized Riemann hypothesis, publishing it as more than 17 million lines of code."
+    },
+    {
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+      "excerpt": "The proposed proof spans more than 17 million lines of code and appears highly likely to be correct, despite remaining beyond full human understanding."
+    },
+    {
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+      "excerpt": "The study involved 22 baboons living at the CNRS Primatology Station in France. Using a touchscreen, the monkeys could select from several tasks that offered food rewards for correctly identifying a symbol."
+    },
+    {
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+      "excerpt": "As might be expected, the monkeys generally favored the easiest challenge, selecting it approximately two-thirds of the time. However, two baboons, named Mako and Lome, displayed a different pattern."
+    },
+    {
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+      "excerpt": "An atmospheric nocturnal landscape from around 1850, this oil painting is the work of French artist Jean-François Millet."
+    },
+    {
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+      "excerpt": "Later, Dutch artist Vincent van Gogh, an admirer of Millet's work, painted two moving starry nights."
+    },
+    {
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+      "excerpt": "Stars of the belt and sword of Orion shine at the right above a landscape with a path through the faintly lit countryside."
+    }
+  ]
+}
