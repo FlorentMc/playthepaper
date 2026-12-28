@@ -1,0 +1,114 @@
+{
+  "id": "crossword-2026-12-28-en-v2",
+  "game": "crossword",
+  "editionDate": "2026-12-28",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "dictionaryVersion": "enable1-2026-09",
+  "payload": {
+    "size": 5,
+    "grid": [
+      "...##",
+      ".....",
+      ".....",
+      ".....",
+      "##..."
+    ],
+    "clues": {
+      "across": [
+        {
+          "number": 1,
+          "row": 0,
+          "col": 0,
+          "length": 3,
+          "clue": "Curved line"
+        },
+        {
+          "number": 4,
+          "row": 1,
+          "col": 0,
+          "length": 5,
+          "clue": "Depart"
+        },
+        {
+          "number": 7,
+          "row": 2,
+          "col": 0,
+          "length": 5,
+          "clue": "Irritate"
+        },
+        {
+          "number": 8,
+          "row": 3,
+          "col": 0,
+          "length": 5,
+          "clue": "Declare"
+        },
+        {
+          "number": 9,
+          "row": 4,
+          "col": 2,
+          "length": 3,
+          "clue": "Was in front"
+        }
+      ],
+      "down": [
+        {
+          "number": 1,
+          "row": 0,
+          "col": 0,
+          "length": 4,
+          "clue": "Cry of woe"
+        },
+        {
+          "number": 2,
+          "row": 0,
+          "col": 1,
+          "length": 4,
+          "clue": "Monthly payment to a landlord"
+        },
+        {
+          "number": 3,
+          "row": 0,
+          "col": 2,
+          "length": 5,
+          "clue": "Man-made waterway"
+        },
+        {
+          "number": 5,
+          "row": 1,
+          "col": 3,
+          "length": 4,
+          "clue": "What Serbians cast to elect a president",
+          "storyId": "2026-12-28-1"
+        },
+        {
+          "number": 6,
+          "row": 1,
+          "col": 4,
+          "length": 4,
+          "clue": "Looked at"
+        }
+      ]
+    },
+    "teaser": "One of today's clues comes from the news."
+  },
+  "reveal": {
+    "solution": [
+      "ARC##",
+      "LEAVE",
+      "ANNOY",
+      "STATE",
+      "##LED"
+    ],
+    "seeded": [
+      {
+        "label": "5 Down",
+        "storyId": "2026-12-28-1",
+        "excerpt": "Serbians vote to elect a president. There are three candidates on the ballot, with the Student List candidate Radomir Saičić facing both Socialist leader Ivica Dačić and Strength of Serbia leader Bogoljub Karić."
+      }
+    ]
+  },
+  "storyId": "2026-12-28-1"
+}

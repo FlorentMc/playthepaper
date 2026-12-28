@@ -1,0 +1,21 @@
+{
+  "id": "word-2026-12-28-en-v2",
+  "game": "word",
+  "editionDate": "2026-12-28",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "dictionaryVersion": "enable1-2026-09",
+  "payload": {
+    "length": 6,
+    "firstLetter": "O",
+    "maxGuesses": 6,
+    "teaser": "Today's word comes from a story about a coating that puts out flames."
+  },
+  "reveal": {
+    "answer": "OXYGEN",
+    "storyId": "2026-12-28-3",
+    "excerpt": "Compared with the uncoated polymer, the protected material's limiting oxygen index (LOI) rose dramatically from 21.44% to 85.30%."
+  },
+  "storyId": "2026-12-28-3"
+}

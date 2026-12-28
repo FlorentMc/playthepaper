@@ -1,57 +1,58 @@
 {
   "date": "2026-12-28",
-  "kind": "evergreen",
-  "label": "Evergreen · Nature",
-  "version": 1,
+  "kind": "news",
+  "label": "Today",
+  "version": 2,
   "puzzles": [
-    "word-2026-12-28-en-v1",
+    "word-2026-12-28-en-v2",
     "sudoku-2026-12-28-en-easy-v1",
     "sudoku-2026-12-28-en-medium-v1",
     "sudoku-2026-12-28-en-hard-v1",
-    "letters-2026-12-28-en-v1",
-    "crossword-2026-12-28-en-v1",
-    "quiz-2026-12-28-en-v1"
+    "letters-2026-12-28-en-v2",
+    "crossword-2026-12-28-en-v2",
+    "quiz-2026-12-28-en-v2"
   ],
   "stories": [
     {
-      "id": "nature-1-whale",
-      "headline": "The largest animal that has ever lived",
-      "summary": "The blue whale is the largest animal known ever to have existed. The longest one scientifically measured was 29.9 metres from snout to tail, and the heart of one stranded animal weighed 180 kg, the largest known in any animal. Whalers hunted the species almost to extinction until the International Whaling Commission banned all blue whale hunting in 1966.",
+      "id": "2026-12-28-1",
+      "headline": "Radomir Saičić wins the Serbian presidential election",
+      "summary": "Serbia held a presidential election on 27 December 2026. Radomir Saičić, the candidate affiliated to the Student List, won with at least 85% of the vote. Ivica Dačić came second with under 10%.",
       "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Blue_whale",
-      "publishedAt": "evergreen"
+      "url": "https://en.wikipedia.org/wiki/2026_Serbian_presidential_election",
+      "publishedAt": "2026-12-27"
     },
     {
-      "id": "nature-1-falls",
-      "headline": "A kilometre of falling water in the Venezuelan highlands",
-      "summary": "Angel Falls in Venezuela is the world's tallest uninterrupted waterfall, with a height of 979 metres and a single plunge of 807 metres. The water drops over the edge of the Auyán-tepui mountain in Canaima National Park, a UNESCO World Heritage Site.",
+      "id": "2026-12-28-2",
+      "headline": "Maldivian resorts may mark Christmas and New Year again",
+      "summary": "The Maldivian government has reversed its restrictions on Christmas and New Year celebrations at tourist resorts. The change followed US criticism. Resorts are the heart of the country's tourist trade.",
       "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Angel_Falls",
-      "publishedAt": "evergreen"
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27",
+      "publishedAt": "2026-12-27"
     },
     {
-      "id": "nature-1-galapagos",
-      "headline": "The islands that straddle the equator",
-      "summary": "The Galápagos Islands are an archipelago of volcanic islands in the eastern Pacific, located around the equator about 900 km west of the South American mainland. HMS Beagle reached them on 15 September 1835, and the young naturalist Charles Darwin, aboard on the ship's second voyage, was so struck by the volcanic landscape that he later called the archipelago \"that land of craters\".",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Gal%C3%A1pagos_Islands",
-      "publishedAt": "evergreen"
+      "id": "2026-12-28-3",
+      "headline": "A coating modelled on human skin puts out flames",
+      "summary": "A research team in Dalian, China, has built a spray-on coating with two layers, copying the structure of human skin. The outer layer sheds water so well that droplets bead up on it. The inner layer swells in heat and smothers flames.",
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
+      "publishedAt": "2026-12-27"
     }
   ],
   "seeds": {
-    "nature-1-whale": [
+    "2026-12-28-1": [
       "quiz:1",
-      "quiz:5",
-      "crossword:1 Down"
-    ],
-    "nature-1-falls": [
-      "quiz:2",
-      "quiz:4",
-      "letters"
-    ],
-    "nature-1-galapagos": [
       "quiz:3",
+      "letters",
+      "crossword:5 Down"
+    ],
+    "2026-12-28-2": [
+      "quiz:2"
+    ],
+    "2026-12-28-3": [
+      "quiz:4",
+      "quiz:5",
       "word"
     ]
-  }
+  },
+  "publishedAt": "2026-12-28T02:21:46.274832Z"
 }

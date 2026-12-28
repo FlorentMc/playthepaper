@@ -1,0 +1,126 @@
+{
+  "id": "quiz-2026-12-28-en-v2",
+  "game": "quiz",
+  "editionDate": "2026-12-28",
+  "locale": "en-GB",
+  "contentVersion": 2,
+  "scoringVersion": 1,
+  "payload": {
+    "questions": [
+      {
+        "lead": "Serbia voted on 27 December 2026 to choose a new president. Three names were on the ballot, and the winner took the great majority of the votes cast.",
+        "prompt": "Who won the Serbian presidential election?",
+        "options": [
+          "Aleksandar Vučić",
+          "Bogoljub Karić",
+          "Ivica Dačić",
+          "Radomir Saičić"
+        ],
+        "level": "easy",
+        "storyId": "2026-12-28-1"
+      },
+      {
+        "lead": "An Indian Ocean government has reversed the restrictions it had placed on celebrations at its tourist resorts, a change that came after criticism from the United States.",
+        "prompt": "Which country's government reversed those restrictions?",
+        "options": [
+          "Maldives",
+          "Mauritius",
+          "Seychelles",
+          "Sri Lanka"
+        ],
+        "level": "easy",
+        "storyId": "2026-12-28-2"
+      },
+      {
+        "lead": "The Serbian ballot set the Student List candidate Radomir Saičić against the Socialist leader Ivica Dačić and the Strength of Serbia leader Bogoljub Karić.",
+        "prompt": "How many candidates stood in the election?",
+        "options": [
+          "Two",
+          "Three",
+          "Four",
+          "Six"
+        ],
+        "level": "easy",
+        "storyId": "2026-12-28-1"
+      },
+      {
+        "lead": "A research team in Dalian, China, has made a spray-on coating that sheds water and puts itself out when set alight. Its two layers copy the structure of one part of the human body.",
+        "prompt": "Which part of the body was the model?",
+        "options": [
+          "Bone",
+          "Heart",
+          "Liver",
+          "Skin"
+        ],
+        "level": "medium",
+        "storyId": "2026-12-28-3"
+      },
+      {
+        "lead": "The team measured the limiting oxygen index of the plastic it treated. Before the coating was applied, that index stood at 21.44%.",
+        "prompt": "What was the index once the coating was on?",
+        "options": [
+          "32.80%",
+          "48.60%",
+          "66.10%",
+          "85.30%"
+        ],
+        "level": "hard",
+        "storyId": "2026-12-28-3"
+      }
+    ],
+    "wagerQuestion": 4
+  },
+  "reveal": {
+    "answers": [
+      3,
+      0,
+      1,
+      3,
+      3
+    ],
+    "explanations": [
+      "Radomir Saičić won, standing as the candidate affiliated to the Student List. He took at least 85% of the vote, with Ivica Dačić second on under 10%.",
+      "The answer is the Maldives. Its government reversed restrictions on Christmas and New Year celebrations at tourist resorts following US criticism.",
+      "Three candidates stood. Radomir Saičić of the Student List faced the Socialist leader Ivica Dačić and the Strength of Serbia leader Bogoljub Karić.",
+      "The model was human skin. The team, led by Wendong Liu at Dalian University of Technology, copied its two-layer structure in the coating.",
+      "The limiting oxygen index rose from 21.44% to 85.30%. The same coating also sheds water, so droplets bead up on it rather than spreading across it."
+    ]
+  },
+  "sources": [
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2026_Serbian_presidential_election",
+      "excerpt": "A presidential election was held in Serbia on 27 December 2026 to elect the President of Serbia. Radomir Saičić, the Student List-affiliated candidate, won the elections according to counting by CRTA."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27",
+      "excerpt": "Saičić wins the election with at least 85% of the vote, followed by Dačić in second place with under 10% of the vote."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27",
+      "excerpt": "Serbians vote to elect a president. There are three candidates on the ballot, with the Student List candidate Radomir Saičić facing both Socialist leader Ivica Dačić and Strength of Serbia leader Bogoljub Karić."
+    },
+    {
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27",
+      "excerpt": "The Maldivian government reverses restrictions on Christmas and New Year celebrations at tourist resorts following US criticism."
+    },
+    {
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
+      "excerpt": "To address this problem, a research team led by Wendong Liu at Dalian University of Technology in Dalian, China, developed a coating modeled on the two-layer structure of human skin."
+    },
+    {
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
+      "excerpt": "This surface achieved a water contact angle of up to 165°, indicating that water droplets bead up rather than spread across it, a property known as superhydrophobicity."
+    },
+    {
+      "publisher": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
+      "excerpt": "Compared with the uncoated polymer, the protected material's limiting oxygen index (LOI) rose dramatically from 21.44% to 85.30%."
+    }
+  ]
+}
