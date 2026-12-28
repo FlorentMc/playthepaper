@@ -1,5 +1,8 @@
 # Play the Paper
 
+> **Discontinued on 2026-12-28.** No new editions are published and this repository is archived.
+> The last published state is tagged `final-edition`.
+
 Play the Paper is a free daily puzzle paper for phones and the web. Every edition has:
 
 * **The Quiz** — five questions on the day's stories, one wager, then the Front Page.
